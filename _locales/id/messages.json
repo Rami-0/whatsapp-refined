@@ -890,5 +890,8 @@
   },
   "whatsNew_1_5_1": {
     "message": "Daftar Disematkan, Ditunda, dan Sebutan tidak lagi berkedip saat Cari pesan terbuka."
+  },
+  "whatsNew_1_5_2": {
+    "message": "Chat yang disematkan dan ditunda tetap tertaut saat Anda mengganti nama kontak atau grup.\nMembuka chat yang disematkan atau ditunda kini instan dan tidak lagi memunculkan pencarian WhatsApp sekilas."
   }
 }

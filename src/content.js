@@ -948,7 +948,7 @@
           return;
         }
         chrome.storage.local.remove("pendingOpenChat");
-        if (Date.now() - pending.at < 120000 && document.visibilityState === "visible") globalThis.WRChats.openChat(pending.name);
+        if (Date.now() - pending.at < 120000 && document.visibilityState === "visible") globalThis.WRChats.openChat(pending.name, pending.chatId || "");
         pendingOpenBusy = false;
       });
     } catch (_error) {

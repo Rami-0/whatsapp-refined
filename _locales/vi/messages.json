@@ -890,5 +890,8 @@
   },
   "whatsNew_1_5_1": {
     "message": "Danh sách Đã ghim, Đã hoãn và Lượt nhắc không còn nhấp nháy khi mở Tìm kiếm tin nhắn."
+  },
+  "whatsNew_1_5_2": {
+    "message": "Đoạn chat đã ghim và đã hoãn vẫn được liên kết khi bạn đổi tên liên hệ hoặc nhóm.\nMở đoạn chat đã ghim hoặc đã hoãn giờ diễn ra ngay lập tức, không còn chớp qua ô tìm kiếm của WhatsApp."
   }
 }

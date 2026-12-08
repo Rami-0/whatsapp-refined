@@ -68,6 +68,8 @@
     /* ---------- the command list ---------- */
 
     function chatCandidates() {
+      /* Pinned chats open by their id when they have one (see bridge.js). */
+      const pinIds = new Map((shelf?.pins() || []).filter((pin) => pin.chatId).map((pin) => [pin.name, pin.chatId]));
       const names = new Map();
       const add = (name, source) => {
         if (name && !names.has(name)) names.set(name, source);
@@ -80,7 +82,7 @@
         label: name,
         hint: source === "pinned" ? t("shelfPinned", "Pinned") : "",
         icon: "chat",
-        run: () => chats.openChat(name)
+        run: () => chats.openChat(name, pinIds.get(name) || "")
       }));
     }
 

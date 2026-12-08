@@ -168,8 +168,8 @@ chrome.runtime.onMessage.addListener((request, _sender, sendResponse) => {
 /* Focus a WhatsApp tab (or open one) and have it open the chat. The request
    goes through storage: a tab that is loading, was discarded, or is brand new
    picks it up once its chat list is ready (content.js), so no fixed delay. */
-async function openChatInWhatsApp(name) {
-  await chrome.storage.local.set({ pendingOpenChat: { name, at: Date.now() } });
+async function openChatInWhatsApp(item) {
+  await chrome.storage.local.set({ pendingOpenChat: { name: item.name, chatId: item.chatId || "", at: Date.now() } });
   const [tab] = await chrome.tabs.query({ url: "https://web.whatsapp.com/*" });
   if (tab) {
     await chrome.tabs.update(tab.id, { active: true });
@@ -193,7 +193,7 @@ async function onNotificationClicked(id) {
   const { reminders } = await readReminders();
   const item = reminders.find((entry) => entry.id === id);
   chrome.notifications.clear(id);
-  if (item) openChatInWhatsApp(item.name);
+  if (item) openChatInWhatsApp(item);
 }
 
 async function onNotificationButton(id, index) {
@@ -202,7 +202,7 @@ async function onNotificationButton(id, index) {
   const { reminders } = await readReminders();
   const item = reminders.find((entry) => entry.id === id);
   if (!item) return;
-  if (index === 0) return openChatInWhatsApp(item.name);
+  if (index === 0) return openChatInWhatsApp(item);
   /* Snooze: the same reminder, due again in an hour, alertable again. */
   const dueAt = Date.now() + 60 * 60 * 1000;
   const next = reminders.map((entry) => (entry.id === id ? { ...entry, dueAt, fired: false } : entry)).sort((a, b) => a.dueAt - b.dueAt);

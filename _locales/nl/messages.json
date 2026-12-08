@@ -890,5 +890,8 @@
   },
   "whatsNew_1_5_1": {
     "message": "De lijsten Vastgezet, Uitgesteld en Vermeldingen knipperen niet meer terwijl Berichten zoeken open is."
+  },
+  "whatsNew_1_5_2": {
+    "message": "Vastgezette en uitgestelde chats blijven gekoppeld als je het contact of de groep een andere naam geeft.\nEen vastgezette of uitgestelde chat opent meteen, zonder dat de zoekfunctie van WhatsApp even oplicht."
   }
 }
