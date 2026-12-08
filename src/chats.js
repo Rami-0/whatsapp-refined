@@ -254,23 +254,76 @@
     return opened;
   }
 
-  /* Opens a chat by name: clicks its row when it is drawn, otherwise finds
-     it further down the list (openFromList), and only for a chat that is
-     not in the list at all (archived, or renamed since) types the name into
-     WhatsApp's search and clicks the match. Resolves true when a chat was
-     opened. Never sends or types into a conversation. */
+  /* ---------- chat ids, through bridge.js ----------
+     A chat's name is all its row shows, and a rename changed it under every
+     pin and reminder. bridge.js, in the page's own world, knows each chat's
+     permanent id. These ask it; each resolves null when it does not answer
+     (WhatsApp changed its internals, or the bridge is not loaded), and
+     callers then go on by name as before. */
+  const BRIDGE_REQUEST = "wr-bridge-request";
+  const BRIDGE_RESPONSE = "wr-bridge-response";
+  let bridgeSeq = 0;
+
+  function askBridge(type, args = {}, timeout = 1500) {
+    return new Promise((resolve) => {
+      const seq = `${Date.now()}-${++bridgeSeq}`;
+      let timer = 0;
+      const onResponse = (event) => {
+        let data;
+        try {
+          data = JSON.parse(event.detail);
+        } catch (_error) {
+          return;
+        }
+        if (data?.seq !== seq) return;
+        done(data.result ?? null);
+      };
+      const done = (value) => {
+        document.removeEventListener(BRIDGE_RESPONSE, onResponse);
+        window.clearTimeout(timer);
+        resolve(value);
+      };
+      timer = window.setTimeout(() => done(null), timeout);
+      document.addEventListener(BRIDGE_RESPONSE, onResponse);
+      document.dispatchEvent(new CustomEvent(BRIDGE_REQUEST, { detail: JSON.stringify({ seq, type, args }) }));
+    });
+  }
+
+  /* { name: id | null } for chats whose name is unambiguous; null if the
+     bridge did not answer. */
+  async function chatIds(names) {
+    if (!names.length) return {};
+    return (await askBridge("lookup", { names }))?.ids || null;
+  }
+
+  /* { id: current name | null }; null if the bridge did not answer. */
+  async function chatTitles(ids) {
+    if (!ids.length) return {};
+    return (await askBridge("titles", { ids }))?.titles || null;
+  }
+
+  /* Opens a chat: by its id through the bridge when it has one (instant,
+     survives renames, reaches archived chats), otherwise by name: clicks
+     its row when it is drawn, otherwise finds it further down the list
+     (openFromList), and only for a chat that is not in the list at all
+     types the name into WhatsApp's search and clicks the match. Resolves
+     true when a chat was opened. Never sends or types into a conversation. */
   /* Each call takes a ticket; a newer open, or the user switching chats
      themself, voids the older one, so a slow search can never pull the user
      into a chat they did not pick last. */
   let openTicket = 0;
   let listScan = null;
 
-  async function openChat(name) {
+  async function openChat(name, chatId = "") {
     const ticket = ++openTicket;
     /* A scan this call voided stops within a frame and puts the list back;
        start from where the user had it, not from mid-scan. */
     while (listScan) await listScan;
     if (ticket !== openTicket) return false;
+    if (chatId) {
+      if ((await askBridge("open", { id: chatId }, 2500))?.ok) return true;
+      if (ticket !== openTicket) return false;
+    }
     const visible = findRow(name);
     if (visible) {
       activate(visible);
@@ -333,5 +386,5 @@
     };
   }
 
-  global.WRChats = Object.freeze({ titleText, chatPane, chatGrid, readRow, readRows, findRow, openChat, openChatName, observeRows, setSearch });
+  global.WRChats = Object.freeze({ titleText, chatPane, chatGrid, readRow, readRows, findRow, openChat, openChatName, observeRows, setSearch, chatIds, chatTitles });
 })(typeof globalThis !== "undefined" ? globalThis : this);

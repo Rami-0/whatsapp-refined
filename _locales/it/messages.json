@@ -890,5 +890,8 @@
   },
   "whatsNew_1_5_1": {
     "message": "Gli elenchi Fissate, Rimandate e Menzioni non sfarfallano più mentre Cerca messaggi è aperto."
+  },
+  "whatsNew_1_5_2": {
+    "message": "Le chat fissate e rimandate restano collegate quando rinomini il contatto o il gruppo.\nAprire una chat fissata o rimandata è immediato e non fa più lampeggiare la ricerca di WhatsApp."
   }
 }

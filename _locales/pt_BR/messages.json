@@ -890,5 +890,8 @@
   },
   "whatsNew_1_5_1": {
     "message": "As listas Fixadas, Adiadas e Menções não piscam mais enquanto Pesquisar mensagens está aberto."
+  },
+  "whatsNew_1_5_2": {
+    "message": "Conversas fixadas e adiadas continuam vinculadas quando você renomeia o contato ou o grupo.\nAbrir uma conversa fixada ou adiada é instantâneo e não faz mais a pesquisa do WhatsApp piscar."
   }
 }

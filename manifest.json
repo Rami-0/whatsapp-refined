@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "__MSG_appName__",
   "short_name": "__MSG_appShortName__",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "description": "__MSG_appDesc__",
   "default_locale": "en",
   "homepage_url": "https://refined-wa.ramishalabi.xyz",
@@ -30,6 +30,12 @@
       "css": ["src/content.css"],
       "js": ["src/utils.js", "src/settings.js", "src/chats.js", "src/shelf.js", "src/palette.js", "src/content.js"],
       "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["src/bridge.js"],
+      "run_at": "document_idle",
+      "world": "MAIN"
     }
   ],
   "web_accessible_resources": [

@@ -890,5 +890,8 @@
   },
   "whatsNew_1_5_1": {
     "message": "Les listes Épinglées, En attente et Mentions ne clignotent plus quand Rechercher des messages est ouvert."
+  },
+  "whatsNew_1_5_2": {
+    "message": "Les discussions épinglées et en attente restent liées quand vous renommez le contact ou le groupe.\nOuvrir une discussion épinglée ou en attente est instantané et ne fait plus clignoter la recherche de WhatsApp."
   }
 }
