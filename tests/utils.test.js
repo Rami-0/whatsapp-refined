@@ -263,6 +263,31 @@ test("pins are keyed by chat name, ordered by the user, and never duplicated", (
   assert.equal(refreshPins(refreshed, rows, 10), refreshed, "unchanged rows return the same array");
 });
 
+test("pins and reminders link to the chat's id and follow its renames", () => {
+  const { linkChats, chatKey, refreshPins, addReminder } = require("../src/utils.js");
+  assert.equal(chatKey("  ‏البرو   🧤.‎ "), "البرو 🧤.", "direction marks and extra spaces do not count");
+
+  const pins = [{ name: "Mom", addedAt: 1 }, { name: "Team", addedAt: 2, chatId: "g1@g.us" }, { name: "Twin", addedAt: 3 }];
+  const linked = linkChats(pins, { Mom: "m1@lid", Twin: null }, { "g1@g.us": "Team 2026" });
+  assert.deepEqual(linked.map((p) => [p.name, p.chatId]), [["Mom", "m1@lid"], ["Team 2026", "g1@g.us"], ["Twin", undefined]]);
+  assert.equal(linked[1].addedAt, 2, "a rename keeps everything else");
+  assert.deepEqual(pins.map((p) => p.name), ["Mom", "Team", "Twin"], "inputs are not mutated");
+
+  assert.equal(linkChats(linked, {}, { "m1@lid": "Mom", "g1@g.us": "Team 2026" }), linked, "nothing new returns the same array");
+  assert.equal(linkChats(linked, null, null), linked, "no bridge changes nothing");
+  assert.equal(linkChats(linked, {}, { "g1@g.us": null }), linked, "an unknown id keeps the entry as it was");
+  assert.equal(linkChats([{ name: "Mom", chatId: "m1@lid" }], {}, { "m1@lid": "Mom‏" }).length, 1);
+  const marks = [{ name: "Mom", chatId: "m1@lid" }];
+  assert.equal(linkChats(marks, {}, { "m1@lid": "‏Mom" }), marks, "a direction mark is not a rename");
+
+  const refreshed = refreshPins(linked, [{ name: "Mom", unread: 2, muted: false }], 5);
+  assert.equal(refreshed[0].chatId, "m1@lid", "refreshing unread counts keeps the link");
+
+  let reminders = linkChats(addReminder([], "Mom", 1000, 1), { Mom: "m1@lid" }, {});
+  reminders = addReminder(reminders, "Mom", 2000, 2);
+  assert.deepEqual(reminders.map((r) => [r.dueAt, r.chatId]), [[2000, "m1@lid"]], "snoozing again keeps the link");
+});
+
 test("reminder presets and the snoozed list", () => {
   const { reminderPresets, addReminder, removeReminder, dueReminders, shortDuration } = require("../src/utils.js");
   const now = new Date(2026, 10, 22, 23, 30);

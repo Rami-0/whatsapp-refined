@@ -104,6 +104,43 @@
       collapsed = { pinned: false, snoozed: false, mentions: false, ...(values[COLLAPSED_KEY] || {}) };
       render();
       scheduleDue();
+      linkChats();
+    }
+
+    /* Links pins and reminders to their chat's permanent id (bridge.js),
+       and renames them when the chat was renamed, so a rename no longer
+       loses them. Runs on load, after each pin or reminder, and with the
+       shelf's half-minute tick. Without the bridge it changes nothing and
+       chats are found by name, as before. */
+    let linking = false;
+    let relink = false;
+    async function linkChats() {
+      if (!settings().enabled) return;
+      /* A pin made while a pass is running gets one more pass after it. */
+      if (linking) {
+        relink = true;
+        return;
+      }
+      linking = true;
+      try {
+        const entries = [...pins, ...reminders];
+        const unlinked = [...new Set(entries.filter((entry) => !entry.chatId).map((entry) => entry.name))];
+        const linked = [...new Set(entries.filter((entry) => entry.chatId).map((entry) => entry.chatId))];
+        if (!unlinked.length && !linked.length) return;
+        const [ids, titles] = await Promise.all([chats.chatIds(unlinked), chats.chatTitles(linked)]);
+        if (!ids && !titles) return;
+        /* pins and reminders may have changed while the bridge answered:
+           apply the answers to what is current. */
+        savePins(utils.linkChats(pins, ids, titles));
+        const nextReminders = utils.linkChats(reminders, ids, titles);
+        if (nextReminders !== reminders) saveReminders(nextReminders);
+      } finally {
+        linking = false;
+        if (relink) {
+          relink = false;
+          linkChats();
+        }
+      }
     }
 
     function savePins(next) {
@@ -148,11 +185,13 @@
     function togglePin(name) {
       if (!name) return;
       savePins(isPinned(name) ? utils.unpinChat(pins, name) : utils.pinChat(pins, name));
+      linkChats();
     }
 
     function remind(name, dueAt) {
       if (!name || !Number.isFinite(dueAt)) return;
       saveReminders(utils.addReminder(reminders, name, dueAt));
+      linkChats();
     }
 
     function clearReminder(name) {
@@ -238,6 +277,7 @@
       item.tabIndex = 0;
       item.dataset.name = entry.name;
       item.dataset.kind = kind;
+      if (entry.chatId) item.dataset.chatId = entry.chatId;
       if (entry.name === openName) item.setAttribute("aria-current", "true");
 
       const name = document.createElement("span");
@@ -378,7 +418,7 @@
 
     async function openChat(name, item) {
       item?.setAttribute("aria-busy", "true");
-      const opened = await chats.openChat(name);
+      const opened = await chats.openChat(name, item?.dataset.chatId || "");
       item?.removeAttribute("aria-busy");
       if (!opened && item) {
         item.dataset.missing = "true";
@@ -783,7 +823,7 @@
         });
         card.querySelector(".wr-due-actions").append(node);
       };
-      action("wr-whats-new-primary", t("reminderOpenChat", "Open chat"), () => chats.openChat(item.name));
+      action("wr-whats-new-primary", t("reminderOpenChat", "Open chat"), () => chats.openChat(item.name, item.chatId || ""));
       action("wr-whats-new-secondary", t("reminderSnooze1h", "Snooze 1 hour"), () => remind(item.name, Date.now() + 3600000));
       action("wr-whats-new-secondary", t("reminderDone", "Done"), () => clearReminder(item.name));
       const close = button("wr-whats-new-close", t("whatsNewClose", "Close"), ICONS.close);
@@ -809,7 +849,10 @@
       document.addEventListener("focusin", onSearch, true);
       document.addEventListener("focusout", onSearch, true);
       document.addEventListener("input", onSearch, true);
-      tick = window.setInterval(() => render(), 30000);
+      tick = window.setInterval(() => {
+        render();
+        linkChats();
+      }, 30000);
     }
 
     return {

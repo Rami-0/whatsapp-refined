@@ -890,5 +890,8 @@
   },
   "whatsNew_1_5_1": {
     "message": "As listas Afixadas, Adiadas e Menções já não piscam enquanto Pesquisar mensagens está aberto."
+  },
+  "whatsNew_1_5_2": {
+    "message": "As conversas afixadas e adiadas continuam ligadas quando muda o nome do contacto ou do grupo.\nAbrir uma conversa afixada ou adiada é instantâneo e já não faz piscar a pesquisa do WhatsApp."
   }
 }

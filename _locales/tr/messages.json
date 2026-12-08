@@ -890,5 +890,8 @@
   },
   "whatsNew_1_5_1": {
     "message": "Mesajlarda ara açıkken Sabitlenenler, Ertelenenler ve Bahsetmeler listeleri artık titremiyor."
+  },
+  "whatsNew_1_5_2": {
+    "message": "Kişiyi veya grubu yeniden adlandırdığınızda sabitlenen ve ertelenen sohbetler bağlı kalır.\nSabitlenen veya ertelenen bir sohbeti açmak artık anında oluyor ve WhatsApp araması bir an görünmüyor."
   }
 }
