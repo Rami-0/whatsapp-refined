@@ -6,6 +6,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.2] — 2026-12-08
+
+### Fixed
+
+- **Renaming a contact or group no longer loses its pin or reminder.** WhatsApp's
+  chat list shows only a chat's name, so Refined used to remember chats by
+  name. Pins and reminders are now linked to the chat's permanent id, read
+  from WhatsApp's own chat data on the page, and their names follow the
+  chat's. Existing pins and reminders are linked automatically.
+- **Opening a pinned or snoozed chat no longer flashes WhatsApp's search.**
+  WhatsApp only draws the rows near the top of the chat list, so a chat
+  further down used to be opened by typing its name into search, which
+  swapped the side panel into search mode for half a second. Linked chats
+  now open directly by id, archived ones included. If WhatsApp's internals
+  change, Refined falls back to finding the chat by scrolling the list
+  behind a still copy of it, and only then to search.
+
+### Privacy
+
+- The new chat link reads WhatsApp's chat ids and names inside the page.
+  Like everything else in Refined, they stay in this browser.
+
 ## [1.5.1] — 2026-11-28
 
 ### Fixed

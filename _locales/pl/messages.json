@@ -890,5 +890,8 @@
   },
   "whatsNew_1_5_1": {
     "message": "Listy Przypięte, Odłożone i Wzmianki nie migają już, gdy otwarte jest Wyszukiwanie wiadomości."
+  },
+  "whatsNew_1_5_2": {
+    "message": "Przypięte i odłożone czaty pozostają powiązane po zmianie nazwy kontaktu lub grupy.\nOtwieranie przypiętego lub odłożonego czatu jest natychmiastowe i nie powoduje już mignięcia wyszukiwania WhatsApp."
   }
 }

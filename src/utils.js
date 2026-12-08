@@ -264,7 +264,7 @@
   /* Every version that ships release notes, newest first. Each one has a
      `whatsNew_<major>_<minor>_<patch>` message in every locale (one note per
      line), and `npm run release:check` refuses a tag missing from this list. */
-  const RELEASE_NOTES = Object.freeze(["1.5.1", "1.5.0", "1.4.0", "1.3.2", "1.3.1"]);
+  const RELEASE_NOTES = Object.freeze(["1.5.2", "1.5.1", "1.5.0", "1.4.0", "1.3.2", "1.3.1"]);
   const MAX_NOTES_SHOWN = 3;
 
   function compareVersions(a, b) {
@@ -304,9 +304,41 @@
     return { showNotes: true, askReview: reviewState !== "reviewed" };
   }
 
-  /* Refined's own pins. WhatsApp's rows carry no chat id, so a chat is keyed
-     by its name. Every helper returns a new array and leaves its input alone,
-     so the caller can compare before writing to storage. */
+  /* A chat name as a comparable key: whitespace collapsed, invisible
+     direction marks dropped (Arabic names often carry them in one place
+     and not another). bridge.js compares the same way. */
+  function chatKey(name) {
+    return String(name || "").replace(/[‎‏‪-‮⁦-⁩]/g, "").replace(/\s+/g, " ").trim();
+  }
+
+  /* Pins and reminders gain the chat's permanent id (chatId) once bridge.js
+     finds it, and from then on their name follows the chat's: a renamed
+     contact or group stays pinned. `ids` maps names to ids for entries not
+     linked yet, `titles` maps ids to current names; either may be null (the
+     bridge did not answer) and a null entry means "not known", never
+     "remove". Returns the same array when nothing changed. */
+  function linkChats(entries, ids, titles) {
+    const list = Array.isArray(entries) ? entries : [];
+    let changed = false;
+    const next = list.map((entry) => {
+      if (!entry?.chatId) {
+        const chatId = ids?.[entry?.name];
+        if (!chatId) return entry;
+        changed = true;
+        return { ...entry, chatId };
+      }
+      const title = titles?.[entry.chatId];
+      if (!title || chatKey(title) === chatKey(entry.name)) return entry;
+      changed = true;
+      return { ...entry, name: title };
+    });
+    return changed ? next : list;
+  }
+
+  /* Refined's own pins. WhatsApp's rows carry no chat id, so a pin starts
+     keyed by its name and gains a chatId through linkChats(). Every helper
+     returns a new array and leaves its input alone, so the caller can
+     compare before writing to storage. */
   function pinChat(pins, name, now = Date.now()) {
     const list = Array.isArray(pins) ? pins : [];
     if (!name || list.some((pin) => pin.name === name)) return list;
@@ -333,14 +365,16 @@
      only. Returns the same array when nothing changed. */
   function refreshPins(pins, rows, now = Date.now()) {
     const list = Array.isArray(pins) ? pins : [];
-    const byName = new Map((rows || []).map((row) => [row.name, row]));
+    const byName = new Map((rows || []).map((row) => [chatKey(row.name), row]));
     let changed = false;
     const next = list.map((pin) => {
-      const row = byName.get(pin.name);
+      const row = byName.get(chatKey(pin.name));
       if (!row) return pin;
       if (pin.unread === row.unread && pin.muted === row.muted) return pin;
       changed = true;
-      return { name: pin.name, addedAt: pin.addedAt, unread: row.unread, muted: row.muted, seenAt: now };
+      const refreshed = { name: pin.name, addedAt: pin.addedAt, unread: row.unread, muted: row.muted, seenAt: now };
+      if (pin.chatId) refreshed.chatId = pin.chatId;
+      return refreshed;
     });
     return changed ? next : list;
   }
@@ -386,10 +420,14 @@
 
   /* One reminder per chat: setting a new one replaces the old. */
   function addReminder(reminders, name, dueAt, now = Date.now()) {
-    const list = (Array.isArray(reminders) ? reminders : []).filter((item) => item.name !== name);
+    const all = Array.isArray(reminders) ? reminders : [];
+    const list = all.filter((item) => item.name !== name);
     if (!name || !Number.isFinite(dueAt)) return list;
-    return [...list, { id: `wr-reminder-${now}-${Math.abs(hashString(name))}`, name, dueAt, createdAt: now, fired: false }]
-      .sort((a, b) => a.dueAt - b.dueAt);
+    const reminder = { id: `wr-reminder-${now}-${Math.abs(hashString(name))}`, name, dueAt, createdAt: now, fired: false };
+    /* Snoozing again keeps the chat it was linked to. */
+    const chatId = all.find((item) => item.name === name)?.chatId;
+    if (chatId) reminder.chatId = chatId;
+    return [...list, reminder].sort((a, b) => a.dueAt - b.dueAt);
   }
 
   function removeReminder(reminders, name) {
@@ -475,7 +513,7 @@
     return changed ? Array.from(byName.values()).sort((a, b) => b.seenAt - a.seenAt) : list;
   }
 
-  const api = Object.freeze({ applyPlaceholders, mergeMentions, fuzzyScore, classifyFolders, railOrder, pinChat, unpinChat, movePin, refreshPins, reminderPresets, presetParts, presetLabel, addReminder, removeReminder, dueReminders, shortDuration, shortcutAction, whatsNewPlan, RELEASE_NOTES, compareVersions, releaseNotesKey, unseenReleases, FOLDER_ALIASES, NATIVE_FOLDER_IDS, normalizeLabel, folderKind, folderKindById, isFolderAction, folderInitial, uniqueFolders, parseFolderTab, desktopPlatform, i18n, loadLocaleOverride, uiLanguage, localeDirection, localeScript });
+  const api = Object.freeze({ applyPlaceholders, chatKey, linkChats, mergeMentions, fuzzyScore, classifyFolders, railOrder, pinChat, unpinChat, movePin, refreshPins, reminderPresets, presetParts, presetLabel, addReminder, removeReminder, dueReminders, shortDuration, shortcutAction, whatsNewPlan, RELEASE_NOTES, compareVersions, releaseNotesKey, unseenReleases, FOLDER_ALIASES, NATIVE_FOLDER_IDS, normalizeLabel, folderKind, folderKindById, isFolderAction, folderInitial, uniqueFolders, parseFolderTab, desktopPlatform, i18n, loadLocaleOverride, uiLanguage, localeDirection, localeScript });
   global.WRUtils = api;
 
   if (typeof module !== "undefined" && module.exports) module.exports = api;

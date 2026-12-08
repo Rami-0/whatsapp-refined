@@ -890,5 +890,8 @@
   },
   "whatsNew_1_5_1": {
     "message": "Las listas Fijados, Pospuestos y Menciones ya no parpadean mientras Buscar mensajes está abierto."
+  },
+  "whatsNew_1_5_2": {
+    "message": "Los chats fijados y pospuestos siguen vinculados aunque cambies el nombre del contacto o del grupo.\nAbrir un chat fijado o pospuesto es instantáneo y ya no hace parpadear la búsqueda de WhatsApp."
   }
 }

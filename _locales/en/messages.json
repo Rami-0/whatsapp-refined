@@ -946,5 +946,9 @@
   "whatsNew_1_5_1": {
     "message": "The Pinned, Snoozed and Mentions lists no longer flicker while Search messages is open.",
     "description": "Release notes for 1.5.1, one note per line."
+  },
+  "whatsNew_1_5_2": {
+    "message": "Pinned and snoozed chats stay linked when you rename the contact or group.\nOpening a pinned or snoozed chat is instant and no longer flashes WhatsApp's search.",
+    "description": "Release notes for 1.5.2, one note per line."
   }
 }
