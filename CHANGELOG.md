@@ -6,6 +6,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **Opening a pinned or snoozed chat no longer flashes WhatsApp's search.**
+  WhatsApp only draws the rows near the top of the chat list, so a chat
+  further down used to be opened by typing its name into search, which
+  swapped the side panel into search mode for half a second. Refined now
+  finds the chat by scrolling the list behind a still copy of it, then puts
+  the list back; search is only used for chats that aren't in the list,
+  such as archived ones.
+
 ## [1.5.1] — 2026-11-28
 
 ### Fixed

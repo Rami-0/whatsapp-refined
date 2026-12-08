@@ -19,7 +19,9 @@
      the taller, and so on. */
   function chatPane() {
     let best = null;
-    const pick = (selector) => document.querySelectorAll(selector);
+    /* coverList()'s frozen copy keeps the id (the privacy blur is scoped to
+       #pane-side) but is never the list. */
+    const pick = (selector) => document.querySelectorAll(`${selector}:not([data-wr-cover])`);
     let candidates = pick("#side #pane-side");
     if (!candidates.length) candidates = pick('#pane-side[data-scrolltracepolicy="wa.web.chatlist"]');
     if (!candidates.length) candidates = pick("#pane-side");
@@ -153,21 +155,131 @@
     });
   }
 
-  /* Opens a chat by name: clicks its row when it is on screen, otherwise
-     types the name into WhatsApp's search and clicks the match. Resolves true
-     when a chat was opened. Never sends or types into a conversation. */
+  /* requestAnimationFrame stops in a background tab; never wait on it for
+     more than a moment. */
+  function nextFrame() {
+    return new Promise((resolve) => {
+      const timer = window.setTimeout(resolve, 50);
+      window.requestAnimationFrame(() => {
+        window.clearTimeout(timer);
+        resolve();
+      });
+    });
+  }
+
+  /* A frozen copy of the list, laid over it while openFromList() scrolls the
+     real one underneath, so the user sees the list stand still. It keeps the
+     id so the privacy blur and hidden previews (scoped to #pane-side) still
+     apply to it; chatPane() skips it by data-wr-cover. */
+  function coverList(pane) {
+    const cover = pane.cloneNode(true);
+    cover.dataset.wrCover = "true";
+    cover.setAttribute("aria-hidden", "true");
+    cover.inert = true;
+    let background = "";
+    for (let node = pane; node && !background; node = node.parentElement) {
+      const color = getComputedStyle(node).backgroundColor;
+      if (color && color !== "transparent" && !/^rgba\(.*,\s*0\)$/.test(color)) background = color;
+    }
+    const z = Number.parseInt(getComputedStyle(pane).zIndex, 10);
+    Object.assign(cover.style, {
+      position: "absolute",
+      top: `${pane.offsetTop}px`,
+      left: `${pane.offsetLeft}px`,
+      width: `${pane.offsetWidth}px`,
+      height: `${pane.offsetHeight}px`,
+      margin: "0",
+      overflow: "hidden",
+      pointerEvents: "none",
+      zIndex: String((Number.isNaN(z) ? 0 : z) + 1),
+      background: background || "Canvas"
+    });
+    pane.after(cover);
+    cover.scrollTop = pane.scrollTop;
+    return cover;
+  }
+
+  function rowSignature() {
+    return renderedRows().map(rowName).join("\n");
+  }
+
+  /* Scrolls the list and waits (a few frames at most) for WhatsApp to draw
+     the rows at the new position. */
+  async function scrollList(pane, top) {
+    const before = rowSignature();
+    pane.scrollTop = top;
+    for (let frame = 0; frame < 10 && rowSignature() === before; frame++) await nextFrame();
+  }
+
+  /* How far one step may scroll without skipping a row: WhatsApp draws
+     about two screens of rows around the visible ones, so step by what is
+     drawn less a row at each end, and never less than a screen. */
+  function scanStep(pane) {
+    const boxes = renderedRows().map((row) => row.getBoundingClientRect()).filter((box) => box.height > 0);
+    if (!boxes.length) return pane.clientHeight;
+    const drawn = Math.max(...boxes.map((box) => box.bottom)) - Math.min(...boxes.map((box) => box.top));
+    return Math.max(pane.clientHeight, drawn - 2 * boxes[0].height);
+  }
+
+  /* WhatsApp renders ~20 rows of the list at a time, so a chat further down
+     has no row to click. Scrolling the list until its row is drawn, behind a
+     frozen copy, finds it without anything on screen changing, and faster
+     than search: on the live client (~400 chats) a chat one screen down took
+     35 ms, the whole list under a second, where search takes ~550 ms and
+     visibly swaps the side panel into search mode. Clicks the row and puts
+     the scroll position back; resolves whether it did. */
+  async function openFromList(name, ticket) {
+    const pane = chatPane();
+    if (!pane || pane.scrollHeight <= pane.clientHeight) return false;
+    const start = pane.scrollTop;
+    const cover = coverList(pane);
+    let opened = false;
+    try {
+      if (start !== 0) await scrollList(pane, 0);
+      while (ticket === openTicket) {
+        const row = findRow(name);
+        if (row) {
+          activate(row);
+          opened = true;
+          break;
+        }
+        if (pane.scrollTop + pane.clientHeight >= pane.scrollHeight - 1) break;
+        await scrollList(pane, pane.scrollTop + scanStep(pane));
+      }
+    } finally {
+      await scrollList(pane, start);
+      await nextFrame();
+      cover.remove();
+    }
+    return opened;
+  }
+
+  /* Opens a chat by name: clicks its row when it is drawn, otherwise finds
+     it further down the list (openFromList), and only for a chat that is
+     not in the list at all (archived, or renamed since) types the name into
+     WhatsApp's search and clicks the match. Resolves true when a chat was
+     opened. Never sends or types into a conversation. */
   /* Each call takes a ticket; a newer open, or the user switching chats
      themself, voids the older one, so a slow search can never pull the user
      into a chat they did not pick last. */
   let openTicket = 0;
+  let listScan = null;
 
   async function openChat(name) {
     const ticket = ++openTicket;
+    /* A scan this call voided stops within a frame and puts the list back;
+       start from where the user had it, not from mid-scan. */
+    while (listScan) await listScan;
+    if (ticket !== openTicket) return false;
     const visible = findRow(name);
     if (visible) {
       activate(visible);
       return true;
     }
+    listScan = openFromList(name, ticket);
+    const fromList = await listScan.finally(() => { listScan = null; });
+    if (fromList) return true;
+    if (ticket !== openTicket) return false;
     const startedIn = openChatName();
     if (!setSearch(name)) return false;
     const match = await waitFor(() => ticket !== openTicket || openChatName() !== startedIn || findRow(name));
