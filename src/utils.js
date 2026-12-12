@@ -264,7 +264,7 @@
   /* Every version that ships release notes, newest first. Each one has a
      `whatsNew_<major>_<minor>_<patch>` message in every locale (one note per
      line), and `npm run release:check` refuses a tag missing from this list. */
-  const RELEASE_NOTES = Object.freeze(["1.5.2", "1.5.1", "1.5.0", "1.4.0", "1.3.2", "1.3.1"]);
+  const RELEASE_NOTES = Object.freeze(["1.5.3", "1.5.2", "1.5.1", "1.5.0", "1.4.0", "1.3.2", "1.3.1"]);
   const MAX_NOTES_SHOWN = 3;
 
   function compareVersions(a, b) {
@@ -316,7 +316,14 @@
      contact or group stays pinned. `ids` maps names to ids for entries not
      linked yet, `titles` maps ids to current names; either may be null (the
      bridge did not answer) and a null entry means "not known", never
-     "remove". Returns the same array when nothing changed. */
+     "remove". Returns the same array when nothing changed.
+
+     While WhatsApp Web loads, a saved contact's title is its phone number
+     until the phone's contact names sync a few seconds later; renaming to
+     it would flash the number on the shelf and store it. So a name never
+     changes into a bare phone number (a number into a name, or into
+     another number, still does). */
+  const phoneLike = (name) => /^\+?[\d\s().-]{6,}$/.test(chatKey(name));
   function linkChats(entries, ids, titles) {
     const list = Array.isArray(entries) ? entries : [];
     let changed = false;
@@ -329,6 +336,7 @@
       }
       const title = titles?.[entry.chatId];
       if (!title || chatKey(title) === chatKey(entry.name)) return entry;
+      if (phoneLike(title) && !phoneLike(entry.name)) return entry;
       changed = true;
       return { ...entry, name: title };
     });

@@ -893,5 +893,8 @@
   },
   "whatsNew_1_5_2": {
     "message": "Le chat fissate e rimandate restano collegate quando rinomini il contatto o il gruppo.\nAprire una chat fissata o rimandata è immediato e non fa più lampeggiare la ricerca di WhatsApp."
+  },
+  "whatsNew_1_5_3": {
+    "message": "Le chat fissate e rimandate non mostrano più per un attimo un numero di telefono mentre WhatsApp si carica."
   }
 }
