@@ -280,6 +280,14 @@ test("pins and reminders link to the chat's id and follow its renames", () => {
   const marks = [{ name: "Mom", chatId: "m1@lid" }];
   assert.equal(linkChats(marks, {}, { "m1@lid": "‏Mom" }), marks, "a direction mark is not a rename");
 
+  /* While WhatsApp loads, a saved contact's title is its phone number. */
+  const named = [{ name: "Grandma", chatId: "h1@lid" }];
+  assert.equal(linkChats(named, {}, { "h1@lid": "+1 555 010 2040" }), named, "a name never turns into a phone number");
+  assert.equal(linkChats(named, {}, { "h1@lid": "‎+1 (555) 010-2030‏" }), named, "formatted numbers with marks count too");
+  const unsaved = [{ name: "+44 7700 900123", chatId: "u1@lid" }];
+  assert.equal(linkChats(unsaved, {}, { "u1@lid": "Sam" })[0].name, "Sam", "saving a contact renames its pin");
+  assert.equal(linkChats(named, {}, { "h1@lid": "Mom 2" })[0].name, "Mom 2", "a real rename with digits still follows");
+
   const refreshed = refreshPins(linked, [{ name: "Mom", unread: 2, muted: false }], 5);
   assert.equal(refreshed[0].chatId, "m1@lid", "refreshing unread counts keeps the link");
 
