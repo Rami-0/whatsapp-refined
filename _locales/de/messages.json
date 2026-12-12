@@ -893,5 +893,8 @@
   },
   "whatsNew_1_5_2": {
     "message": "Angeheftete und zurückgestellte Chats bleiben verknüpft, wenn du den Kontakt oder die Gruppe umbenennst.\nAngeheftete und zurückgestellte Chats öffnen sofort, ohne dass die WhatsApp-Suche kurz aufblitzt."
+  },
+  "whatsNew_1_5_3": {
+    "message": "Angeheftete und zurückgestellte Chats zeigen beim Laden von WhatsApp nicht mehr kurz eine Telefonnummer an."
   }
 }

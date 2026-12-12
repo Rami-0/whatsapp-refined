@@ -893,5 +893,8 @@
   },
   "whatsNew_1_5_2": {
     "message": "Vastgezette en uitgestelde chats blijven gekoppeld als je het contact of de groep een andere naam geeft.\nEen vastgezette of uitgestelde chat opent meteen, zonder dat de zoekfunctie van WhatsApp even oplicht."
+  },
+  "whatsNew_1_5_3": {
+    "message": "Vastgezette en uitgestelde chats tonen niet langer even een telefoonnummer terwijl WhatsApp laadt."
   }
 }

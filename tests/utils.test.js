@@ -40,7 +40,7 @@ test("a list the user made between two built-in filters does not displace them",
   const { folderKindById, isFolderAction } = require("../src/utils.js");
 
   /* Verbatim from a real strip: WhatsApp interleaves the lists a user made
-     with its own filters, so counting tabs would label "Rmli" unread, "Unread"
+     with its own filters, so counting tabs would label "Clients" unread, "Unread"
      favourites, and so on down the rail. */
   const strip = ["all-filter", "label_item_4", "label_item_1", "label_item_2", "label_item_3", "label_item_6", "additional-filters"];
 
@@ -265,7 +265,7 @@ test("pins are keyed by chat name, ordered by the user, and never duplicated", (
 
 test("pins and reminders link to the chat's id and follow its renames", () => {
   const { linkChats, chatKey, refreshPins, addReminder } = require("../src/utils.js");
-  assert.equal(chatKey("  ‏البرو   🧤.‎ "), "البرو 🧤.", "direction marks and extra spaces do not count");
+  assert.equal(chatKey("  ‏الفريق   🧤.‎ "), "الفريق 🧤.", "direction marks and extra spaces do not count");
 
   const pins = [{ name: "Mom", addedAt: 1 }, { name: "Team", addedAt: 2, chatId: "g1@g.us" }, { name: "Twin", addedAt: 3 }];
   const linked = linkChats(pins, { Mom: "m1@lid", Twin: null }, { "g1@g.us": "Team 2026" });
@@ -279,6 +279,14 @@ test("pins and reminders link to the chat's id and follow its renames", () => {
   assert.equal(linkChats([{ name: "Mom", chatId: "m1@lid" }], {}, { "m1@lid": "Mom‏" }).length, 1);
   const marks = [{ name: "Mom", chatId: "m1@lid" }];
   assert.equal(linkChats(marks, {}, { "m1@lid": "‏Mom" }), marks, "a direction mark is not a rename");
+
+  /* While WhatsApp loads, a saved contact's title is its phone number. */
+  const named = [{ name: "Grandma", chatId: "h1@lid" }];
+  assert.equal(linkChats(named, {}, { "h1@lid": "+1 555 010 2040" }), named, "a name never turns into a phone number");
+  assert.equal(linkChats(named, {}, { "h1@lid": "‎+1 (555) 010-2030‏" }), named, "formatted numbers with marks count too");
+  const unsaved = [{ name: "+44 7700 900123", chatId: "u1@lid" }];
+  assert.equal(linkChats(unsaved, {}, { "u1@lid": "Sam" })[0].name, "Sam", "saving a contact renames its pin");
+  assert.equal(linkChats(named, {}, { "h1@lid": "Mom 2" })[0].name, "Mom 2", "a real rename with digits still follows");
 
   const refreshed = refreshPins(linked, [{ name: "Mom", unread: 2, muted: false }], 5);
   assert.equal(refreshed[0].chatId, "m1@lid", "refreshing unread counts keeps the link");
@@ -337,8 +345,8 @@ test("palette ranking prefers prefixes, word starts and runs, and ignores case a
   assert.ok(fuzzyScore("wo", "Work") > fuzzyScore("wo", "Hello world"));
   assert.ok(fuzzyScore("wor", "Hello world") > fuzzyScore("wor", "aw orchid r"));
   assert.ok(fuzzyScore("jose", "José Silva") > 0);
-  assert.ok(fuzzyScore("rmli", "rmli orders طلبات رملي") > fuzzyScore("rmli", "random mail list"));
-  assert.ok(fuzzyScore("5406", "+966 50 681 5406") > 0);
+  assert.ok(fuzzyScore("acme", "acme orders طلبات أكمي") > fuzzyScore("acme", "a cat named me"));
+  assert.ok(fuzzyScore("5406", "+1 555 010 5406") > 0);
   assert.equal(fuzzyScore("", "anything"), 1);
 });
 

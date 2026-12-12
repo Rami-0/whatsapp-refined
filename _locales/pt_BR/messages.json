@@ -893,5 +893,8 @@
   },
   "whatsNew_1_5_2": {
     "message": "Conversas fixadas e adiadas continuam vinculadas quando você renomeia o contato ou o grupo.\nAbrir uma conversa fixada ou adiada é instantâneo e não faz mais a pesquisa do WhatsApp piscar."
+  },
+  "whatsNew_1_5_3": {
+    "message": "Conversas fixadas e adiadas não mostram mais um número de telefone por um instante enquanto o WhatsApp carrega."
   }
 }

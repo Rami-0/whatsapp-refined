@@ -6,6 +6,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.3] — 2026-12-12
+
+### Fixed
+
+- **Pinned contacts no longer flash as phone numbers when WhatsApp loads.**
+  Until the phone's contact names sync, WhatsApp briefly titles saved
+  contacts by their number; Refined took that for a rename and showed (and
+  stored) the number for a few seconds. A pin's name now never changes into
+  a bare phone number.
+
 ## [1.5.2] — 2026-12-08
 
 ### Fixed
