@@ -8,7 +8,7 @@
     "description": "Short extension name. Brand name — keep untranslated."
   },
   "appDesc": {
-    "message": "レイアウト調整、プライバシーぼかし、キーボードショートカットで、WhatsApp Web を落ち着いた安心の作業画面に。",
+    "message": "WhatsApp Web をもっと見やすく、もっとプライベートに。レイアウト調整、プライバシーぼかし、キーボードショートカットを追加します。",
     "description": "Store/extension description. Must stay under 132 characters."
   },
   "settingsTitle": {
@@ -16,7 +16,7 @@
     "description": "Title of the settings page and drawer."
   },
   "aboutTagline": {
-    "message": "WhatsApp Web をもっと落ち着いた作業空間に。",
+    "message": "WhatsApp Web を、落ち着いて使える場所に。",
     "description": "Tagline under the extension name in the toolbar popup."
   },
   "extensionStatus": {
@@ -36,7 +36,7 @@
     "description": "Help text when enabled."
   },
   "pausedHelp": {
-    "message": "有効にすると、保存済みの表示設定が復元されます。",
+    "message": "有効にすると、保存した表示設定に戻ります。",
     "description": "Help text when disabled."
   },
   "pauseButton": {
@@ -68,7 +68,7 @@
     "description": "Value in privacy summary row about data."
   },
   "accessLabel": {
-    "message": "アクセス",
+    "message": "アクセス先",
     "description": "Label in privacy summary row."
   },
   "accessValue": {
@@ -84,7 +84,7 @@
     "description": "Accessible name for the extension-details section."
   },
   "linksAria": {
-    "message": "プロジェクトのリンク",
+    "message": "プロジェクト関連リンク",
     "description": "Accessible name for the project links row."
   },
   "reviewLink": {
@@ -104,11 +104,11 @@
     "description": "Button that restarts the extension to apply a downloaded update."
   },
   "updateUpToDate": {
-    "message": "最新",
+    "message": "最新版",
     "description": "Badge shown when the installed version is current."
   },
   "updateReady": {
-    "message": "更新準備完了",
+    "message": "更新があります",
     "description": "Badge shown when a newer version has been downloaded."
   },
   "updateChecking": {
@@ -130,7 +130,7 @@
     "description": "Update card heading when the new version number is unknown."
   },
   "updateReadyHelp": {
-    "message": "Chrome がダウンロード済みです。再起動してから、開いている WhatsApp のタブを再読み込みしてください。",
+    "message": "Chrome が更新をダウンロードしました。再起動してから、開いている WhatsApp のタブを再読み込みしてください。",
     "description": "Update card help text. 'Chrome' is a brand name."
   },
   "aboutFooter": {
@@ -138,7 +138,7 @@
     "description": "Footer hint in the toolbar popup."
   },
   "headerTagline": {
-    "message": "自分らしい作業空間に整えましょう。",
+    "message": "自分好みの使い心地に。",
     "description": "Tagline in the settings drawer header."
   },
   "masterToggleTitle": {
@@ -146,7 +146,7 @@
     "description": "Tooltip on the master on/off toggle."
   },
   "tabsAria": {
-    "message": "設定セクション",
+    "message": "設定の項目",
     "description": "Accessible label for the settings tab bar."
   },
   "tabLayout": {
@@ -166,7 +166,7 @@
     "description": "Settings tab name (extension-level options: language and reset)."
   },
   "layoutPanelAria": {
-    "message": "レイアウト設定",
+    "message": "レイアウトの設定",
     "description": "Accessible label for the layout panel."
   },
   "chatFolders": {
@@ -174,7 +174,7 @@
     "description": "Setting group title."
   },
   "chatFoldersHelp": {
-    "message": "WhatsApp のタブをそのまま使うか、サイドバーにまとめます",
+    "message": "WhatsApp のタブをそのまま使うか、サイドバーに移動します",
     "description": "Help text for the chat folders setting."
   },
   "folderLayoutAria": {
@@ -182,19 +182,19 @@
     "description": "Accessible label for the folder layout choice."
   },
   "nativeTabs": {
-    "message": "標準タブ",
+    "message": "WhatsApp のタブ",
     "description": "Folder layout option: WhatsApp's own tabs."
   },
   "whatsappSidebar": {
-    "message": "WhatsApp サイドバー",
+    "message": "WhatsApp のサイドバー",
     "description": "Folder layout option: vertical sidebar."
   },
   "resizablePanel": {
-    "message": "チャットパネルのサイズ変更",
+    "message": "チャットパネルの幅を調整",
     "description": "Setting title."
   },
   "resizablePanelHelp": {
-    "message": "右端をドラッグして調整。ハンドル上では矢印キーも使えます",
+    "message": "右端をいつでもドラッグできます。つまみを選択すれば矢印キーでも調整できます",
     "description": "Help text for the resizable panel setting."
   },
   "panelWidth": {
@@ -216,7 +216,7 @@
     "description": "Accessible label for the interface switches list."
   },
   "messagePreviews": {
-    "message": "メッセージプレビュー",
+    "message": "メッセージのプレビュー",
     "description": "Setting title."
   },
   "messagePreviewsHelp": {
@@ -224,7 +224,7 @@
     "description": "Help text."
   },
   "hideNotification": {
-    "message": "通知の案内を非表示",
+    "message": "通知の案内を非表示にする",
     "description": "Setting title."
   },
   "hideNotificationHelp": {
@@ -232,23 +232,23 @@
     "description": "Help text."
   },
   "hideMetaAI": {
-    "message": "Meta AI を非表示",
+    "message": "Meta AI を非表示にする",
     "description": "Setting title. 'Meta AI' is a product name — keep untranslated."
   },
   "hideMetaAIHelp": {
-    "message": "ナビゲーションの項目を非表示にします",
+    "message": "ナビゲーションからボタンを消します",
     "description": "Help text."
   },
   "hideChannels": {
-    "message": "チャンネルを非表示",
+    "message": "チャンネルを非表示にする",
     "description": "Setting title. 'Channels' is WhatsApp's feature — use WhatsApp's official localized term."
   },
   "hideChannelsHelp": {
-    "message": "ナビゲーションの項目を非表示にします",
+    "message": "ナビゲーションからボタンを消します",
     "description": "Help text."
   },
   "privacyPanelAria": {
-    "message": "プライバシー設定",
+    "message": "プライバシーの設定",
     "description": "Accessible label for the privacy panel."
   },
   "privacyMode": {
@@ -256,7 +256,7 @@
     "description": "Master privacy toggle title; also used as a shortcut row label."
   },
   "privacyModeHelp": {
-    "message": "「ショートカット」に表示される OS 別のキー操作で切り替えます",
+    "message": "「ショートカット」タブにある、お使いの OS 用のキーで切り替えられます",
     "description": "Help text for the privacy mode toggle."
   },
   "privacyBlurAria": {
@@ -264,19 +264,19 @@
     "description": "Accessible label for the blur switches list."
   },
   "blurPreviews": {
-    "message": "チャットプレビューをぼかす",
+    "message": "チャットのプレビューをぼかす",
     "description": "Setting title."
   },
   "blurPreviewsHelp": {
-    "message": "最新メッセージのテキストを保護します",
+    "message": "最近のメッセージの内容を隠します",
     "description": "Help text."
   },
   "blurMessages": {
-    "message": "開いたメッセージをぼかす",
+    "message": "開いているチャットのメッセージをぼかす",
     "description": "Setting title."
   },
   "blurMessagesHelp": {
-    "message": "会話の吹き出しを隠します",
+    "message": "メッセージの吹き出しを隠します",
     "description": "Help text."
   },
   "blurImages": {
@@ -284,7 +284,7 @@
     "description": "Setting title."
   },
   "blurImagesHelp": {
-    "message": "写真・ステッカー・リンクのサムネイルが対象。絵文字やアイコンは対象外です",
+    "message": "写真、ステッカー、リンクのサムネイルが対象です（絵文字とアイコンは除く）",
     "description": "Help text."
   },
   "blurVideos": {
@@ -292,7 +292,7 @@
     "description": "Setting title."
   },
   "blurVideosHelp": {
-    "message": "動画の映像部分を隠したままにします",
+    "message": "動画は常にぼかして表示します",
     "description": "Help text."
   },
   "blurNames": {
@@ -300,7 +300,7 @@
     "description": "Setting title."
   },
   "blurNamesHelp": {
-    "message": "チャットと会話のタイトル",
+    "message": "チャット一覧と、開いているチャットの名前",
     "description": "Help text."
   },
   "blurAvatars": {
@@ -308,7 +308,7 @@
     "description": "Setting title."
   },
   "blurAvatarsHelp": {
-    "message": "プロフィール写真のみ。文中の絵文字は表示されます",
+    "message": "プロフィール写真だけが対象です。文中の絵文字はそのまま表示されます",
     "description": "Help text."
   },
   "revealOnHover": {
@@ -316,7 +316,7 @@
     "description": "Setting title."
   },
   "revealOnHoverHelp": {
-    "message": "合わせた部分だけを一時的に表示します",
+    "message": "カーソルを合わせた部分だけを一時的に表示します",
     "description": "Help text."
   },
   "blurStrength": {
@@ -344,7 +344,7 @@
     "description": "Platform card title on Linux."
   },
   "platformOther": {
-    "message": "デスクトップのショートカット",
+    "message": "パソコン用のショートカット",
     "description": "Platform card title on other platforms."
   },
   "platformHelpMac": {
@@ -360,7 +360,7 @@
     "description": "Toggle title for the extension's shortcuts. 'Refined' is the brand name."
   },
   "refinedShortcutsHelp": {
-    "message": "WhatsApp のタブにフォーカスがある間だけ有効です",
+    "message": "WhatsApp のタブを使っている間だけ有効です",
     "description": "Help text."
   },
   "shortcutListAria": {
@@ -372,7 +372,7 @@
     "description": "Shortcut row title."
   },
   "focusSearchHelp": {
-    "message": "WhatsApp の検索ボックスに移動します",
+    "message": "WhatsApp の検索にすぐ移動します",
     "description": "Help text."
   },
   "newChat": {
@@ -380,7 +380,7 @@
     "description": "Shortcut row title."
   },
   "newChatHelp": {
-    "message": "WhatsApp の新規チャット画面を開きます",
+    "message": "WhatsApp の「新規チャット」を開きます",
     "description": "Help text."
   },
   "folderCycle": {
@@ -388,11 +388,11 @@
     "description": "Shortcut row title."
   },
   "folderCycleHelp": {
-    "message": "標準タブまたはサイドバーのフォルダを切り替えます",
+    "message": "WhatsApp 内のタブ、またはサイドバーのフォルダを順に切り替えます",
     "description": "Help text."
   },
   "privacyShortcutHelp": {
-    "message": "保護中のコンテンツをぼかす／表示します",
+    "message": "保護対象の内容をぼかす／表示する",
     "description": "Help text for the privacy mode shortcut row."
   },
   "refinedSettings": {
@@ -400,15 +400,15 @@
     "description": "Shortcut row title; opens this settings drawer. 'Refined' is the brand name."
   },
   "refinedSettingsHelp": {
-    "message": "この設定パネルを開閉します",
+    "message": "このパネルを開く／閉じる",
     "description": "Help text."
   },
   "shortcutNote": {
-    "message": "WhatsApp 標準のキーボードショートカットはそのまま使えます。Escape キーで設定パネルを閉じられます。",
+    "message": "WhatsApp 本来のキーボードショートカットは、これまでどおり使えます。設定パネルを閉じるには Escape キーを押してください。",
     "description": "Note under the shortcut list. Keep the key name Escape."
   },
   "footerSaved": {
-    "message": "このブラウザ内にのみ保存されます",
+    "message": "このブラウザにのみ保存されます",
     "description": "Footer note about where settings are stored."
   },
   "resetDefaults": {
@@ -416,7 +416,7 @@
     "description": "Button that restores default settings."
   },
   "resetDefaultsHelp": {
-    "message": "Refined のすべての項目を初期状態に戻します",
+    "message": "Refined のすべての項目を最初の状態に戻します",
     "description": "Help text under the reset-defaults row."
   },
   "resetAction": {
@@ -428,7 +428,7 @@
     "description": "Heading of the confirmation dialog shown before resetting."
   },
   "resetConfirmBody": {
-    "message": "Refined のすべての項目が既定値に戻ります。WhatsApp のアカウント、チャット、メッセージには影響しません。",
+    "message": "Refined のすべての項目が初期設定に戻ります。WhatsApp のアカウント、チャット、メッセージには影響しません。",
     "description": "Body text of the reset confirmation dialog."
   },
   "cancel": {
@@ -440,7 +440,7 @@
     "description": "Setting title for the manual language picker."
   },
   "languageHelp": {
-    "message": "選択しない場合はブラウザの言語に従います",
+    "message": "選択しない場合は、ブラウザの言語で表示します",
     "description": "Help text for the language picker."
   },
   "languageAuto": {
@@ -452,11 +452,11 @@
     "description": "Accessible label for the injected folder sidebar."
   },
   "toolsAria": {
-    "message": "Refined WhatsApp™ Web ツール",
+    "message": "Refined WhatsApp™ Web のツール",
     "description": "Accessible label for the injected action buttons. Brand name — keep untranslated."
   },
   "togglePrivacyAria": {
-    "message": "プライバシーモードを切り替え",
+    "message": "プライバシーモードのオン／オフを切り替える",
     "description": "Label/tooltip for the privacy button in WhatsApp's sidebar."
   },
   "privacyLabel": {
@@ -476,7 +476,7 @@
     "description": "Label for the drawer close button."
   },
   "resizePanelAria": {
-    "message": "チャットパネルのサイズを変更",
+    "message": "チャットパネルの幅を変更",
     "description": "Accessible label for the drag handle that resizes the chat panel."
   },
   "openListsMenu": {
@@ -511,7 +511,7 @@
     }
   },
   "reviewAsk": {
-    "message": "Refined を気に入っていただけましたか？まだでしたら、Chrome ウェブストアでの短いレビューがほかの方の発見につながります。"
+    "message": "Refined はお役に立っていますか？まだレビューを書いていない方は、Chrome ウェブストアでひとことお寄せください。ほかの方が Refined を見つけるきっかけになります。"
   },
   "reviewNotNow": {
     "message": "後で"
@@ -520,16 +520,16 @@
     "message": "閉じる"
   },
   "whatsNew_1_3_1": {
-    "message": "WhatsApp の最新アップデート後もフォルダのサイドバーが再び動作します。\nWhatsApp がフィルタバーの名前を変えてもフォルダを検出できるようになりました。"
+    "message": "WhatsApp の最新アップデート後に使えなくなっていたフォルダのサイドバーが、再び動作するようになりました。\nWhatsApp がフィルタバーの名前を変えても、フォルダを見つけられるようになりました。"
   },
   "whatsNew_1_3_2": {
-    "message": "Windows と Linux では、プライバシーモードが Alt+Shift+P、Refined の設定が Alt+Shift+カンマ になりました。\nWhatsApp 本来の Ctrl+Alt+P（プロフィール）と Ctrl+Alt+カンマ（設定）が再び使えます。"
+    "message": "Windows と Linux では、プライバシーモードのショートカットが Alt+Shift+P、Refined の設定が Alt+Shift+カンマ に変わりました。\nWhatsApp 本来の Ctrl+Alt+P（プロフィール）と Ctrl+Alt+カンマ（設定）が再び使えます。"
   },
   "unpinChat": {
     "message": "固定を解除"
   },
   "pinnedChatAria": {
-    "message": "$NAME$、固定済み",
+    "message": "$NAME$、固定したチャット",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -538,10 +538,10 @@
     }
   },
   "mentionDismiss": {
-    "message": "非表示"
+    "message": "閉じる"
   },
   "mentionAria": {
-    "message": "$NAME$、あなたをメンション",
+    "message": "$NAME$、あなたへのメンションあり",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -550,16 +550,16 @@
     }
   },
   "reminderDue": {
-    "message": "期限"
+    "message": "時間です"
   },
   "reminderDone": {
     "message": "完了"
   },
   "remindMe": {
-    "message": "リマインド"
+    "message": "リマインダーを設定"
   },
   "reminderDueAria": {
-    "message": "$NAME$、リマインドの時間です",
+    "message": "$NAME$、リマインダーの時間です",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -568,7 +568,7 @@
     }
   },
   "reminderAria": {
-    "message": "$NAME$、$TIME$ にリマインド",
+    "message": "$NAME$、リマインダー：$TIME$",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -581,7 +581,7 @@
     }
   },
   "shelfPinned": {
-    "message": "固定"
+    "message": "固定済み"
   },
   "shelfSnoozed": {
     "message": "スヌーズ中"
@@ -590,28 +590,28 @@
     "message": "メンション"
   },
   "mentionsScanning": {
-    "message": "スキャン中…"
+    "message": "検索中…"
   },
   "mentionsScan": {
-    "message": "すべてのチャットをスキャン"
+    "message": "すべてのチャットを検索"
   },
   "chatNotFound": {
-    "message": "このチャットが見つかりません。名前が変わった可能性があります。"
+    "message": "このチャットが見つかりません。名前が変わったのかもしれません。"
   },
   "remindTomorrow": {
     "message": "明日"
   },
   "remindCustom": {
-    "message": "カスタム…"
+    "message": "日時を指定…"
   },
   "reminderSet": {
     "message": "設定"
   },
   "reminderClear": {
-    "message": "リマインドを削除"
+    "message": "リマインダーを削除"
   },
   "pinChat": {
-    "message": "Refined に固定"
+    "message": "Refined で固定"
   },
   "paletteChats": {
     "message": "チャット"
@@ -632,13 +632,13 @@
     "message": "フォルダ"
   },
   "palettePrivacyOff": {
-    "message": "プライバシーモードをオフ"
+    "message": "プライバシーモードをオフにする"
   },
   "palettePrivacyOn": {
-    "message": "プライバシーモードをオン"
+    "message": "プライバシーモードをオンにする"
   },
   "paletteMentions": {
-    "message": "自分へのメンションがあるチャットを表示"
+    "message": "自分がメンションされたチャットを表示"
   },
   "paletteSettings": {
     "message": "Refined の設定を開く"
@@ -656,37 +656,37 @@
     }
   },
   "paletteEmpty": {
-    "message": "一致なし"
+    "message": "見つかりませんでした"
   },
   "paletteTitle": {
-    "message": "Refined コマンドパレット"
+    "message": "Refined のコマンドパレット"
   },
   "palettePlaceholder": {
-    "message": "チャットへ移動、またはコマンドを実行…"
+    "message": "チャットを探す、またはコマンドを実行…"
   },
   "tabTools": {
     "message": "ツール"
   },
   "toolsPanelAria": {
-    "message": "チャットツール"
+    "message": "チャット用ツール"
   },
   "pinsSetting": {
-    "message": "無制限の固定"
+    "message": "チャットを無制限に固定"
   },
   "pinsSettingHelp": {
-    "message": "行から任意のチャットを固定し、ドラッグで並べ替え"
+    "message": "一覧からどのチャットでも固定でき、ドラッグで並べ替えられます"
   },
   "remindersSetting": {
-    "message": "チャットのリマインド"
+    "message": "チャットのリマインダー"
   },
   "remindersSettingHelp": {
-    "message": "チャットをスヌーズし、時間になったら戻す"
+    "message": "チャットをスヌーズすると、指定した時間に再び表示されます"
   },
   "reminderNotificationsSetting": {
-    "message": "リマインドの通知"
+    "message": "リマインダーの通知"
   },
   "reminderNotificationsHelp": {
-    "message": "WhatsApp を閉じていても通知"
+    "message": "WhatsApp を閉じているときもお知らせします"
   },
   "paletteSetting": {
     "message": "コマンドパレット"
@@ -695,13 +695,13 @@
     "message": "メンションのまとめ"
   },
   "mentionsSettingHelp": {
-    "message": "@メンションされたチャットを集める"
+    "message": "@ でメンションされたチャットをまとめて表示します"
   },
   "reminderNotificationTitle": {
-    "message": "リマインド"
+    "message": "リマインダー"
   },
   "whatsNew_1_4_0": {
-    "message": "チャット一覧の上に好きなだけチャットを固定し、ドラッグで自由に並べ替えられます。\n「リマインド」でチャットをスヌーズすると、時間になったらスヌーズ中の一覧に戻ります。\nCmd/Ctrl+K で Refined のコマンドパレット、Shift を加えると WhatsApp 本来の検索が開きます。\nあなたを @メンションしたチャットは「メンション」にまとまります。\nWhatsApp Business のラベルがフォルダバーにそれぞれの色で表示されます。"
+    "message": "チャット一覧の上に好きなだけチャットを固定し、ドラッグで自由に並べ替えられます。\n「リマインダーを設定」でチャットをスヌーズすると、時間になったときに「スヌーズ中」の一覧に再び表示されます。\nCmd/Ctrl+K で Refined のコマンドパレットが開きます。Shift も一緒に押すと、WhatsApp 本来の検索が開きます。\n@ でメンションされたチャットは「メンション」にまとまります。\nWhatsApp Business のラベルが、フォルダバーにそれぞれの色で表示されます。"
   },
   "mentionsEmpty": {
     "message": "未読のメンションはありません"
@@ -711,11 +711,11 @@
     "description": "Button on a due-reminder alert (system notification and in-page card) that opens the chat."
   },
   "reminderSnooze1h": {
-    "message": "1時間スヌーズ",
+    "message": "1 時間スヌーズ",
     "description": "Button on a due-reminder alert that pushes the reminder back by one hour."
   },
   "testNotificationBody": {
-    "message": "Refined の通知は正常に動作しています。",
+    "message": "Refined の通知は正常に届いています。",
     "description": "Body of the test notification sent from settings."
   },
   "testNotification": {
@@ -723,11 +723,11 @@
     "description": "Settings row title for sending a test notification."
   },
   "testNotificationHelp": {
-    "message": "今すぐ送信して、通知が画面に届くか確認します",
+    "message": "今すぐ 1 件送信して、通知が画面に表示されるか確認します",
     "description": "Help text under the test-notification row."
   },
   "testNotificationAction": {
-    "message": "テスト送信",
+    "message": "テストを送信",
     "description": "Button that sends a test notification."
   },
   "testNotificationSending": {
@@ -739,15 +739,15 @@
     "description": "Status after the test notification was sent; followed by a hint on where to allow notifications."
   },
   "testNotificationHintMac": {
-    "message": "表示されませんか？システム設定 → 通知を開き、お使いのブラウザを選んで「通知を許可」をオンにしてください。",
+    "message": "表示されませんか？「システム設定」→「通知」でお使いのブラウザを選び、「通知を許可」をオンにしてください。",
     "description": "macOS hint when a sent test notification did not appear."
   },
   "testNotificationHintWindows": {
-    "message": "表示されませんか？設定 → システム → 通知を開き、お使いのブラウザの通知をオンにしてください。",
+    "message": "表示されませんか？「設定」→「システム」→「通知」で、お使いのブラウザの通知をオンにしてください。",
     "description": "Windows hint when a sent test notification did not appear."
   },
   "testNotificationHintOther": {
-    "message": "表示されませんか？システム設定でブラウザの通知を許可してください。",
+    "message": "表示されませんか？システムの設定で、ブラウザからの通知を許可してください。",
     "description": "Hint on other systems when a sent test notification did not appear."
   },
   "testNotificationChrome": {
@@ -755,19 +755,19 @@
     "description": "Error when the browser itself denies notifications to the extension."
   },
   "testNotificationPermission": {
-    "message": "先にリマインドの通知をオンにしてください。",
+    "message": "先に「リマインダーの通知」をオンにしてください。",
     "description": "Error when the notification permission is not granted."
   },
   "testNotificationFailed": {
-    "message": "通知を送信できませんでした。ブラウザを再起動してからもう一度お試しください。",
+    "message": "通知を送信できませんでした。ブラウザを再起動して、もう一度お試しください。",
     "description": "Generic error for the test notification."
   },
   "presetsSetting": {
-    "message": "リマインドの時間",
+    "message": "リマインダーの時間",
     "description": "Settings block title: the times offered by the Remind me menu."
   },
   "presetsSettingHelp": {
-    "message": "「リマインド」メニューに最大5件表示されます。1件削除して空きを作ってください。",
+    "message": "「リマインダーを設定」メニューに表示できるのは 5 件までです。追加するには、どれかを削除してください。",
     "description": "Help text for the reminder-times block."
   },
   "presetAmountAria": {
@@ -803,19 +803,19 @@
     "description": "Button that adds a reminder time."
   },
   "presetsEmpty": {
-    "message": "カスタムの日時のみ",
+    "message": "日時の指定のみ",
     "description": "Shown when every preset was removed; the menu then offers only the date picker."
   },
   "presetsFull": {
-    "message": "5件です。追加するには1件削除してください。",
+    "message": "すでに 5 件あります。追加するには、どれかを削除してください。",
     "description": "Shown when five reminder times are saved."
   },
   "presetsInvalid": {
-    "message": "1分から1年の間で指定してください。",
+    "message": "1 分から 1 年までの間で指定してください。",
     "description": "Shown for an out-of-range reminder time."
   },
   "presetsDuplicate": {
-    "message": "その時間はすでにリストにあります。",
+    "message": "その時間はすでに一覧にあります。",
     "description": "Shown when adding a reminder time that exists."
   },
   "paletteShortcutHelp": {
@@ -823,15 +823,15 @@
     "description": "Help text for the command palette shortcut row."
   },
   "whatsappSearchShortcut": {
-    "message": "WhatsApp 検索",
+    "message": "WhatsApp の検索",
     "description": "Shortcut row: WhatsApp's own extended search."
   },
   "whatsappSearchShortcutHelp": {
-    "message": "WhatsApp 本来の Cmd/Ctrl+K は Shift 付きに変わりました",
+    "message": "WhatsApp 本来の Cmd/Ctrl+K は、Shift を加えて使います",
     "description": "Help text: WhatsApp's search shortcut now needs Shift."
   },
   "releaseNotes": {
-    "message": "リリースノート",
+    "message": "更新履歴",
     "description": "Settings row and dialog title listing what changed in each version."
   },
   "releaseNotesAction": {
@@ -843,19 +843,19 @@
     "description": "Tag next to the installed version in the release notes."
   },
   "restoreSettings": {
-    "message": "以前の設定を復元",
+    "message": "前の設定に戻す",
     "description": "Settings row offering to undo the last reset."
   },
   "restoreAction": {
-    "message": "復元",
+    "message": "元に戻す",
     "description": "Button that restores the settings saved before the last reset."
   },
   "resetBackupNote": {
-    "message": "現在の設定は保存されるので、ワンクリックで復元できます。",
+    "message": "現在の設定は保存されるので、ワンクリックで元に戻せます。",
     "description": "Line in the reset confirmation dialog."
   },
   "presetRemoveAria": {
-    "message": "$LABEL$を削除",
+    "message": "「$LABEL$」を削除",
     "description": "Accessible name of the button removing a reminder time.",
     "placeholders": {
       "label": {
@@ -875,7 +875,7 @@
     }
   },
   "restoreHelp": {
-    "message": "$WHEN$のリセット前に保存",
+    "message": "リセット前に保存（$WHEN$）",
     "description": "Help text under the restore row with the date of the reset.",
     "placeholders": {
       "when": {
@@ -885,16 +885,16 @@
     }
   },
   "whatsNew_1_5_0": {
-    "message": "「リマインド」の時間を自由に設定できます。設定で「3分」や「3日」などを最大5件まで追加できます。\n期限になったリマインドは WhatsApp 上にカードで表示され、システム通知は「チャットを開く」と「スヌーズ」ボタン付きで画面に残ります。\n設定からテスト通知を送って、通知が届くか確認できます。\nコマンドパレットはショートカットに移動し、キーもそこに一覧されます。\n全バージョンのリリースノートは設定にあります。\nリセットしても設定のバックアップが残り、ワンクリックで復元できます。",
+    "message": "リマインダーの時間を自分で決められるようになりました。「3 分」や「3 日」などを設定で 5 件まで追加できます。\n時間になると WhatsApp 上にカードが表示され、システム通知も「チャットを開く」と「スヌーズ」のボタン付きで画面に残ります。\n設定からテスト通知を送信して、通知が届くか確認できます。\nコマンドパレットは「ショートカット」に移りました。使うキーもそこで確認できます。\nすべてのバージョンの更新履歴を「設定」で見られます。\nリセットしても設定のバックアップが残るので、ワンクリックで元に戻せます。",
     "description": "Release notes for 1.5.0, one note per line."
   },
   "whatsNew_1_5_1": {
-    "message": "「メッセージを検索」を開いているときに、固定・スヌーズ中・メンションの一覧がちらつかなくなりました。"
+    "message": "メッセージの検索を開いているときに、「固定済み」「スヌーズ中」「メンション」の一覧がちらつかなくなりました。"
   },
   "whatsNew_1_5_2": {
-    "message": "連絡先やグループの名前を変えても、固定・スヌーズ中のチャットはリンクされたままになりました。\n固定・スヌーズ中のチャットがすぐに開き、WhatsAppの検索が一瞬表示されることもなくなりました。"
+    "message": "連絡先やグループの名前を変えても、固定したチャットやスヌーズ中のチャットとのつながりが保たれます。\n固定したチャットやスヌーズ中のチャットがすぐに開き、WhatsApp の検索が一瞬表示されることもなくなりました。"
   },
   "whatsNew_1_5_3": {
-    "message": "WhatsApp の読み込み中に、固定・スヌーズ中のチャットが一瞬電話番号で表示されることはなくなりました。"
+    "message": "WhatsApp の読み込み中に、固定したチャットやスヌーズ中のチャットが一瞬電話番号で表示されることがなくなりました。"
   }
 }

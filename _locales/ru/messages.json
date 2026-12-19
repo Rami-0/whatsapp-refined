@@ -8,7 +8,7 @@
     "description": "Short extension name. Brand name — keep untranslated."
   },
   "appDesc": {
-    "message": "Сделайте WhatsApp Web спокойнее и приватнее: настройка макета, размытие и горячие клавиши.",
+    "message": "Больше спокойствия и приватности в WhatsApp Web: удобный вид, размытие личного и горячие клавиши.",
     "description": "Store/extension description. Must stay under 132 characters."
   },
   "settingsTitle": {
@@ -16,7 +16,7 @@
     "description": "Title of the settings page and drawer."
   },
   "aboutTagline": {
-    "message": "Более спокойное пространство для WhatsApp Web.",
+    "message": "WhatsApp Web, в котором спокойнее работать.",
     "description": "Tagline under the extension name in the toolbar popup."
   },
   "extensionStatus": {
@@ -32,11 +32,11 @@
     "description": "Heading when the extension is disabled."
   },
   "activeHelp": {
-    "message": "Ваши настройки макета и приватности применены.",
+    "message": "Ваши настройки вида и приватности действуют.",
     "description": "Help text when enabled."
   },
   "pausedHelp": {
-    "message": "Включите, чтобы восстановить сохранённые настройки интерфейса.",
+    "message": "Включите его, чтобы вернуться к сохранённым настройкам.",
     "description": "Help text when disabled."
   },
   "pauseButton": {
@@ -48,15 +48,15 @@
     "description": "Button that enables the extension."
   },
   "stateActive": {
-    "message": "Включено",
+    "message": "Работает",
     "description": "Tooltip on the state dot when enabled."
   },
   "statePaused": {
-    "message": "Приостановлено",
+    "message": "Приостановлен",
     "description": "Tooltip on the state dot when disabled."
   },
   "privacySummaryAria": {
-    "message": "Сводка о приватности",
+    "message": "Коротко о приватности",
     "description": "Accessible label for the privacy details section."
   },
   "dataLabel": {
@@ -104,15 +104,15 @@
     "description": "Button that restarts the extension to apply a downloaded update."
   },
   "updateUpToDate": {
-    "message": "Обновлений нет",
+    "message": "Последняя версия",
     "description": "Badge shown when the installed version is current."
   },
   "updateReady": {
-    "message": "Обновление готово",
+    "message": "Есть обновление",
     "description": "Badge shown when a newer version has been downloaded."
   },
   "updateChecking": {
-    "message": "Проверка…",
+    "message": "Проверяем…",
     "description": "Badge shown while the update check is in flight."
   },
   "updateVersionReady": {
@@ -130,15 +130,15 @@
     "description": "Update card heading when the new version number is unknown."
   },
   "updateReadyHelp": {
-    "message": "Chrome уже скачал его. Перезапустите, затем обновите открытые вкладки WhatsApp.",
+    "message": "Chrome скачал обновление. Перезапустите расширение, затем обновите открытые вкладки WhatsApp.",
     "description": "Update card help text. 'Chrome' is a brand name."
   },
   "aboutFooter": {
-    "message": "Откройте Refined с помощью кнопки «Настройки» в боковой панели WhatsApp.",
+    "message": "Refined открывается кнопкой «Настройки» на боковой панели WhatsApp.",
     "description": "Footer hint in the toolbar popup."
   },
   "headerTagline": {
-    "message": "Настройте рабочее пространство под себя.",
+    "message": "Настройте всё под себя.",
     "description": "Tagline in the settings drawer header."
   },
   "masterToggleTitle": {
@@ -150,7 +150,7 @@
     "description": "Accessible label for the settings tab bar."
   },
   "tabLayout": {
-    "message": "Макет",
+    "message": "Вид",
     "description": "Settings tab name."
   },
   "tabPrivacy": {
@@ -166,7 +166,7 @@
     "description": "Settings tab name (extension-level options: language and reset)."
   },
   "layoutPanelAria": {
-    "message": "Настройки макета",
+    "message": "Настройки вида",
     "description": "Accessible label for the layout panel."
   },
   "chatFolders": {
@@ -174,7 +174,7 @@
     "description": "Setting group title."
   },
   "chatFoldersHelp": {
-    "message": "Оставьте вкладки WhatsApp или перенесите их в боковую панель",
+    "message": "Оставьте вкладки WhatsApp на месте или перенесите их на боковую панель",
     "description": "Help text for the chat folders setting."
   },
   "folderLayoutAria": {
@@ -182,7 +182,7 @@
     "description": "Accessible label for the folder layout choice."
   },
   "nativeTabs": {
-    "message": "Стандартные вкладки",
+    "message": "Вкладки WhatsApp",
     "description": "Folder layout option: WhatsApp's own tabs."
   },
   "whatsappSidebar": {
@@ -190,11 +190,11 @@
     "description": "Folder layout option: vertical sidebar."
   },
   "resizablePanel": {
-    "message": "Изменение размера панели чатов",
+    "message": "Регулируемая ширина панели чатов",
     "description": "Setting title."
   },
   "resizablePanelHelp": {
-    "message": "Перетаскивайте правый край в любой момент; на разделителе работают клавиши со стрелками",
+    "message": "Потяните за правый край в любой момент или выберите разделитель и нажимайте стрелки",
     "description": "Help text for the resizable panel setting."
   },
   "panelWidth": {
@@ -216,19 +216,19 @@
     "description": "Accessible label for the interface switches list."
   },
   "messagePreviews": {
-    "message": "Предпросмотр сообщений",
+    "message": "Текст сообщений в списке",
     "description": "Setting title."
   },
   "messagePreviewsHelp": {
-    "message": "Показывать последнее сообщение в списке чатов",
+    "message": "Показывает последнее сообщение каждого чата",
     "description": "Help text."
   },
   "hideNotification": {
-    "message": "Скрыть запрос на уведомления",
+    "message": "Скрыть просьбу включить уведомления",
     "description": "Setting title."
   },
   "hideNotificationHelp": {
-    "message": "Убрать баннер «Включить уведомления»",
+    "message": "Убирает баннер «Включить уведомления»",
     "description": "Help text."
   },
   "hideMetaAI": {
@@ -236,15 +236,15 @@
     "description": "Setting title. 'Meta AI' is a product name — keep untranslated."
   },
   "hideMetaAIHelp": {
-    "message": "Убрать его из панели навигации",
+    "message": "Убирает кнопку с панели навигации",
     "description": "Help text."
   },
   "hideChannels": {
-    "message": "Скрыть Каналы",
+    "message": "Скрыть каналы",
     "description": "Setting title. 'Channels' is WhatsApp's feature — use WhatsApp's official localized term."
   },
   "hideChannelsHelp": {
-    "message": "Убрать их из панели навигации",
+    "message": "Убирает кнопку с панели навигации",
     "description": "Help text."
   },
   "privacyPanelAria": {
@@ -256,7 +256,7 @@
     "description": "Master privacy toggle title; also used as a shortcut row label."
   },
   "privacyModeHelp": {
-    "message": "Используйте сочетание клавиш из раздела «Клавиши»",
+    "message": "Сочетание для вашей системы указано в разделе «Клавиши»",
     "description": "Help text for the privacy mode toggle."
   },
   "privacyBlurAria": {
@@ -264,19 +264,19 @@
     "description": "Accessible label for the blur switches list."
   },
   "blurPreviews": {
-    "message": "Размывать предпросмотр чатов",
+    "message": "Размывать текст в списке чатов",
     "description": "Setting title."
   },
   "blurPreviewsHelp": {
-    "message": "Защищает текст последних сообщений",
+    "message": "Прячет текст последних сообщений",
     "description": "Help text."
   },
   "blurMessages": {
-    "message": "Размывать открытые сообщения",
+    "message": "Размывать открытый чат",
     "description": "Setting title."
   },
   "blurMessagesHelp": {
-    "message": "Скрывает сообщения в открытом чате",
+    "message": "Прячет облачка сообщений",
     "description": "Help text."
   },
   "blurImages": {
@@ -284,7 +284,7 @@
     "description": "Setting title."
   },
   "blurImagesHelp": {
-    "message": "Фото, стикеры и миниатюры ссылок; эмодзи и значки не затрагиваются",
+    "message": "Фото, стикеры и миниатюры ссылок, но не эмодзи и значки",
     "description": "Help text."
   },
   "blurVideos": {
@@ -292,7 +292,7 @@
     "description": "Setting title."
   },
   "blurVideosHelp": {
-    "message": "Видео остаются размытыми",
+    "message": "Видео остаётся размытым",
     "description": "Help text."
   },
   "blurNames": {
@@ -300,7 +300,7 @@
     "description": "Setting title."
   },
   "blurNamesHelp": {
-    "message": "Названия чатов и открытой переписки",
+    "message": "Имена в списке и в открытом чате",
     "description": "Help text."
   },
   "blurAvatars": {
@@ -308,7 +308,7 @@
     "description": "Setting title."
   },
   "blurAvatarsHelp": {
-    "message": "Только фото профиля; эмодзи в тексте остаются видимыми",
+    "message": "Только фото профиля; эмодзи в тексте видны",
     "description": "Help text."
   },
   "revealOnHover": {
@@ -316,7 +316,7 @@
     "description": "Setting title."
   },
   "revealOnHoverHelp": {
-    "message": "Временно показывает только то, на что наведён курсор",
+    "message": "Ненадолго открывает только то, на что вы навели курсор",
     "description": "Help text."
   },
   "blurStrength": {
@@ -324,7 +324,7 @@
     "description": "Setting title for the blur slider."
   },
   "shortcutsPanelAria": {
-    "message": "Горячие клавиши",
+    "message": "Сочетания клавиш",
     "description": "Accessible label for the shortcuts panel."
   },
   "settingsPanelAria": {
@@ -344,7 +344,7 @@
     "description": "Platform card title on Linux."
   },
   "platformOther": {
-    "message": "Сочетания для компьютера",
+    "message": "Сочетания клавиш",
     "description": "Platform card title on other platforms."
   },
   "platformHelpMac": {
@@ -356,7 +356,7 @@
     "description": "Platform card help on non-macOS. Keep key names Ctrl/Alt."
   },
   "refinedShortcuts": {
-    "message": "Сочетания Refined",
+    "message": "Сочетания клавиш Refined",
     "description": "Toggle title for the extension's shortcuts. 'Refined' is the brand name."
   },
   "refinedShortcutsHelp": {
@@ -364,7 +364,7 @@
     "description": "Help text."
   },
   "shortcutListAria": {
-    "message": "Доступные горячие клавиши",
+    "message": "Доступные сочетания клавиш",
     "description": "Accessible label for the shortcut list."
   },
   "focusSearch": {
@@ -372,7 +372,7 @@
     "description": "Shortcut row title."
   },
   "focusSearchHelp": {
-    "message": "Ставит курсор в строку поиска WhatsApp",
+    "message": "Сразу переходит к поиску WhatsApp",
     "description": "Help text."
   },
   "newChat": {
@@ -380,7 +380,7 @@
     "description": "Shortcut row title."
   },
   "newChatHelp": {
-    "message": "Открывает панель «Новый чат» WhatsApp",
+    "message": "Открывает в WhatsApp панель «Новый чат»",
     "description": "Help text."
   },
   "folderCycle": {
@@ -388,11 +388,11 @@
     "description": "Shortcut row title."
   },
   "folderCycleHelp": {
-    "message": "Переключает стандартные вкладки или папки боковой панели",
+    "message": "Переключает вкладки внутри WhatsApp или папки на боковой панели",
     "description": "Help text."
   },
   "privacyShortcutHelp": {
-    "message": "Размыть или показать защищённый контент",
+    "message": "Размывает или показывает скрытое",
     "description": "Help text for the privacy mode shortcut row."
   },
   "refinedSettings": {
@@ -400,15 +400,15 @@
     "description": "Shortcut row title; opens this settings drawer. 'Refined' is the brand name."
   },
   "refinedSettingsHelp": {
-    "message": "Открыть или закрыть панель настроек",
+    "message": "Открывает или закрывает эту панель",
     "description": "Help text."
   },
   "shortcutNote": {
-    "message": "Собственные сочетания клавиш WhatsApp продолжают работать без изменений. Нажмите Escape, чтобы закрыть панель настроек.",
+    "message": "Сочетания клавиш самого WhatsApp работают как раньше. Чтобы закрыть панель настроек, нажмите Escape.",
     "description": "Note under the shortcut list. Keep the key name Escape."
   },
   "footerSaved": {
-    "message": "Сохраняется локально в этом браузере",
+    "message": "Хранится только в этом браузере",
     "description": "Footer note about where settings are stored."
   },
   "resetDefaults": {
@@ -416,7 +416,7 @@
     "description": "Button that restores default settings."
   },
   "resetDefaultsHelp": {
-    "message": "Возвращает все параметры Refined к исходным значениям",
+    "message": "Возвращает все параметры Refined к исходным",
     "description": "Help text under the reset-defaults row."
   },
   "resetAction": {
@@ -428,7 +428,7 @@
     "description": "Heading of the confirmation dialog shown before resetting."
   },
   "resetConfirmBody": {
-    "message": "Все параметры Refined вернутся к значениям по умолчанию. Аккаунт WhatsApp, чаты и сообщения останутся без изменений.",
+    "message": "Все параметры Refined вернутся к значениям по умолчанию. Аккаунт WhatsApp, чаты и сообщения не изменятся.",
     "description": "Body text of the reset confirmation dialog."
   },
   "cancel": {
@@ -440,7 +440,7 @@
     "description": "Setting title for the manual language picker."
   },
   "languageHelp": {
-    "message": "Используется язык браузера, если не выбран другой",
+    "message": "Как в браузере, если не выбрать другой",
     "description": "Help text for the language picker."
   },
   "languageAuto": {
@@ -456,7 +456,7 @@
     "description": "Accessible label for the injected action buttons. Brand name — keep untranslated."
   },
   "togglePrivacyAria": {
-    "message": "Переключить режим приватности",
+    "message": "Включить или выключить режим приватности",
     "description": "Label/tooltip for the privacy button in WhatsApp's sidebar."
   },
   "privacyLabel": {
@@ -511,7 +511,7 @@
     }
   },
   "reviewAsk": {
-    "message": "Нравится Refined? Если вы ещё не оставили отзыв, короткий отзыв в Chrome Web Store поможет другим его найти."
+    "message": "Нравится Refined? Если вы ещё не писали отзыв, оставьте пару слов в Chrome Web Store — так о расширении узнают другие."
   },
   "reviewNotNow": {
     "message": "Не сейчас"
@@ -520,16 +520,16 @@
     "message": "Закрыть"
   },
   "whatsNew_1_3_1": {
-    "message": "Боковая панель папок снова работает после последнего обновления WhatsApp.\nПапки находятся, даже если WhatsApp переименует панель фильтров."
+    "message": "Боковая панель с папками снова работает после последнего обновления WhatsApp.\nТеперь папки находятся, даже если WhatsApp переименует панель фильтров."
   },
   "whatsNew_1_3_2": {
-    "message": "В Windows и Linux режим конфиденциальности теперь Alt+Shift+P, а настройки Refined — Alt+Shift+Запятая.\nСобственные сочетания WhatsApp Ctrl+Alt+P (Профиль) и Ctrl+Alt+Запятая (Настройки) снова работают."
+    "message": "В Windows и Linux режим приватности теперь включается сочетанием Alt+Shift+P, а настройки Refined открываются сочетанием Alt+Shift+Запятая.\nСочетания самого WhatsApp — Ctrl+Alt+P (Профиль) и Ctrl+Alt+Запятая (Настройки) — снова работают."
   },
   "unpinChat": {
     "message": "Открепить"
   },
   "pinnedChatAria": {
-    "message": "$NAME$, закреплён",
+    "message": "$NAME$, чат закреплён",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -541,7 +541,7 @@
     "message": "Скрыть"
   },
   "mentionAria": {
-    "message": "$NAME$, упомянул вас",
+    "message": "$NAME$, вас упомянули",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -559,7 +559,7 @@
     "message": "Напомнить"
   },
   "reminderDueAria": {
-    "message": "$NAME$, время напоминания",
+    "message": "$NAME$, пришло время напоминания",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -568,7 +568,7 @@
     }
   },
   "reminderAria": {
-    "message": "$NAME$, напоминание в $TIME$",
+    "message": "$NAME$, напоминание: $TIME$",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -593,7 +593,7 @@
     "message": "Поиск…"
   },
   "mentionsScan": {
-    "message": "Проверить все чаты"
+    "message": "Искать во всех чатах"
   },
   "chatNotFound": {
     "message": "Чат не найден. Возможно, его переименовали."
@@ -602,10 +602,10 @@
     "message": "Завтра"
   },
   "remindCustom": {
-    "message": "Своё время…"
+    "message": "Выбрать время…"
   },
   "reminderSet": {
-    "message": "Задать"
+    "message": "Сохранить"
   },
   "reminderClear": {
     "message": "Удалить напоминание"
@@ -632,13 +632,13 @@
     "message": "Папки"
   },
   "palettePrivacyOff": {
-    "message": "Выключить режим конфиденциальности"
+    "message": "Выключить режим приватности"
   },
   "palettePrivacyOn": {
-    "message": "Включить режим конфиденциальности"
+    "message": "Включить режим приватности"
   },
   "paletteMentions": {
-    "message": "Показать чаты с упоминаниями меня"
+    "message": "Показать чаты, где меня упомянули"
   },
   "paletteSettings": {
     "message": "Открыть настройки Refined"
@@ -659,49 +659,49 @@
     "message": "Ничего не найдено"
   },
   "paletteTitle": {
-    "message": "Палитра команд Refined"
+    "message": "Панель команд Refined"
   },
   "palettePlaceholder": {
-    "message": "Перейти к чату или выполнить команду…"
+    "message": "Найти чат или выполнить команду…"
   },
   "tabTools": {
     "message": "Инструменты"
   },
   "toolsPanelAria": {
-    "message": "Инструменты чатов"
+    "message": "Инструменты для чатов"
   },
   "pinsSetting": {
-    "message": "Неограниченное закрепление"
+    "message": "Закрепление без ограничений"
   },
   "pinsSettingHelp": {
-    "message": "Закрепляйте любой чат из его строки и перетаскивайте для порядка"
+    "message": "Закрепите любой чат прямо в списке и перетащите его на нужное место"
   },
   "remindersSetting": {
     "message": "Напоминания о чатах"
   },
   "remindersSettingHelp": {
-    "message": "Отложите чат и верните его в нужное время"
+    "message": "Отложите чат, и он снова появится в нужное время"
   },
   "reminderNotificationsSetting": {
     "message": "Уведомления о напоминаниях"
   },
   "reminderNotificationsHelp": {
-    "message": "Сообщать и при закрытом WhatsApp"
+    "message": "Приходят, даже когда WhatsApp закрыт"
   },
   "paletteSetting": {
-    "message": "Палитра команд"
+    "message": "Панель команд"
   },
   "mentionsSetting": {
-    "message": "Сводка упоминаний"
+    "message": "Все упоминания вместе"
   },
   "mentionsSettingHelp": {
-    "message": "Собирает чаты, где вас @упомянули"
+    "message": "Собирает чаты, где вас упомянули через @"
   },
   "reminderNotificationTitle": {
     "message": "Напоминание"
   },
   "whatsNew_1_4_0": {
-    "message": "Закрепляйте сколько угодно чатов над списком и расставляйте их перетаскиванием.\n«Напомнить» откладывает чат; в нужное время он вернётся в «Отложенные».\nCmd/Ctrl+K открывает палитру команд Refined; с Shift — собственный поиск WhatsApp.\nЧаты, где вас @упомянули, собираются в «Упоминаниях».\nЯрлыки WhatsApp Business показываются в панели папок своими цветами."
+    "message": "Закрепляйте над списком сколько угодно чатов и перетаскивайте их в любом порядке.\n«Напомнить» откладывает чат: в нужное время он снова появится в списке «Отложенные».\nCmd/Ctrl+K открывает панель команд Refined, а вместе с Shift — поиск самого WhatsApp.\nЧаты, где вас упомянули через @, собраны в разделе «Упоминания».\nЯрлыки WhatsApp Business видны на панели папок, каждый своего цвета."
   },
   "mentionsEmpty": {
     "message": "Непрочитанных упоминаний нет"
@@ -723,7 +723,7 @@
     "description": "Settings row title for sending a test notification."
   },
   "testNotificationHelp": {
-    "message": "Отправьте одно сейчас, чтобы убедиться, что оповещения доходят до экрана",
+    "message": "Отправьте уведомление сейчас и проверьте, появится ли оно на экране",
     "description": "Help text under the test-notification row."
   },
   "testNotificationAction": {
@@ -731,7 +731,7 @@
     "description": "Button that sends a test notification."
   },
   "testNotificationSending": {
-    "message": "Отправка…",
+    "message": "Отправляем…",
     "description": "Status while the test notification is being sent."
   },
   "testNotificationSent": {
@@ -747,27 +747,27 @@
     "description": "Windows hint when a sent test notification did not appear."
   },
   "testNotificationHintOther": {
-    "message": "Ничего не появилось? Разрешите уведомления для браузера в настройках системы.",
+    "message": "Ничего не появилось? Разрешите браузеру показывать уведомления в настройках системы.",
     "description": "Hint on other systems when a sent test notification did not appear."
   },
   "testNotificationChrome": {
-    "message": "Браузер блокирует уведомления Refined. Разрешите их в его настройках уведомлений.",
+    "message": "Браузер блокирует уведомления Refined. Разрешите их в настройках уведомлений браузера.",
     "description": "Error when the browser itself denies notifications to the extension."
   },
   "testNotificationPermission": {
-    "message": "Сначала включите уведомления о напоминаниях.",
+    "message": "Сначала включите «Уведомления о напоминаниях».",
     "description": "Error when the notification permission is not granted."
   },
   "testNotificationFailed": {
-    "message": "Не удалось отправить уведомление. Повторите попытку после перезапуска браузера.",
+    "message": "Не удалось отправить уведомление. Перезапустите браузер и попробуйте ещё раз.",
     "description": "Generic error for the test notification."
   },
   "presetsSetting": {
-    "message": "Время напоминаний",
+    "message": "Варианты напоминаний",
     "description": "Settings block title: the times offered by the Remind me menu."
   },
   "presetsSettingHelp": {
-    "message": "В меню «Напомнить» показывается до 5. Удалите одно, чтобы освободить место.",
+    "message": "В меню «Напомнить» помещается до 5 вариантов. Чтобы освободить место, удалите один.",
     "description": "Help text for the reminder-times block."
   },
   "presetAmountAria": {
@@ -775,7 +775,7 @@
     "description": "Accessible name of the number field for a new reminder time."
   },
   "presetUnitAria": {
-    "message": "Единица",
+    "message": "Единица времени",
     "description": "Accessible name of the unit picker for a new reminder time."
   },
   "presetMinutes": {
@@ -795,7 +795,7 @@
     "description": "Unit option for a new reminder time."
   },
   "presetTomorrow": {
-    "message": "Завтра 9:00",
+    "message": "Завтра в 9:00",
     "description": "Option for a reminder time of 09:00 the next day."
   },
   "presetAdd": {
@@ -803,23 +803,23 @@
     "description": "Button that adds a reminder time."
   },
   "presetsEmpty": {
-    "message": "Только своя дата и время",
+    "message": "Только дата и время на выбор",
     "description": "Shown when every preset was removed; the menu then offers only the date picker."
   },
   "presetsFull": {
-    "message": "Уже 5. Удалите одно, чтобы добавить другое.",
+    "message": "Уже 5 вариантов. Чтобы добавить новый, удалите один.",
     "description": "Shown when five reminder times are saved."
   },
   "presetsInvalid": {
-    "message": "Выберите время от 1 минуты до 1 года.",
+    "message": "Выберите срок от 1 минуты до 1 года.",
     "description": "Shown for an out-of-range reminder time."
   },
   "presetsDuplicate": {
-    "message": "Это время уже есть в списке.",
+    "message": "Такой вариант уже есть в списке.",
     "description": "Shown when adding a reminder time that exists."
   },
   "paletteShortcutHelp": {
-    "message": "Поиск чатов, папок и действий",
+    "message": "Находит чаты, папки и действия",
     "description": "Help text for the command palette shortcut row."
   },
   "whatsappSearchShortcut": {
@@ -827,11 +827,11 @@
     "description": "Shortcut row: WhatsApp's own extended search."
   },
   "whatsappSearchShortcutHelp": {
-    "message": "Собственный Cmd/Ctrl+K WhatsApp, теперь с Shift",
+    "message": "Cmd/Ctrl+K из WhatsApp, теперь вместе с Shift",
     "description": "Help text: WhatsApp's search shortcut now needs Shift."
   },
   "releaseNotes": {
-    "message": "Список изменений",
+    "message": "Что нового в версиях",
     "description": "Settings row and dialog title listing what changed in each version."
   },
   "releaseNotesAction": {
@@ -851,7 +851,7 @@
     "description": "Button that restores the settings saved before the last reset."
   },
   "resetBackupNote": {
-    "message": "Текущие настройки сохраняются, так что их можно вернуть одним щелчком.",
+    "message": "Текущие настройки сохранятся, и вы сможете вернуть их одним нажатием.",
     "description": "Line in the reset confirmation dialog."
   },
   "presetRemoveAria": {
@@ -865,7 +865,7 @@
     }
   },
   "releaseNotesHelp": {
-    "message": "Версия $VERSION$ · что менялось в каждом обновлении",
+    "message": "Версия $VERSION$ · изменения в каждом обновлении",
     "description": "Help text under the release notes row.",
     "placeholders": {
       "version": {
@@ -875,7 +875,7 @@
     }
   },
   "restoreHelp": {
-    "message": "Сохранено перед сбросом $WHEN$",
+    "message": "Сохранены перед сбросом: $WHEN$",
     "description": "Help text under the restore row with the date of the reset.",
     "placeholders": {
       "when": {
@@ -885,16 +885,16 @@
     }
   },
   "whatsNew_1_5_0": {
-    "message": "Время в меню «Напомнить» задаёте вы: добавьте в настройках, например, 3 минуты или 3 дня, до пяти.\nСработавшее напоминание теперь показывает карточку в WhatsApp, а системные уведомления остаются на экране с кнопками «Открыть чат» и «Отложить».\nОтправьте тестовое уведомление из настроек, чтобы проверить, что оповещения до вас доходят.\nПалитра команд теперь в разделе «Клавиши»; там же указаны её сочетания.\nСписок изменений для каждой версии есть в настройках.\nСброс сохраняет копию ваших настроек, и их можно вернуть одним щелчком.",
+    "message": "Теперь варианты в меню «Напомнить» выбираете вы: добавьте в настройках до пяти, например 3 минуты или 3 дня.\nКогда приходит время напоминания, в WhatsApp появляется карточка, а системное уведомление остаётся на экране с кнопками «Открыть чат» и «Отложить».\nОтправьте пробное уведомление из настроек и проверьте, доходят ли они до вас.\nПанель команд теперь в разделе «Клавиши», там же указаны её сочетания.\nИзменения во всех версиях описаны в настройках.\nПри сбросе сохраняется копия ваших настроек, которую можно вернуть одним нажатием.",
     "description": "Release notes for 1.5.0, one note per line."
   },
   "whatsNew_1_5_1": {
-    "message": "Списки «Закреплённые», «Отложенные» и «Упоминания» больше не мерцают, пока открыт «Поиск сообщений»."
+    "message": "Списки «Закреплённые», «Отложенные» и «Упоминания» больше не мерцают, когда открыт поиск по сообщениям."
   },
   "whatsNew_1_5_2": {
-    "message": "Закреплённые и отложенные чаты остаются связанными, даже если переименовать контакт или группу.\nЗакреплённый или отложенный чат открывается сразу, без мелькания поиска WhatsApp."
+    "message": "Закреплённые и отложенные чаты сохраняют привязку, даже если переименовать контакт или группу.\nЗакреплённые и отложенные чаты открываются мгновенно, без мелькания поиска WhatsApp."
   },
   "whatsNew_1_5_3": {
-    "message": "Закреплённые и отложенные чаты больше не показывают на мгновение номер телефона во время загрузки WhatsApp."
+    "message": "Пока WhatsApp загружается, вместо закреплённых и отложенных чатов больше не мелькает номер телефона."
   }
 }

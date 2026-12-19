@@ -8,7 +8,7 @@
     "description": "Short extension name. Brand name — keep untranslated."
   },
   "appDesc": {
-    "message": "透過原生質感的版面控制、隱私模糊和鍵盤快速鍵，讓 WhatsApp Web 更清爽、更私密。",
+    "message": "讓 WhatsApp Web 更清爽、更有隱私：自由調整版面、一鍵模糊私人內容，還有順手的鍵盤快速鍵。",
     "description": "Store/extension description. Must stay under 132 characters."
   },
   "settingsTitle": {
@@ -16,7 +16,7 @@
     "description": "Title of the settings page and drawer."
   },
   "aboutTagline": {
-    "message": "更清爽的 WhatsApp Web 工作空間。",
+    "message": "讓 WhatsApp Web 用起來更清爽。",
     "description": "Tagline under the extension name in the toolbar popup."
   },
   "extensionStatus": {
@@ -32,11 +32,11 @@
     "description": "Heading when the extension is disabled."
   },
   "activeHelp": {
-    "message": "已套用你的版面和隱私設定。",
+    "message": "你的版面和隱私設定已經生效。",
     "description": "Help text when enabled."
   },
   "pausedHelp": {
-    "message": "啟用後即可還原你儲存的介面設定。",
+    "message": "啟用後，就會套回你先前儲存的介面設定。",
     "description": "Help text when disabled."
   },
   "pauseButton": {
@@ -56,7 +56,7 @@
     "description": "Tooltip on the state dot when disabled."
   },
   "privacySummaryAria": {
-    "message": "隱私摘要",
+    "message": "隱私總覽",
     "description": "Accessible label for the privacy details section."
   },
   "dataLabel": {
@@ -64,7 +64,7 @@
     "description": "Label in privacy summary row."
   },
   "dataValue": {
-    "message": "僅保留在你的裝置上",
+    "message": "只存在你的裝置上",
     "description": "Value in privacy summary row about data."
   },
   "accessLabel": {
@@ -72,7 +72,7 @@
     "description": "Label in privacy summary row."
   },
   "accessValue": {
-    "message": "僅限 WhatsApp Web",
+    "message": "僅 WhatsApp Web",
     "description": "Value in privacy summary row about site access."
   },
   "versionLabel": {
@@ -84,15 +84,15 @@
     "description": "Accessible name for the extension-details section."
   },
   "linksAria": {
-    "message": "專案連結",
+    "message": "專案相關連結",
     "description": "Accessible name for the project links row."
   },
   "reviewLink": {
-    "message": "留下評價",
+    "message": "撰寫評論",
     "description": "Tooltip and accessible name of the icon-only link to the extension's store reviews."
   },
   "featureRequestLink": {
-    "message": "建議新功能",
+    "message": "提出功能建議",
     "description": "Tooltip and accessible name of the icon-only link that opens a GitHub feature request."
   },
   "githubLink": {
@@ -104,11 +104,11 @@
     "description": "Button that restarts the extension to apply a downloaded update."
   },
   "updateUpToDate": {
-    "message": "已是最新",
+    "message": "已是最新版本",
     "description": "Badge shown when the installed version is current."
   },
   "updateReady": {
-    "message": "更新就緒",
+    "message": "有可用的更新",
     "description": "Badge shown when a newer version has been downloaded."
   },
   "updateChecking": {
@@ -116,7 +116,7 @@
     "description": "Badge shown while the update check is in flight."
   },
   "updateVersionReady": {
-    "message": "版本 $VERSION$ 已就緒",
+    "message": "$VERSION$ 版已準備就緒",
     "description": "Update card heading naming the new version. Keep the $VERSION$ placeholder.",
     "placeholders": {
       "version": {
@@ -126,19 +126,19 @@
     }
   },
   "updateGenericReady": {
-    "message": "新版本已就緒",
+    "message": "更新已準備就緒",
     "description": "Update card heading when the new version number is unknown."
   },
   "updateReadyHelp": {
-    "message": "Chrome 已下載更新。重新啟動後請重新整理已開啟的 WhatsApp 分頁。",
+    "message": "Chrome 已下載更新。請重新啟動擴充功能，再重新整理已開啟的 WhatsApp 分頁。",
     "description": "Update card help text. 'Chrome' is a brand name."
   },
   "aboutFooter": {
-    "message": "在 WhatsApp 側邊欄中點按「設定」按鈕即可開啟 Refined。",
+    "message": "按一下 WhatsApp 側邊欄的「設定」按鈕，就能開啟 Refined。",
     "description": "Footer hint in the toolbar popup."
   },
   "headerTagline": {
-    "message": "讓工作空間更符合你的風格。",
+    "message": "打造順手的工作空間。",
     "description": "Tagline in the settings drawer header."
   },
   "masterToggleTitle": {
@@ -174,7 +174,7 @@
     "description": "Setting group title."
   },
   "chatFoldersHelp": {
-    "message": "保留 WhatsApp 分頁，或將其移至側邊欄",
+    "message": "保留 WhatsApp 原本的分頁，或移到側邊欄",
     "description": "Help text for the chat folders setting."
   },
   "folderLayoutAria": {
@@ -182,7 +182,7 @@
     "description": "Accessible label for the folder layout choice."
   },
   "nativeTabs": {
-    "message": "內建分頁",
+    "message": "WhatsApp 原有分頁",
     "description": "Folder layout option: WhatsApp's own tabs."
   },
   "whatsappSidebar": {
@@ -190,11 +190,11 @@
     "description": "Folder layout option: vertical sidebar."
   },
   "resizablePanel": {
-    "message": "可調整寬度的聊天面板",
+    "message": "調整聊天面板寬度",
     "description": "Setting title."
   },
   "resizablePanelHelp": {
-    "message": "隨時拖曳右側邊緣；焦點在控制點上時也可用方向鍵",
+    "message": "隨時都能拖曳右側邊緣，也可以選取控制點後按方向鍵調整",
     "description": "Help text for the resizable panel setting."
   },
   "panelWidth": {
@@ -220,15 +220,15 @@
     "description": "Setting title."
   },
   "messagePreviewsHelp": {
-    "message": "在聊天清單中顯示最後一則訊息",
+    "message": "在聊天清單中顯示最新一則訊息",
     "description": "Help text."
   },
   "hideNotification": {
-    "message": "隱藏通知提示",
+    "message": "隱藏開啟通知的提示",
     "description": "Setting title."
   },
   "hideNotificationHelp": {
-    "message": "移除「開啟通知」橫幅",
+    "message": "不再顯示「開啟通知」橫幅",
     "description": "Help text."
   },
   "hideMetaAI": {
@@ -236,7 +236,7 @@
     "description": "Setting title. 'Meta AI' is a product name — keep untranslated."
   },
   "hideMetaAIHelp": {
-    "message": "從導覽列移除",
+    "message": "從導覽列移除它的按鈕",
     "description": "Help text."
   },
   "hideChannels": {
@@ -244,7 +244,7 @@
     "description": "Setting title. 'Channels' is WhatsApp's feature — use WhatsApp's official localized term."
   },
   "hideChannelsHelp": {
-    "message": "從導覽列移除",
+    "message": "從導覽列移除它的按鈕",
     "description": "Help text."
   },
   "privacyPanelAria": {
@@ -256,7 +256,7 @@
     "description": "Master privacy toggle title; also used as a shortcut row label."
   },
   "privacyModeHelp": {
-    "message": "使用「快速鍵」分頁中對應系統的快速鍵",
+    "message": "請在「快速鍵」中查看適用於你系統的快速鍵",
     "description": "Help text for the privacy mode toggle."
   },
   "privacyBlurAria": {
@@ -268,15 +268,15 @@
     "description": "Setting title."
   },
   "blurPreviewsHelp": {
-    "message": "保護最近訊息的文字",
+    "message": "遮住最近訊息的內容",
     "description": "Help text."
   },
   "blurMessages": {
-    "message": "模糊已開啟的訊息",
+    "message": "模糊目前聊天中的訊息",
     "description": "Setting title."
   },
   "blurMessagesHelp": {
-    "message": "隱藏對話泡泡",
+    "message": "遮住訊息泡泡",
     "description": "Help text."
   },
   "blurImages": {
@@ -284,7 +284,7 @@
     "description": "Setting title."
   },
   "blurImagesHelp": {
-    "message": "相片、貼圖和連結縮圖；不含表情符號和圖示",
+    "message": "包含相片、貼圖和連結縮圖，不含表情符號和圖示",
     "description": "Help text."
   },
   "blurVideos": {
@@ -292,7 +292,7 @@
     "description": "Setting title."
   },
   "blurVideosHelp": {
-    "message": "影片畫面保持模糊",
+    "message": "影片會一直保持模糊",
     "description": "Help text."
   },
   "blurNames": {
@@ -300,7 +300,7 @@
     "description": "Setting title."
   },
   "blurNamesHelp": {
-    "message": "聊天和對話名稱",
+    "message": "聊天清單和目前聊天中的名稱",
     "description": "Help text."
   },
   "blurAvatars": {
@@ -308,19 +308,19 @@
     "description": "Setting title."
   },
   "blurAvatarsHelp": {
-    "message": "僅大頭貼照；行內表情符號仍會顯示",
+    "message": "只模糊大頭貼照，文字中的表情符號仍會顯示",
     "description": "Help text."
   },
   "revealOnHover": {
-    "message": "游標懸停時顯示",
+    "message": "滑鼠移過時顯示",
     "description": "Setting title."
   },
   "revealOnHoverHelp": {
-    "message": "僅暫時顯示游標指向的內容",
+    "message": "只暫時顯示滑鼠指到的內容",
     "description": "Help text."
   },
   "blurStrength": {
-    "message": "模糊強度",
+    "message": "模糊程度",
     "description": "Setting title for the blur slider."
   },
   "shortcutsPanelAria": {
@@ -344,7 +344,7 @@
     "description": "Platform card title on Linux."
   },
   "platformOther": {
-    "message": "桌面快速鍵",
+    "message": "電腦快速鍵",
     "description": "Platform card title on other platforms."
   },
   "platformHelpMac": {
@@ -360,7 +360,7 @@
     "description": "Toggle title for the extension's shortcuts. 'Refined' is the brand name."
   },
   "refinedShortcutsHelp": {
-    "message": "只在 WhatsApp 分頁使用中時生效",
+    "message": "在 WhatsApp 分頁中操作時有效",
     "description": "Help text."
   },
   "shortcutListAria": {
@@ -368,19 +368,19 @@
     "description": "Accessible label for the shortcut list."
   },
   "focusSearch": {
-    "message": "跳到搜尋框",
+    "message": "跳到搜尋",
     "description": "Shortcut row title."
   },
   "focusSearchHelp": {
-    "message": "將游標移至 WhatsApp 的搜尋框",
+    "message": "直接跳到 WhatsApp 搜尋",
     "description": "Help text."
   },
   "newChat": {
-    "message": "新聊天",
+    "message": "新增聊天",
     "description": "Shortcut row title."
   },
   "newChatHelp": {
-    "message": "開啟 WhatsApp 內建的新聊天面板",
+    "message": "開啟 WhatsApp 的新增聊天面板",
     "description": "Help text."
   },
   "folderCycle": {
@@ -388,7 +388,7 @@
     "description": "Shortcut row title."
   },
   "folderCycleHelp": {
-    "message": "在內建分頁或側邊欄資料夾之間循環切換",
+    "message": "依序切換 WhatsApp 原有分頁或側邊欄資料夾",
     "description": "Help text."
   },
   "privacyShortcutHelp": {
@@ -400,11 +400,11 @@
     "description": "Shortcut row title; opens this settings drawer. 'Refined' is the brand name."
   },
   "refinedSettingsHelp": {
-    "message": "開啟或關閉此設定面板",
+    "message": "開啟或關閉這個面板",
     "description": "Help text."
   },
   "shortcutNote": {
-    "message": "WhatsApp 本身的鍵盤快速鍵不受影響。按 Escape 即可關閉設定面板。",
+    "message": "WhatsApp 內建的快速鍵仍可照常使用。按 Escape 即可關閉設定面板。",
     "description": "Note under the shortcut list. Keep the key name Escape."
   },
   "footerSaved": {
@@ -412,11 +412,11 @@
     "description": "Footer note about where settings are stored."
   },
   "resetDefaults": {
-    "message": "重設為預設值",
+    "message": "還原預設值",
     "description": "Button that restores default settings."
   },
   "resetDefaultsHelp": {
-    "message": "將 Refined 的所有選項還原成初始狀態",
+    "message": "將 Refined 的所有選項恢復成最初的狀態",
     "description": "Help text under the reset-defaults row."
   },
   "resetAction": {
@@ -428,7 +428,7 @@
     "description": "Heading of the confirmation dialog shown before resetting."
   },
   "resetConfirmBody": {
-    "message": "Refined 的所有選項都會恢復為預設值。你的 WhatsApp 帳號、聊天和訊息不受影響。",
+    "message": "Refined 的所有選項都會恢復為預設值。你的 WhatsApp 帳號、聊天和訊息都不會受到影響。",
     "description": "Body text of the reset confirmation dialog."
   },
   "cancel": {
@@ -440,7 +440,7 @@
     "description": "Setting title for the manual language picker."
   },
   "languageHelp": {
-    "message": "未選擇時會跟隨瀏覽器語言",
+    "message": "若未選擇，則使用瀏覽器的語言",
     "description": "Help text for the language picker."
   },
   "languageAuto": {
@@ -456,7 +456,7 @@
     "description": "Accessible label for the injected action buttons. Brand name — keep untranslated."
   },
   "togglePrivacyAria": {
-    "message": "切換隱私模式",
+    "message": "開啟或關閉隱私模式",
     "description": "Label/tooltip for the privacy button in WhatsApp's sidebar."
   },
   "privacyLabel": {
@@ -488,7 +488,7 @@
     "description": "Rail label for the folder overflow button that opens WhatsApp's lists."
   },
   "folderUnread": {
-    "message": "$FOLDER$，$COUNT$ 則未讀",
+    "message": "$FOLDER$，$COUNT$ 個未讀",
     "description": "Accessible label for a folder with unread chats. Keep both placeholders.",
     "placeholders": {
       "folder": {
@@ -502,7 +502,7 @@
     }
   },
   "whatsNewTitle": {
-    "message": "Refined $VERSION$ 新功能",
+    "message": "Refined $VERSION$ 的新功能",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -511,7 +511,7 @@
     }
   },
   "reviewAsk": {
-    "message": "喜歡 Refined 嗎？如果還沒評論過，在 Chrome 線上應用程式商店留下簡短評論，能幫助更多人發現它。"
+    "message": "喜歡 Refined 嗎？如果你還沒寫過評論，歡迎到 Chrome 線上應用程式商店留下幾句話，讓更多人認識它。"
   },
   "reviewNotNow": {
     "message": "稍後再說"
@@ -520,10 +520,10 @@
     "message": "關閉"
   },
   "whatsNew_1_3_1": {
-    "message": "WhatsApp 最新更新後，資料夾側邊欄已恢復正常。\n即使 WhatsApp 重新命名篩選列，也能找到資料夾。"
+    "message": "WhatsApp 最近一次更新後失效的資料夾側邊欄，現在又能正常使用了。\n即使 WhatsApp 更改篩選列的名稱，現在也找得到資料夾。"
   },
   "whatsNew_1_3_2": {
-    "message": "在 Windows 和 Linux 上，隱私模式改為 Alt+Shift+P，Refined 設定改為 Alt+Shift+逗號。\nWhatsApp 內建的 Ctrl+Alt+P（個人資料）和 Ctrl+Alt+逗號（設定）恢復可用。"
+    "message": "在 Windows 和 Linux 上，隱私模式的快速鍵改為 Alt+Shift+P，Refined 設定則改為 Alt+Shift+逗號。\nWhatsApp 內建的 Ctrl+Alt+P（個人資料）和 Ctrl+Alt+逗號（設定）又能使用了。"
   },
   "unpinChat": {
     "message": "取消釘選"
@@ -541,7 +541,7 @@
     "message": "略過"
   },
   "mentionAria": {
-    "message": "$NAME$，提到了你",
+    "message": "$NAME$，有人提到你",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -568,7 +568,7 @@
     }
   },
   "reminderAria": {
-    "message": "$NAME$，$TIME$ 提醒",
+    "message": "$NAME$，提醒時間：$TIME$",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -581,7 +581,7 @@
     }
   },
   "shelfPinned": {
-    "message": "釘選"
+    "message": "已釘選"
   },
   "shelfSnoozed": {
     "message": "稍後處理"
@@ -590,22 +590,22 @@
     "message": "提及"
   },
   "mentionsScanning": {
-    "message": "掃描中…"
+    "message": "正在尋找…"
   },
   "mentionsScan": {
-    "message": "掃描所有聊天"
+    "message": "在所有聊天中尋找"
   },
   "chatNotFound": {
-    "message": "找不到這個聊天，可能已改名。"
+    "message": "找不到這個聊天，名稱可能已經更改。"
   },
   "remindTomorrow": {
     "message": "明天"
   },
   "remindCustom": {
-    "message": "自訂…"
+    "message": "選擇時間…"
   },
   "reminderSet": {
-    "message": "設定"
+    "message": "確定"
   },
   "reminderClear": {
     "message": "刪除提醒"
@@ -617,16 +617,16 @@
     "message": "聊天"
   },
   "paletteActions": {
-    "message": "操作"
+    "message": "動作"
   },
   "paletteNextUnread": {
     "message": "開啟下一個未讀聊天"
   },
   "paletteUnpinOpen": {
-    "message": "取消釘選此聊天"
+    "message": "取消釘選目前的聊天"
   },
   "palettePinOpen": {
-    "message": "釘選此聊天"
+    "message": "釘選目前的聊天"
   },
   "paletteFolders": {
     "message": "資料夾"
@@ -656,13 +656,13 @@
     }
   },
   "paletteEmpty": {
-    "message": "沒有相符項目"
+    "message": "找不到結果"
   },
   "paletteTitle": {
     "message": "Refined 指令面板"
   },
   "palettePlaceholder": {
-    "message": "跳到聊天或執行指令…"
+    "message": "尋找聊天或執行指令…"
   },
   "tabTools": {
     "message": "工具"
@@ -671,40 +671,40 @@
     "message": "聊天工具"
   },
   "pinsSetting": {
-    "message": "無限釘選"
+    "message": "釘選數量不限"
   },
   "pinsSettingHelp": {
-    "message": "從聊天列釘選任何聊天，拖曳即可排序"
+    "message": "直接在清單中釘選任何聊天，並拖曳排序"
   },
   "remindersSetting": {
     "message": "聊天提醒"
   },
   "remindersSettingHelp": {
-    "message": "暫緩一個聊天，時間到再提醒你"
+    "message": "先把聊天擱著，時間到了會再次顯示"
   },
   "reminderNotificationsSetting": {
     "message": "提醒通知"
   },
   "reminderNotificationsHelp": {
-    "message": "WhatsApp 關閉時也通知"
+    "message": "就算關閉 WhatsApp 也會通知你"
   },
   "paletteSetting": {
     "message": "指令面板"
   },
   "mentionsSetting": {
-    "message": "提及彙整"
+    "message": "彙整提及"
   },
   "mentionsSettingHelp": {
-    "message": "彙整 @提到你的聊天"
+    "message": "集中顯示有人 @ 你的聊天"
   },
   "reminderNotificationTitle": {
     "message": "提醒"
   },
   "whatsNew_1_4_0": {
-    "message": "可以在聊天列表上方釘選任意多個聊天，並拖曳調整順序。\n「提醒我」可暫緩一個聊天，時間到時它會回到「稍後處理」清單。\nCmd/Ctrl+K 開啟 Refined 指令面板；加 Shift 開啟 WhatsApp 內建搜尋。\n@提到你的聊天會彙整到「提及」。\nWhatsApp Business 標籤會以各自的顏色顯示在資料夾列中。"
+    "message": "你可以在聊天清單上方釘選任意數量的聊天，並拖曳調整順序。\n用「提醒我」可以先把聊天擱著，時間到了就會重新出現在「稍後處理」中。\n按 Cmd/Ctrl+K 開啟 Refined 指令面板；加按 Shift 則開啟 WhatsApp 內建的搜尋。\n有人 @ 你的聊天會集中顯示在「提及」中。\nWhatsApp Business 標籤會以各自的顏色顯示在資料夾列中。"
   },
   "mentionsEmpty": {
-    "message": "沒有未讀提及"
+    "message": "沒有未讀的提及"
   },
   "reminderOpenChat": {
     "message": "開啟聊天",
@@ -715,7 +715,7 @@
     "description": "Button on a due-reminder alert that pushes the reminder back by one hour."
   },
   "testNotificationBody": {
-    "message": "Refined 通知運作正常。",
+    "message": "Refined 的通知可以正常顯示。",
     "description": "Body of the test notification sent from settings."
   },
   "testNotification": {
@@ -723,7 +723,7 @@
     "description": "Settings row title for sending a test notification."
   },
   "testNotificationHelp": {
-    "message": "立即傳送一則，檢查提醒是否會顯示在螢幕上",
+    "message": "立即傳送一則，看看螢幕上是否會顯示通知",
     "description": "Help text under the test-notification row."
   },
   "testNotificationAction": {
@@ -731,7 +731,7 @@
     "description": "Button that sends a test notification."
   },
   "testNotificationSending": {
-    "message": "傳送中…",
+    "message": "正在傳送…",
     "description": "Status while the test notification is being sent."
   },
   "testNotificationSent": {
@@ -739,27 +739,27 @@
     "description": "Status after the test notification was sent; followed by a hint on where to allow notifications."
   },
   "testNotificationHintMac": {
-    "message": "沒有看到？開啟「系統設定 → 通知」，選擇你的瀏覽器並開啟「允許通知」。",
+    "message": "沒看到通知？請開啟「系統設定」→「通知」，選擇你的瀏覽器，再開啟「允許通知」。",
     "description": "macOS hint when a sent test notification did not appear."
   },
   "testNotificationHintWindows": {
-    "message": "沒有看到？開啟「設定 → 系統 → 通知」，為你的瀏覽器開啟通知。",
+    "message": "沒看到通知？請開啟「設定」→「系統」→「通知」，再為你的瀏覽器開啟通知。",
     "description": "Windows hint when a sent test notification did not appear."
   },
   "testNotificationHintOther": {
-    "message": "沒有看到？請在系統設定中允許瀏覽器的通知。",
+    "message": "沒看到通知？請在系統設定中允許瀏覽器傳送通知。",
     "description": "Hint on other systems when a sent test notification did not appear."
   },
   "testNotificationChrome": {
-    "message": "瀏覽器正在封鎖 Refined 的通知。請在其通知設定中允許。",
+    "message": "瀏覽器封鎖了 Refined 的通知。請在瀏覽器的通知設定中允許。",
     "description": "Error when the browser itself denies notifications to the extension."
   },
   "testNotificationPermission": {
-    "message": "請先開啟提醒通知。",
+    "message": "請先開啟「提醒通知」。",
     "description": "Error when the notification permission is not granted."
   },
   "testNotificationFailed": {
-    "message": "無法傳送通知。請重新啟動瀏覽器後再試。",
+    "message": "無法傳送通知。請重新啟動瀏覽器，然後再試一次。",
     "description": "Generic error for the test notification."
   },
   "presetsSetting": {
@@ -767,11 +767,11 @@
     "description": "Settings block title: the times offered by the Remind me menu."
   },
   "presetsSettingHelp": {
-    "message": "「提醒我」選單最多顯示 5 個。刪除一個以騰出空間。",
+    "message": "「提醒我」選單最多顯示 5 個時間。如要新增，請先移除一個。",
     "description": "Help text for the reminder-times block."
   },
   "presetAmountAria": {
-    "message": "數量",
+    "message": "數值",
     "description": "Accessible name of the number field for a new reminder time."
   },
   "presetUnitAria": {
@@ -803,23 +803,23 @@
     "description": "Button that adds a reminder time."
   },
   "presetsEmpty": {
-    "message": "僅自訂日期和時間",
+    "message": "只能自選日期和時間",
     "description": "Shown when every preset was removed; the menu then offers only the date picker."
   },
   "presetsFull": {
-    "message": "已有 5 個。刪除一個後再新增。",
+    "message": "已經有 5 個時間。如要新增，請先移除一個。",
     "description": "Shown when five reminder times are saved."
   },
   "presetsInvalid": {
-    "message": "請選擇 1 分鐘到 1 年之間的時間。",
+    "message": "請選擇 1 分鐘到 1 年之間的時間長度。",
     "description": "Shown for an out-of-range reminder time."
   },
   "presetsDuplicate": {
-    "message": "該時間已在清單中。",
+    "message": "清單中已經有這個時間。",
     "description": "Shown when adding a reminder time that exists."
   },
   "paletteShortcutHelp": {
-    "message": "尋找聊天、資料夾和操作",
+    "message": "尋找聊天、資料夾和動作",
     "description": "Help text for the command palette shortcut row."
   },
   "whatsappSearchShortcut": {
@@ -827,15 +827,15 @@
     "description": "Shortcut row: WhatsApp's own extended search."
   },
   "whatsappSearchShortcutHelp": {
-    "message": "WhatsApp 內建的 Cmd/Ctrl+K，現需加 Shift",
+    "message": "WhatsApp 內建的 Cmd/Ctrl+K，現在要加按 Shift",
     "description": "Help text: WhatsApp's search shortcut now needs Shift."
   },
   "releaseNotes": {
-    "message": "版本說明",
+    "message": "更新內容",
     "description": "Settings row and dialog title listing what changed in each version."
   },
   "releaseNotesAction": {
-    "message": "檢視",
+    "message": "查看",
     "description": "Button that opens the release notes."
   },
   "releaseNotesInstalled": {
@@ -851,11 +851,11 @@
     "description": "Button that restores the settings saved before the last reset."
   },
   "resetBackupNote": {
-    "message": "目前的設定會保留，可一鍵還原。",
+    "message": "目前的設定會保留備份，按一下就能還原。",
     "description": "Line in the reset confirmation dialog."
   },
   "presetRemoveAria": {
-    "message": "移除 $LABEL$",
+    "message": "移除「$LABEL$」",
     "description": "Accessible name of the button removing a reminder time.",
     "placeholders": {
       "label": {
@@ -865,7 +865,7 @@
     }
   },
   "releaseNotesHelp": {
-    "message": "版本 $VERSION$ · 每次更新的變化",
+    "message": "版本 $VERSION$ · 每次更新的內容",
     "description": "Help text under the release notes row.",
     "placeholders": {
       "version": {
@@ -875,7 +875,7 @@
     }
   },
   "restoreHelp": {
-    "message": "重設前已儲存於 $WHEN$",
+    "message": "重設前的備份，儲存於 $WHEN$",
     "description": "Help text under the restore row with the date of the reset.",
     "placeholders": {
       "when": {
@@ -885,16 +885,16 @@
     }
   },
   "whatsNew_1_5_0": {
-    "message": "「提醒我」的時間由你決定：在設定中新增如 3 分鐘或 3 天，最多五個。\n提醒到期時，WhatsApp 中會顯示卡片，系統通知會留在螢幕上，並附有「開啟聊天」和「延後」按鈕。\n在設定中傳送測試通知，檢查提醒是否送達。\n指令面板現在歸入「快速鍵」，按鍵也列在那裡。\n每個版本的說明都在「設定」中。\n重設會保留設定備份，可一鍵還原。",
+    "message": "「提醒我」的時間現在由你決定：可在設定中新增 3 分鐘、3 天等時間，最多五個。\n提醒時間一到，WhatsApp 中會跳出卡片，系統通知也會留在螢幕上，並附上「開啟聊天」和「延後」按鈕。\n你可以在設定中傳送測試通知，看看是否能正常收到。\n指令面板移到了「快速鍵」，按鍵也列在那裡。\n所有版本的更新內容都可以在「設定」中查看。\n重設時會備份你的設定，按一下就能還原。",
     "description": "Release notes for 1.5.0, one note per line."
   },
   "whatsNew_1_5_1": {
-    "message": "開啟「搜尋訊息」時，釘選、稍後處理和提及清單不再閃爍。"
+    "message": "開啟「搜尋訊息」時，「已釘選」、「稍後處理」和「提及」清單不再閃爍。"
   },
   "whatsNew_1_5_2": {
-    "message": "重新命名聯絡人或群組後，釘選和稍後處理的聊天仍會保持連結。\n開啟釘選或稍後處理的聊天現在會立即完成，不再閃現 WhatsApp 搜尋。"
+    "message": "更改聯絡人或群組的名稱後，釘選和稍後處理的聊天仍會保持連結。\n釘選和稍後處理的聊天能立即開啟，WhatsApp 搜尋也不會再一閃而過。"
   },
   "whatsNew_1_5_3": {
-    "message": "WhatsApp 載入時，釘選和稍後處理的聊天不再短暫顯示為電話號碼。"
+    "message": "WhatsApp 載入時，釘選和稍後處理的聊天不會再短暫顯示成電話號碼。"
   }
 }

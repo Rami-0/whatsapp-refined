@@ -8,7 +8,7 @@
     "description": "Short extension name. Brand name — keep untranslated."
   },
   "appDesc": {
-    "message": "Giúp WhatsApp Web gọn gàng và riêng tư hơn: tùy chỉnh bố cục, làm mờ nội dung và phím tắt.",
+    "message": "Giúp WhatsApp Web thoáng và riêng tư hơn với tùy chỉnh bố cục, tính năng làm mờ và phím tắt.",
     "description": "Store/extension description. Must stay under 132 characters."
   },
   "settingsTitle": {
@@ -16,7 +16,7 @@
     "description": "Title of the settings page and drawer."
   },
   "aboutTagline": {
-    "message": "Không gian làm việc gọn gàng hơn cho WhatsApp Web.",
+    "message": "Không gian làm việc nhẹ nhàng hơn cho WhatsApp Web.",
     "description": "Tagline under the extension name in the toolbar popup."
   },
   "extensionStatus": {
@@ -32,11 +32,11 @@
     "description": "Heading when the extension is disabled."
   },
   "activeHelp": {
-    "message": "Tùy chọn bố cục và quyền riêng tư của bạn đang được áp dụng.",
+    "message": "Các tùy chọn bố cục và quyền riêng tư của bạn đang được áp dụng.",
     "description": "Help text when enabled."
   },
   "pausedHelp": {
-    "message": "Bật lại để khôi phục các tùy chọn giao diện đã lưu.",
+    "message": "Bật lại để dùng tiếp các tùy chọn giao diện đã lưu.",
     "description": "Help text when disabled."
   },
   "pauseButton": {
@@ -52,7 +52,7 @@
     "description": "Tooltip on the state dot when enabled."
   },
   "statePaused": {
-    "message": "Đã tạm dừng",
+    "message": "Đang tạm dừng",
     "description": "Tooltip on the state dot when disabled."
   },
   "privacySummaryAria": {
@@ -88,7 +88,7 @@
     "description": "Accessible name for the project links row."
   },
   "reviewLink": {
-    "message": "Để lại đánh giá",
+    "message": "Viết bài đánh giá",
     "description": "Tooltip and accessible name of the icon-only link to the extension's store reviews."
   },
   "featureRequestLink": {
@@ -104,11 +104,11 @@
     "description": "Button that restarts the extension to apply a downloaded update."
   },
   "updateUpToDate": {
-    "message": "Đã cập nhật",
+    "message": "Mới nhất",
     "description": "Badge shown when the installed version is current."
   },
   "updateReady": {
-    "message": "Đã sẵn sàng",
+    "message": "Có bản cập nhật",
     "description": "Badge shown when a newer version has been downloaded."
   },
   "updateChecking": {
@@ -126,19 +126,19 @@
     }
   },
   "updateGenericReady": {
-    "message": "Bản cập nhật đã sẵn sàng",
+    "message": "Có bản cập nhật sẵn sàng",
     "description": "Update card heading when the new version number is unknown."
   },
   "updateReadyHelp": {
-    "message": "Chrome đã tải bản cập nhật về. Hãy khởi động lại rồi tải lại các tab WhatsApp đang mở.",
+    "message": "Chrome đã tải bản cập nhật. Hãy khởi động lại rồi làm mới các tab WhatsApp đang mở.",
     "description": "Update card help text. 'Chrome' is a brand name."
   },
   "aboutFooter": {
-    "message": "Mở Refined từ nút “Cài đặt” trong thanh bên của WhatsApp.",
+    "message": "Mở Refined bằng nút “Cài đặt” trên thanh bên của WhatsApp.",
     "description": "Footer hint in the toolbar popup."
   },
   "headerTagline": {
-    "message": "Biến không gian làm việc thành của riêng bạn.",
+    "message": "Tùy chỉnh không gian làm việc theo ý bạn.",
     "description": "Tagline in the settings drawer header."
   },
   "masterToggleTitle": {
@@ -174,7 +174,7 @@
     "description": "Setting group title."
   },
   "chatFoldersHelp": {
-    "message": "Giữ các tab của WhatsApp hoặc chuyển chúng vào thanh bên",
+    "message": "Giữ nguyên các tab của WhatsApp hoặc chuyển sang thanh bên",
     "description": "Help text for the chat folders setting."
   },
   "folderLayoutAria": {
@@ -182,7 +182,7 @@
     "description": "Accessible label for the folder layout choice."
   },
   "nativeTabs": {
-    "message": "Tab mặc định",
+    "message": "Tab có sẵn",
     "description": "Folder layout option: WhatsApp's own tabs."
   },
   "whatsappSidebar": {
@@ -190,11 +190,11 @@
     "description": "Folder layout option: vertical sidebar."
   },
   "resizablePanel": {
-    "message": "Khung chat có thể đổi kích thước",
+    "message": "Đổi kích thước khung chat",
     "description": "Setting title."
   },
   "resizablePanelHelp": {
-    "message": "Kéo mép phải bất cứ lúc nào; phím mũi tên cũng dùng được trên thanh kéo",
+    "message": "Kéo mép phải bất cứ lúc nào, hoặc chọn tay nắm rồi dùng phím mũi tên",
     "description": "Help text for the resizable panel setting."
   },
   "panelWidth": {
@@ -220,15 +220,15 @@
     "description": "Setting title."
   },
   "messagePreviewsHelp": {
-    "message": "Hiển thị tin nhắn mới nhất trong danh sách đoạn chat",
+    "message": "Hiện tin nhắn mới nhất trong danh sách đoạn chat",
     "description": "Help text."
   },
   "hideNotification": {
-    "message": "Ẩn lời nhắc thông báo",
+    "message": "Ẩn lời nhắc bật thông báo",
     "description": "Setting title."
   },
   "hideNotificationHelp": {
-    "message": "Gỡ biểu ngữ “bật thông báo”",
+    "message": "Bỏ biểu ngữ “bật thông báo”",
     "description": "Help text."
   },
   "hideMetaAI": {
@@ -236,7 +236,7 @@
     "description": "Setting title. 'Meta AI' is a product name — keep untranslated."
   },
   "hideMetaAIHelp": {
-    "message": "Gỡ nút khỏi thanh điều hướng",
+    "message": "Bỏ nút này khỏi thanh điều hướng",
     "description": "Help text."
   },
   "hideChannels": {
@@ -244,7 +244,7 @@
     "description": "Setting title. 'Channels' is WhatsApp's feature — use WhatsApp's official localized term."
   },
   "hideChannelsHelp": {
-    "message": "Gỡ nút khỏi thanh điều hướng",
+    "message": "Bỏ nút này khỏi thanh điều hướng",
     "description": "Help text."
   },
   "privacyPanelAria": {
@@ -256,7 +256,7 @@
     "description": "Master privacy toggle title; also used as a shortcut row label."
   },
   "privacyModeHelp": {
-    "message": "Dùng phím tắt phù hợp với hệ điều hành, xem ở mục “Phím tắt”",
+    "message": "Dùng phím tắt dành cho hệ điều hành của bạn trong mục “Phím tắt”",
     "description": "Help text for the privacy mode toggle."
   },
   "privacyBlurAria": {
@@ -264,19 +264,19 @@
     "description": "Accessible label for the blur switches list."
   },
   "blurPreviews": {
-    "message": "Làm mờ bản xem trước chat",
+    "message": "Làm mờ phần xem trước đoạn chat",
     "description": "Setting title."
   },
   "blurPreviewsHelp": {
-    "message": "Bảo vệ nội dung tin nhắn gần đây",
+    "message": "Che nội dung tin nhắn gần đây",
     "description": "Help text."
   },
   "blurMessages": {
-    "message": "Làm mờ tin nhắn đang mở",
+    "message": "Làm mờ đoạn chat đang mở",
     "description": "Setting title."
   },
   "blurMessagesHelp": {
-    "message": "Ẩn bong bóng tin nhắn",
+    "message": "Che các bong bóng tin nhắn",
     "description": "Help text."
   },
   "blurImages": {
@@ -284,7 +284,7 @@
     "description": "Setting title."
   },
   "blurImagesHelp": {
-    "message": "Ảnh, nhãn dán và ảnh thu nhỏ liên kết; không gồm emoji hay biểu tượng",
+    "message": "Ảnh, nhãn dán và hình thu nhỏ của liên kết; không gồm emoji và biểu tượng",
     "description": "Help text."
   },
   "blurVideos": {
@@ -292,7 +292,7 @@
     "description": "Setting title."
   },
   "blurVideosHelp": {
-    "message": "Vùng video luôn được làm mờ",
+    "message": "Video luôn được che mờ",
     "description": "Help text."
   },
   "blurNames": {
@@ -300,7 +300,7 @@
     "description": "Setting title."
   },
   "blurNamesHelp": {
-    "message": "Tên đoạn chat và tiêu đề cuộc trò chuyện",
+    "message": "Tên trong danh sách và ở đầu đoạn chat",
     "description": "Help text."
   },
   "blurAvatars": {
@@ -308,15 +308,15 @@
     "description": "Setting title."
   },
   "blurAvatarsHelp": {
-    "message": "Chỉ ảnh đại diện; emoji trong tin nhắn vẫn hiển thị",
+    "message": "Chỉ ảnh đại diện; emoji trong tin nhắn vẫn hiện rõ",
     "description": "Help text."
   },
   "revealOnHover": {
-    "message": "Hiện khi di chuột",
+    "message": "Hiện khi rê chuột",
     "description": "Setting title."
   },
   "revealOnHoverHelp": {
-    "message": "Tạm thời chỉ hiện phần bạn trỏ vào",
+    "message": "Chỉ tạm hiện phần bạn đang trỏ vào",
     "description": "Help text."
   },
   "blurStrength": {
@@ -364,23 +364,23 @@
     "description": "Help text."
   },
   "shortcutListAria": {
-    "message": "Các phím tắt khả dụng",
+    "message": "Các phím tắt hiện có",
     "description": "Accessible label for the shortcut list."
   },
   "focusSearch": {
-    "message": "Chuyển đến ô tìm kiếm",
+    "message": "Đến ô tìm kiếm",
     "description": "Shortcut row title."
   },
   "focusSearchHelp": {
-    "message": "Đưa con trỏ vào ô tìm kiếm của WhatsApp",
+    "message": "Chuyển thẳng đến phần tìm kiếm của WhatsApp",
     "description": "Help text."
   },
   "newChat": {
-    "message": "Tin nhắn mới",
+    "message": "Đoạn chat mới",
     "description": "Shortcut row title."
   },
   "newChatHelp": {
-    "message": "Mở bảng “Tin nhắn mới” của WhatsApp",
+    "message": "Mở bảng tạo đoạn chat mới của WhatsApp",
     "description": "Help text."
   },
   "folderCycle": {
@@ -388,7 +388,7 @@
     "description": "Shortcut row title."
   },
   "folderCycleHelp": {
-    "message": "Chuyển giữa các tab mặc định hoặc thư mục ở thanh bên",
+    "message": "Chuyển lần lượt giữa các tab có sẵn hoặc thư mục trên thanh bên",
     "description": "Help text."
   },
   "privacyShortcutHelp": {
@@ -400,23 +400,23 @@
     "description": "Shortcut row title; opens this settings drawer. 'Refined' is the brand name."
   },
   "refinedSettingsHelp": {
-    "message": "Mở hoặc đóng ngăn cài đặt này",
+    "message": "Mở hoặc đóng bảng cài đặt này",
     "description": "Help text."
   },
   "shortcutNote": {
-    "message": "Phím tắt riêng của WhatsApp vẫn hoạt động bình thường. Nhấn Escape để đóng ngăn cài đặt.",
+    "message": "Phím tắt riêng của WhatsApp vẫn hoạt động như cũ. Nhấn Escape để đóng bảng cài đặt.",
     "description": "Note under the shortcut list. Keep the key name Escape."
   },
   "footerSaved": {
-    "message": "Chỉ lưu trên trình duyệt này",
+    "message": "Chỉ lưu trong trình duyệt này",
     "description": "Footer note about where settings are stored."
   },
   "resetDefaults": {
-    "message": "Đặt lại mặc định",
+    "message": "Khôi phục mặc định",
     "description": "Button that restores default settings."
   },
   "resetDefaultsHelp": {
-    "message": "Đưa mọi tùy chọn của Refined về trạng thái ban đầu",
+    "message": "Đưa mọi tùy chọn của Refined về như ban đầu",
     "description": "Help text under the reset-defaults row."
   },
   "resetAction": {
@@ -428,7 +428,7 @@
     "description": "Heading of the confirmation dialog shown before resetting."
   },
   "resetConfirmBody": {
-    "message": "Mọi tùy chọn của Refined sẽ trở về giá trị mặc định. Tài khoản WhatsApp, cuộc trò chuyện và tin nhắn của bạn không bị ảnh hưởng.",
+    "message": "Mọi tùy chọn của Refined sẽ trở về mặc định. Tài khoản WhatsApp, đoạn chat và tin nhắn của bạn không bị ảnh hưởng.",
     "description": "Body text of the reset confirmation dialog."
   },
   "cancel": {
@@ -440,7 +440,7 @@
     "description": "Setting title for the manual language picker."
   },
   "languageHelp": {
-    "message": "Tự động theo ngôn ngữ trình duyệt, trừ khi bạn tự chọn",
+    "message": "Theo ngôn ngữ trình duyệt, trừ khi bạn chọn ngôn ngữ khác",
     "description": "Help text for the language picker."
   },
   "languageAuto": {
@@ -456,7 +456,7 @@
     "description": "Accessible label for the injected action buttons. Brand name — keep untranslated."
   },
   "togglePrivacyAria": {
-    "message": "Bật/tắt chế độ riêng tư",
+    "message": "Bật hoặc tắt chế độ riêng tư",
     "description": "Label/tooltip for the privacy button in WhatsApp's sidebar."
   },
   "privacyLabel": {
@@ -511,7 +511,7 @@
     }
   },
   "reviewAsk": {
-    "message": "Bạn thích Refined? Nếu chưa, một đánh giá ngắn trên Chrome Web Store sẽ giúp người khác tìm thấy nó."
+    "message": "Bạn thích Refined chứ? Nếu bạn chưa đánh giá, vài dòng nhận xét trên Chrome Web Store sẽ giúp nhiều người biết đến Refined hơn."
   },
   "reviewNotNow": {
     "message": "Để sau"
@@ -520,10 +520,10 @@
     "message": "Đóng"
   },
   "whatsNew_1_3_1": {
-    "message": "Thanh bên thư mục hoạt động trở lại sau bản cập nhật WhatsApp mới nhất.\nThư mục vẫn được nhận diện ngay cả khi WhatsApp đổi tên thanh bộ lọc."
+    "message": "Thanh bên thư mục đã hoạt động trở lại sau bản cập nhật mới nhất của WhatsApp.\nGiờ đây, các thư mục vẫn được nhận ra ngay cả khi WhatsApp đổi tên thanh bộ lọc."
   },
   "whatsNew_1_3_2": {
-    "message": "Trên Windows và Linux, chế độ riêng tư nay là Alt+Shift+P và cài đặt Refined là Alt+Shift+Dấu phẩy.\nPhím tắt riêng của WhatsApp Ctrl+Alt+P (Hồ sơ) và Ctrl+Alt+Dấu phẩy (Cài đặt) hoạt động trở lại."
+    "message": "Trên Windows và Linux, phím tắt của chế độ riêng tư giờ là Alt+Shift+P, còn cài đặt Refined là Alt+Shift+Dấu phẩy.\nPhím tắt riêng của WhatsApp là Ctrl+Alt+P (Hồ sơ) và Ctrl+Alt+Dấu phẩy (Cài đặt) đã dùng lại được."
   },
   "unpinChat": {
     "message": "Bỏ ghim"
@@ -541,7 +541,7 @@
     "message": "Bỏ qua"
   },
   "mentionAria": {
-    "message": "$NAME$, đã nhắc đến bạn",
+    "message": "$NAME$, có nhắc đến bạn",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -559,7 +559,7 @@
     "message": "Nhắc tôi"
   },
   "reminderDueAria": {
-    "message": "$NAME$, đến giờ nhắc",
+    "message": "$NAME$, đã đến giờ nhắc",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -568,7 +568,7 @@
     }
   },
   "reminderAria": {
-    "message": "$NAME$, nhắc lúc $TIME$",
+    "message": "$NAME$, giờ nhắc: $TIME$",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -584,28 +584,28 @@
     "message": "Đã ghim"
   },
   "shelfSnoozed": {
-    "message": "Đã hoãn"
+    "message": "Tạm hoãn"
   },
   "shelfMentions": {
-    "message": "Lượt nhắc"
+    "message": "Nhắc đến bạn"
   },
   "mentionsScanning": {
-    "message": "Đang quét…"
+    "message": "Đang tìm…"
   },
   "mentionsScan": {
-    "message": "Quét tất cả đoạn chat"
+    "message": "Tìm trong mọi đoạn chat"
   },
   "chatNotFound": {
-    "message": "Không tìm thấy đoạn chat này. Có thể nó đã đổi tên."
+    "message": "Không tìm thấy đoạn chat này. Có thể tên đã được đổi."
   },
   "remindTomorrow": {
     "message": "Ngày mai"
   },
   "remindCustom": {
-    "message": "Tùy chỉnh…"
+    "message": "Chọn giờ…"
   },
   "reminderSet": {
-    "message": "Đặt"
+    "message": "Đặt giờ"
   },
   "reminderClear": {
     "message": "Xóa lời nhắc"
@@ -638,13 +638,13 @@
     "message": "Bật chế độ riêng tư"
   },
   "paletteMentions": {
-    "message": "Hiện đoạn chat nhắc đến tôi"
+    "message": "Hiện các đoạn chat nhắc đến tôi"
   },
   "paletteSettings": {
     "message": "Mở cài đặt Refined"
   },
   "paletteWhatsAppSearch": {
-    "message": "Mở tìm kiếm WhatsApp"
+    "message": "Mở phần tìm kiếm của WhatsApp"
   },
   "paletteSearchFor": {
     "message": "Tìm “$QUERY$” trên WhatsApp",
@@ -656,58 +656,58 @@
     }
   },
   "paletteEmpty": {
-    "message": "Không có kết quả"
+    "message": "Không tìm thấy kết quả"
   },
   "paletteTitle": {
     "message": "Bảng lệnh Refined"
   },
   "palettePlaceholder": {
-    "message": "Đến một đoạn chat hoặc chạy lệnh…"
+    "message": "Tìm đoạn chat hoặc chạy lệnh…"
   },
   "tabTools": {
     "message": "Công cụ"
   },
   "toolsPanelAria": {
-    "message": "Công cụ chat"
+    "message": "Công cụ cho đoạn chat"
   },
   "pinsSetting": {
     "message": "Ghim không giới hạn"
   },
   "pinsSettingHelp": {
-    "message": "Ghim đoạn chat bất kỳ từ hàng của nó và kéo để sắp xếp"
+    "message": "Ghim bất kỳ đoạn chat nào ngay trong danh sách rồi kéo để sắp xếp"
   },
   "remindersSetting": {
-    "message": "Lời nhắc chat"
+    "message": "Lời nhắc cho đoạn chat"
   },
   "remindersSettingHelp": {
-    "message": "Hoãn một đoạn chat và nhận lại khi đến giờ"
+    "message": "Tạm hoãn một đoạn chat, đến giờ đoạn chat sẽ hiện lại"
   },
   "reminderNotificationsSetting": {
     "message": "Thông báo lời nhắc"
   },
   "reminderNotificationsHelp": {
-    "message": "Báo cả khi WhatsApp đang đóng"
+    "message": "Vẫn báo cho bạn khi WhatsApp đã đóng"
   },
   "paletteSetting": {
     "message": "Bảng lệnh"
   },
   "mentionsSetting": {
-    "message": "Tổng hợp lượt nhắc"
+    "message": "Tổng hợp lượt nhắc đến bạn"
   },
   "mentionsSettingHelp": {
-    "message": "Gom các đoạn chat nhắc @ đến bạn"
+    "message": "Gom các đoạn chat có người @nhắc đến bạn"
   },
   "reminderNotificationTitle": {
     "message": "Lời nhắc"
   },
   "whatsNew_1_4_0": {
-    "message": "Ghim bao nhiêu đoạn chat tùy thích phía trên danh sách và kéo để sắp xếp.\n“Nhắc tôi” hoãn một đoạn chat; đến giờ nó quay lại danh sách Đã hoãn.\nCmd/Ctrl+K mở bảng lệnh của Refined; thêm Shift để mở tìm kiếm của WhatsApp.\nCác đoạn chat nhắc @ đến bạn được gom vào Lượt nhắc.\nNhãn WhatsApp Business hiện trên thanh thư mục với màu riêng."
+    "message": "Ghim bao nhiêu đoạn chat tùy thích phía trên danh sách và kéo để sắp xếp theo ý bạn.\n“Nhắc tôi” sẽ tạm hoãn một đoạn chat; đến giờ, đoạn chat hiện lại trong danh sách Tạm hoãn.\nCmd/Ctrl+K mở bảng lệnh của Refined; nhấn thêm Shift để mở phần tìm kiếm của WhatsApp.\nCác đoạn chat có người @nhắc đến bạn được gom vào mục Nhắc đến bạn.\nNhãn WhatsApp Business hiện trên thanh thư mục với đúng màu của từng nhãn."
   },
   "mentionsEmpty": {
     "message": "Không có lượt nhắc chưa đọc"
   },
   "reminderOpenChat": {
-    "message": "Mở cuộc trò chuyện",
+    "message": "Mở đoạn chat",
     "description": "Button on a due-reminder alert (system notification and in-page card) that opens the chat."
   },
   "reminderSnooze1h": {
@@ -723,7 +723,7 @@
     "description": "Settings row title for sending a test notification."
   },
   "testNotificationHelp": {
-    "message": "Gửi thử một thông báo để kiểm tra cảnh báo có hiện trên màn hình",
+    "message": "Gửi ngay một thông báo để xem có hiện trên màn hình của bạn không",
     "description": "Help text under the test-notification row."
   },
   "testNotificationAction": {
@@ -739,35 +739,35 @@
     "description": "Status after the test notification was sent; followed by a hint on where to allow notifications."
   },
   "testNotificationHintMac": {
-    "message": "Không thấy gì? Mở Cài đặt hệ thống → Thông báo, chọn trình duyệt của bạn và bật Cho phép thông báo.",
+    "message": "Không thấy gì? Mở Cài đặt hệ thống → Thông báo, chọn trình duyệt của bạn rồi bật Cho phép thông báo.",
     "description": "macOS hint when a sent test notification did not appear."
   },
   "testNotificationHintWindows": {
-    "message": "Không thấy gì? Mở Cài đặt → Hệ thống → Thông báo và bật thông báo cho trình duyệt của bạn.",
+    "message": "Không thấy gì? Mở Cài đặt → Hệ thống → Thông báo rồi bật thông báo cho trình duyệt của bạn.",
     "description": "Windows hint when a sent test notification did not appear."
   },
   "testNotificationHintOther": {
-    "message": "Không thấy gì? Hãy cho phép thông báo của trình duyệt trong cài đặt hệ thống.",
+    "message": "Không thấy gì? Hãy cho phép trình duyệt gửi thông báo trong cài đặt hệ thống.",
     "description": "Hint on other systems when a sent test notification did not appear."
   },
   "testNotificationChrome": {
-    "message": "Trình duyệt đang chặn thông báo của Refined. Hãy cho phép trong cài đặt thông báo của trình duyệt.",
+    "message": "Trình duyệt đang chặn thông báo của Refined. Hãy cho phép trong phần cài đặt thông báo của trình duyệt.",
     "description": "Error when the browser itself denies notifications to the extension."
   },
   "testNotificationPermission": {
-    "message": "Hãy bật thông báo lời nhắc trước.",
+    "message": "Hãy bật Thông báo lời nhắc trước.",
     "description": "Error when the notification permission is not granted."
   },
   "testNotificationFailed": {
-    "message": "Không thể gửi thông báo. Hãy thử lại sau khi khởi động lại trình duyệt.",
+    "message": "Không gửi được thông báo. Hãy khởi động lại trình duyệt rồi thử lại.",
     "description": "Generic error for the test notification."
   },
   "presetsSetting": {
-    "message": "Thời điểm nhắc",
+    "message": "Các mốc giờ nhắc",
     "description": "Settings block title: the times offered by the Remind me menu."
   },
   "presetsSettingHelp": {
-    "message": "Menu Nhắc tôi hiển thị tối đa 5 mục. Xóa một mục để có chỗ.",
+    "message": "Menu Nhắc tôi hiện tối đa 5 mốc. Xóa bớt một mốc để thêm mốc mới.",
     "description": "Help text for the reminder-times block."
   },
   "presetAmountAria": {
@@ -795,7 +795,7 @@
     "description": "Unit option for a new reminder time."
   },
   "presetTomorrow": {
-    "message": "Ngày mai 9:00",
+    "message": "9:00 ngày mai",
     "description": "Option for a reminder time of 09:00 the next day."
   },
   "presetAdd": {
@@ -803,23 +803,23 @@
     "description": "Button that adds a reminder time."
   },
   "presetsEmpty": {
-    "message": "Chỉ ngày và giờ tùy chỉnh",
+    "message": "Chỉ tự chọn ngày và giờ",
     "description": "Shown when every preset was removed; the menu then offers only the date picker."
   },
   "presetsFull": {
-    "message": "Đã đủ 5. Xóa một mục để thêm mục khác.",
+    "message": "Đã đủ 5 mốc. Xóa bớt một mốc để thêm mốc mới.",
     "description": "Shown when five reminder times are saved."
   },
   "presetsInvalid": {
-    "message": "Chọn thời gian từ 1 phút đến 1 năm.",
+    "message": "Chọn khoảng thời gian từ 1 phút đến 1 năm.",
     "description": "Shown for an out-of-range reminder time."
   },
   "presetsDuplicate": {
-    "message": "Thời điểm đó đã có trong danh sách.",
+    "message": "Mốc này đã có trong danh sách.",
     "description": "Shown when adding a reminder time that exists."
   },
   "paletteShortcutHelp": {
-    "message": "Tìm chat, thư mục và thao tác",
+    "message": "Tìm đoạn chat, thư mục và thao tác",
     "description": "Help text for the command palette shortcut row."
   },
   "whatsappSearchShortcut": {
@@ -827,11 +827,11 @@
     "description": "Shortcut row: WhatsApp's own extended search."
   },
   "whatsappSearchShortcutHelp": {
-    "message": "Cmd/Ctrl+K của WhatsApp, nay dùng cùng Shift",
+    "message": "Phím tắt Cmd/Ctrl+K của WhatsApp, nay nhấn kèm Shift",
     "description": "Help text: WhatsApp's search shortcut now needs Shift."
   },
   "releaseNotes": {
-    "message": "Ghi chú phát hành",
+    "message": "Có gì mới qua từng phiên bản",
     "description": "Settings row and dialog title listing what changed in each version."
   },
   "releaseNotesAction": {
@@ -839,7 +839,7 @@
     "description": "Button that opens the release notes."
   },
   "releaseNotesInstalled": {
-    "message": "Đã cài đặt",
+    "message": "Đang dùng",
     "description": "Tag next to the installed version in the release notes."
   },
   "restoreSettings": {
@@ -851,11 +851,11 @@
     "description": "Button that restores the settings saved before the last reset."
   },
   "resetBackupNote": {
-    "message": "Cài đặt hiện tại của bạn được giữ lại, nên bạn có thể khôi phục chỉ với một lần nhấp.",
+    "message": "Cài đặt hiện tại sẽ được giữ lại để bạn có thể khôi phục chỉ bằng một cú nhấp.",
     "description": "Line in the reset confirmation dialog."
   },
   "presetRemoveAria": {
-    "message": "Xóa $LABEL$",
+    "message": "Xóa mốc: $LABEL$",
     "description": "Accessible name of the button removing a reminder time.",
     "placeholders": {
       "label": {
@@ -865,7 +865,7 @@
     }
   },
   "releaseNotesHelp": {
-    "message": "Phiên bản $VERSION$ · thay đổi trong từng bản cập nhật",
+    "message": "Phiên bản $VERSION$ · những thay đổi trong mỗi bản cập nhật",
     "description": "Help text under the release notes row.",
     "placeholders": {
       "version": {
@@ -875,7 +875,7 @@
     }
   },
   "restoreHelp": {
-    "message": "Đã lưu trước khi đặt lại vào $WHEN$",
+    "message": "Đã lưu trước lần đặt lại vào $WHEN$",
     "description": "Help text under the restore row with the date of the reset.",
     "placeholders": {
       "when": {
@@ -885,16 +885,16 @@
     }
   },
   "whatsNew_1_5_0": {
-    "message": "Thời điểm Nhắc tôi do bạn đặt: thêm các mốc như 3 phút hoặc 3 ngày trong cài đặt, tối đa năm mốc.\nLời nhắc đến hạn giờ hiện thẻ trên WhatsApp, và thông báo hệ thống ở lại trên màn hình cùng nút Mở cuộc trò chuyện và Hoãn.\nGửi thông báo thử từ cài đặt để kiểm tra cảnh báo có đến được với bạn.\nBảng lệnh nay nằm trong Phím tắt; các phím được liệt kê ở đó.\nGhi chú phát hành của mọi phiên bản nằm trong Cài đặt.\nĐặt lại vẫn giữ bản sao lưu cài đặt, để bạn khôi phục chỉ với một lần nhấp.",
+    "message": "Bạn có thể tự chọn các mốc giờ trong menu Nhắc tôi: thêm mốc như 3 phút hoặc 3 ngày trong cài đặt, tối đa năm mốc.\nKhi đến giờ, lời nhắc sẽ hiện thành thẻ trên WhatsApp, còn thông báo hệ thống sẽ ở lại trên màn hình cùng hai nút Mở đoạn chat và Hoãn.\nGửi thông báo thử từ phần cài đặt để chắc chắn bạn nhận được thông báo.\nBảng lệnh giờ nằm trong mục Phím tắt, kèm theo tổ hợp phím để mở.\nThay đổi của mọi phiên bản đều có trong mục Cài đặt.\nKhi đặt lại, Refined vẫn giữ một bản sao lưu cài đặt để bạn khôi phục chỉ bằng một cú nhấp.",
     "description": "Release notes for 1.5.0, one note per line."
   },
   "whatsNew_1_5_1": {
-    "message": "Danh sách Đã ghim, Đã hoãn và Lượt nhắc không còn nhấp nháy khi mở Tìm kiếm tin nhắn."
+    "message": "Các danh sách Đã ghim, Tạm hoãn và Nhắc đến bạn không còn nhấp nháy khi mở Tìm kiếm tin nhắn."
   },
   "whatsNew_1_5_2": {
-    "message": "Đoạn chat đã ghim và đã hoãn vẫn được liên kết khi bạn đổi tên liên hệ hoặc nhóm.\nMở đoạn chat đã ghim hoặc đã hoãn giờ diễn ra ngay lập tức, không còn chớp qua ô tìm kiếm của WhatsApp."
+    "message": "Đoạn chat đã ghim hoặc tạm hoãn vẫn giữ liên kết khi bạn đổi tên liên hệ hoặc nhóm.\nĐoạn chat đã ghim hoặc tạm hoãn mở ra ngay lập tức, không còn thoáng hiện phần tìm kiếm của WhatsApp."
   },
   "whatsNew_1_5_3": {
-    "message": "Đoạn chat đã ghim và đã hoãn không còn hiện số điện thoại trong chốc lát khi WhatsApp đang tải."
+    "message": "Đoạn chat đã ghim hoặc tạm hoãn không còn thoáng hiện số điện thoại khi WhatsApp đang tải."
   }
 }

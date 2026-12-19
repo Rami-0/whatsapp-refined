@@ -8,7 +8,7 @@
     "description": "Short extension name. Brand name — keep untranslated."
   },
   "appDesc": {
-    "message": "واجهة أهدأ وأكثر خصوصية لواتساب ويب: تحكّم في التخطيط، وتمويه للخصوصية، واختصارات لوحة المفاتيح.",
+    "message": "تجربة أهدأ وأكثر خصوصية على واتساب ويب: تحكّم مرن في التخطيط، وتمويه للمحتوى، واختصارات للوحة المفاتيح.",
     "description": "Store/extension description. Must stay under 132 characters."
   },
   "settingsTitle": {
@@ -16,7 +16,7 @@
     "description": "Title of the settings page and drawer."
   },
   "aboutTagline": {
-    "message": "مساحة عمل أهدأ لواتساب ويب.",
+    "message": "مساحة عمل أهدأ على واتساب ويب.",
     "description": "Tagline under the extension name in the toolbar popup."
   },
   "extensionStatus": {
@@ -24,19 +24,19 @@
     "description": "Eyebrow label above the activation state."
   },
   "activeTitle": {
-    "message": "Refined نشط",
+    "message": "Refined نشطة",
     "description": "Heading when the extension is enabled. 'Refined' is the brand name."
   },
   "pausedTitle": {
-    "message": "Refined متوقف مؤقتًا",
+    "message": "Refined متوقفة مؤقتًا",
     "description": "Heading when the extension is disabled."
   },
   "activeHelp": {
-    "message": "تفضيلات التخطيط والخصوصية مُطبَّقة الآن.",
+    "message": "تفضيلاتك للتخطيط والخصوصية مطبّقة.",
     "description": "Help text when enabled."
   },
   "pausedHelp": {
-    "message": "فعّله لاستعادة تفضيلات الواجهة المحفوظة.",
+    "message": "فعّلها لاستعادة تفضيلات الواجهة التي حفظتها.",
     "description": "Help text when disabled."
   },
   "pauseButton": {
@@ -48,11 +48,11 @@
     "description": "Button that enables the extension."
   },
   "stateActive": {
-    "message": "نشط",
+    "message": "نشطة",
     "description": "Tooltip on the state dot when enabled."
   },
   "statePaused": {
-    "message": "متوقف مؤقتًا",
+    "message": "متوقفة مؤقتًا",
     "description": "Tooltip on the state dot when disabled."
   },
   "privacySummaryAria": {
@@ -68,7 +68,7 @@
     "description": "Value in privacy summary row about data."
   },
   "accessLabel": {
-    "message": "الوصول",
+    "message": "صلاحية الوصول",
     "description": "Label in privacy summary row."
   },
   "accessValue": {
@@ -88,7 +88,7 @@
     "description": "Accessible name for the project links row."
   },
   "reviewLink": {
-    "message": "اترك تقييمًا",
+    "message": "اكتب تقييمًا",
     "description": "Tooltip and accessible name of the icon-only link to the extension's store reviews."
   },
   "featureRequestLink": {
@@ -104,11 +104,11 @@
     "description": "Button that restarts the extension to apply a downloaded update."
   },
   "updateUpToDate": {
-    "message": "محدَّث",
+    "message": "أحدث إصدار",
     "description": "Badge shown when the installed version is current."
   },
   "updateReady": {
-    "message": "التحديث جاهز",
+    "message": "يوجد تحديث",
     "description": "Badge shown when a newer version has been downloaded."
   },
   "updateChecking": {
@@ -126,19 +126,19 @@
     }
   },
   "updateGenericReady": {
-    "message": "يتوفر تحديث جاهز",
+    "message": "التحديث جاهز للتثبيت",
     "description": "Update card heading when the new version number is unknown."
   },
   "updateReadyHelp": {
-    "message": "نزّله Chrome. أعد التشغيل، ثم أعد تحميل علامات تبويب واتساب المفتوحة.",
+    "message": "تم تنزيل التحديث عبر Chrome. أعد التشغيل، ثم حدّث علامات تبويب واتساب المفتوحة.",
     "description": "Update card help text. 'Chrome' is a brand name."
   },
   "aboutFooter": {
-    "message": "افتح Refined من زر «الإعدادات» في الشريط الجانبي لواتساب.",
+    "message": "افتح Refined بالضغط على زر «الإعدادات» في الشريط الجانبي لواتساب.",
     "description": "Footer hint in the toolbar popup."
   },
   "headerTagline": {
-    "message": "اجعل مساحة عملك تشبهك.",
+    "message": "خصّص مساحة عملك كما تحب.",
     "description": "Tagline in the settings drawer header."
   },
   "masterToggleTitle": {
@@ -174,31 +174,31 @@
     "description": "Setting group title."
   },
   "chatFoldersHelp": {
-    "message": "أبقِ علامات تبويب واتساب كما هي أو انقلها إلى الشريط الجانبي",
+    "message": "أبقِ علامات تبويب واتساب في مكانها أو انقلها إلى شريطه الجانبي",
     "description": "Help text for the chat folders setting."
   },
   "folderLayoutAria": {
-    "message": "تخطيط مجلدات الدردشات",
+    "message": "طريقة عرض مجلدات الدردشات",
     "description": "Accessible label for the folder layout choice."
   },
   "nativeTabs": {
-    "message": "علامات التبويب الأصلية",
+    "message": "علامات تبويب واتساب",
     "description": "Folder layout option: WhatsApp's own tabs."
   },
   "whatsappSidebar": {
-    "message": "الشريط الجانبي لواتساب",
+    "message": "شريط واتساب الجانبي",
     "description": "Folder layout option: vertical sidebar."
   },
   "resizablePanel": {
-    "message": "لوحة دردشة قابلة لتغيير الحجم",
+    "message": "تغيير حجم لوحة الدردشات",
     "description": "Setting title."
   },
   "resizablePanelHelp": {
-    "message": "اسحب حافتها اليمنى في أي وقت، أو استخدم مفاتيح الأسهم على المقبض",
+    "message": "اسحب حافتها اليمنى متى شئت، أو حدّد المقبض واستخدم مفاتيح الأسهم",
     "description": "Help text for the resizable panel setting."
   },
   "panelWidth": {
-    "message": "عرض لوحة الدردشة",
+    "message": "عرض لوحة الدردشات",
     "description": "Setting title for the width slider."
   },
   "pxValue": {
@@ -216,19 +216,19 @@
     "description": "Accessible label for the interface switches list."
   },
   "messagePreviews": {
-    "message": "معاينات الرسائل",
+    "message": "معاينة الرسائل",
     "description": "Setting title."
   },
   "messagePreviewsHelp": {
-    "message": "إظهار آخر رسالة في قائمة الدردشات",
+    "message": "عرض آخر رسالة من كل دردشة في القائمة",
     "description": "Help text."
   },
   "hideNotification": {
-    "message": "إخفاء طلب الإشعارات",
+    "message": "إخفاء طلب تفعيل الإشعارات",
     "description": "Setting title."
   },
   "hideNotificationHelp": {
-    "message": "إزالة شريط «تفعيل الإشعارات»",
+    "message": "إزالة شريط «تفعيل الإشعارات» من الواجهة",
     "description": "Help text."
   },
   "hideMetaAI": {
@@ -236,7 +236,7 @@
     "description": "Setting title. 'Meta AI' is a product name — keep untranslated."
   },
   "hideMetaAIHelp": {
-    "message": "إزالة اختصاره من شريط التنقل",
+    "message": "إزالة زره من شريط التنقل",
     "description": "Help text."
   },
   "hideChannels": {
@@ -244,7 +244,7 @@
     "description": "Setting title. 'Channels' is WhatsApp's feature — use WhatsApp's official localized term."
   },
   "hideChannelsHelp": {
-    "message": "إزالة اختصارها من شريط التنقل",
+    "message": "إزالة زرها من شريط التنقل",
     "description": "Help text."
   },
   "privacyPanelAria": {
@@ -256,27 +256,27 @@
     "description": "Master privacy toggle title; also used as a shortcut row label."
   },
   "privacyModeHelp": {
-    "message": "استخدم الاختصار المخصّص لنظامك، وتجده في قسم «الاختصارات»",
+    "message": "استخدم اختصار نظامك الموضّح في قسم «الاختصارات»",
     "description": "Help text for the privacy mode toggle."
   },
   "privacyBlurAria": {
-    "message": "خيارات تمويه الخصوصية",
+    "message": "خيارات التمويه",
     "description": "Accessible label for the blur switches list."
   },
   "blurPreviews": {
-    "message": "تمويه معاينات الدردشات",
+    "message": "تمويه معاينة الدردشات",
     "description": "Setting title."
   },
   "blurPreviewsHelp": {
-    "message": "حماية نص آخر الرسائل",
+    "message": "حجب نص أحدث الرسائل",
     "description": "Help text."
   },
   "blurMessages": {
-    "message": "تمويه الرسائل المفتوحة",
+    "message": "تمويه رسائل الدردشة المفتوحة",
     "description": "Setting title."
   },
   "blurMessagesHelp": {
-    "message": "إخفاء فقاعات المحادثة",
+    "message": "حجب فقاعات الرسائل",
     "description": "Help text."
   },
   "blurImages": {
@@ -284,15 +284,15 @@
     "description": "Setting title."
   },
   "blurImagesHelp": {
-    "message": "الصور والملصقات ومصغّرات الروابط، وليس الرموز التعبيرية أو الأيقونات",
+    "message": "تشمل الصور والملصقات وصور الروابط المصغّرة، دون الرموز التعبيرية والأيقونات",
     "description": "Help text."
   },
   "blurVideos": {
-    "message": "تمويه مقاطع الفيديو وصور GIF",
+    "message": "تمويه الفيديو وصور GIF",
     "description": "Setting title."
   },
   "blurVideosHelp": {
-    "message": "يبقى محتوى الفيديو مموّهًا",
+    "message": "تبقى مقاطع الفيديو محجوبة",
     "description": "Help text."
   },
   "blurNames": {
@@ -300,27 +300,27 @@
     "description": "Setting title."
   },
   "blurNamesHelp": {
-    "message": "أسماء الدردشات وعناوين المحادثات",
+    "message": "أسماء الدردشات في القائمة وفي أعلى الدردشة",
     "description": "Help text."
   },
   "blurAvatars": {
-    "message": "تمويه الصور الشخصية",
+    "message": "تمويه صور الملفات الشخصية",
     "description": "Setting title."
   },
   "blurAvatarsHelp": {
-    "message": "الصور الشخصية فقط، وتبقى الرموز التعبيرية ظاهرة",
+    "message": "صور الملفات الشخصية فقط، وتبقى الرموز التعبيرية داخل النص ظاهرة",
     "description": "Help text."
   },
   "revealOnHover": {
-    "message": "الإظهار عند مرور المؤشر",
+    "message": "الإظهار عند تمرير المؤشر",
     "description": "Setting title."
   },
   "revealOnHoverHelp": {
-    "message": "إظهار ما يشير إليه المؤشر مؤقتًا فقط",
+    "message": "يظهر مؤقتًا ما تشير إليه فقط",
     "description": "Help text."
   },
   "blurStrength": {
-    "message": "قوة التمويه",
+    "message": "شدة التمويه",
     "description": "Setting title for the blur slider."
   },
   "shortcutsPanelAria": {
@@ -344,15 +344,15 @@
     "description": "Platform card title on Linux."
   },
   "platformOther": {
-    "message": "اختصارات سطح المكتب",
+    "message": "اختصارات الكمبيوتر",
     "description": "Platform card title on other platforms."
   },
   "platformHelpMac": {
-    "message": "يستخدم Command (⌘) وOption (⌥)",
+    "message": "تستخدم مفتاحي Command (⌘) وOption (⌥)",
     "description": "Platform card help on macOS. Keep key symbols."
   },
   "platformHelpOther": {
-    "message": "يستخدم Ctrl وAlt",
+    "message": "تستخدم مفتاحي Ctrl وAlt",
     "description": "Platform card help on non-macOS. Keep key names Ctrl/Alt."
   },
   "refinedShortcuts": {
@@ -360,11 +360,11 @@
     "description": "Toggle title for the extension's shortcuts. 'Refined' is the brand name."
   },
   "refinedShortcutsHelp": {
-    "message": "تعمل عندما تكون علامة تبويب واتساب نشطة",
+    "message": "تعمل ما دامت علامة تبويب واتساب هي النشطة",
     "description": "Help text."
   },
   "shortcutListAria": {
-    "message": "اختصارات لوحة المفاتيح المتاحة",
+    "message": "الاختصارات المتاحة",
     "description": "Accessible label for the shortcut list."
   },
   "focusSearch": {
@@ -372,7 +372,7 @@
     "description": "Shortcut row title."
   },
   "focusSearchHelp": {
-    "message": "وضع المؤشر في حقل بحث واتساب",
+    "message": "ينقلك مباشرةً إلى البحث في واتساب",
     "description": "Help text."
   },
   "newChat": {
@@ -380,7 +380,7 @@
     "description": "Shortcut row title."
   },
   "newChatHelp": {
-    "message": "فتح لوحة «دردشة جديدة» الأصلية في واتساب",
+    "message": "يفتح لوحة الدردشة الجديدة في واتساب",
     "description": "Help text."
   },
   "folderCycle": {
@@ -388,11 +388,11 @@
     "description": "Shortcut row title."
   },
   "folderCycleHelp": {
-    "message": "التنقل بين علامات التبويب الأصلية أو مجلدات الشريط الجانبي",
+    "message": "للتنقل بين علامات التبويب داخل واتساب أو مجلدات الشريط الجانبي",
     "description": "Help text."
   },
   "privacyShortcutHelp": {
-    "message": "تمويه المحتوى المحمي أو إظهاره",
+    "message": "تمويه المحتوى المحمي أو كشفه",
     "description": "Help text for the privacy mode shortcut row."
   },
   "refinedSettings": {
@@ -400,15 +400,15 @@
     "description": "Shortcut row title; opens this settings drawer. 'Refined' is the brand name."
   },
   "refinedSettingsHelp": {
-    "message": "فتح هذه اللوحة أو إغلاقها",
+    "message": "فتح لوحة الإعدادات هذه أو إغلاقها",
     "description": "Help text."
   },
   "shortcutNote": {
-    "message": "تستمر اختصارات واتساب الأصلية في العمل دون تغيير. اضغط مفتاح Escape لإغلاق لوحة الإعدادات.",
+    "message": "تبقى اختصارات واتساب نفسه كما هي دون تغيير. اضغط Escape لإغلاق لوحة الإعدادات.",
     "description": "Note under the shortcut list. Keep the key name Escape."
   },
   "footerSaved": {
-    "message": "محفوظة محليًا في هذا المتصفح",
+    "message": "تُحفظ الإعدادات محليًا في هذا المتصفح",
     "description": "Footer note about where settings are stored."
   },
   "resetDefaults": {
@@ -416,7 +416,7 @@
     "description": "Button that restores default settings."
   },
   "resetDefaultsHelp": {
-    "message": "إعادة جميع خيارات Refined إلى إعداداتها الأصلية",
+    "message": "إعادة كل خيارات Refined إلى حالتها الأصلية",
     "description": "Help text under the reset-defaults row."
   },
   "resetAction": {
@@ -424,11 +424,11 @@
     "description": "Short label on the button that performs the reset."
   },
   "resetConfirmTitle": {
-    "message": "إعادة تعيين جميع الإعدادات؟",
+    "message": "هل تريد إعادة تعيين كل الإعدادات؟",
     "description": "Heading of the confirmation dialog shown before resetting."
   },
   "resetConfirmBody": {
-    "message": "ستعود جميع خيارات Refined إلى قيمها الافتراضية. لن يتأثر حسابك في واتساب ولا دردشاتك ولا رسائلك.",
+    "message": "ستعود كل خيارات Refined إلى قيمها الافتراضية. أما حسابك على واتساب ودردشاتك ورسائلك فلن يمسّها أي تغيير.",
     "description": "Body text of the reset confirmation dialog."
   },
   "cancel": {
@@ -440,15 +440,15 @@
     "description": "Setting title for the manual language picker."
   },
   "languageHelp": {
-    "message": "تتبع لغة المتصفح ما لم تختر لغة محدّدة",
+    "message": "لغة المتصفح هي المعتمدة ما لم تختر غيرها",
     "description": "Help text for the language picker."
   },
   "languageAuto": {
-    "message": "تلقائي",
+    "message": "تلقائية",
     "description": "First picker option: follow the browser's UI language."
   },
   "navFoldersAria": {
-    "message": "مجلدات الدردشات في واتساب",
+    "message": "مجلدات دردشات واتساب",
     "description": "Accessible label for the injected folder sidebar."
   },
   "toolsAria": {
@@ -476,11 +476,11 @@
     "description": "Label for the drawer close button."
   },
   "resizePanelAria": {
-    "message": "تغيير حجم لوحة الدردشة",
+    "message": "تغيير حجم لوحة الدردشات",
     "description": "Accessible label for the drag handle that resizes the chat panel."
   },
   "openListsMenu": {
-    "message": "فتح خيارات القوائم",
+    "message": "فتح قائمة «القوائم»",
     "description": "Accessible label for the folder overflow/action button."
   },
   "listsLabel": {
@@ -488,7 +488,7 @@
     "description": "Rail label for the folder overflow button that opens WhatsApp's lists."
   },
   "folderUnread": {
-    "message": "$FOLDER$، $COUNT$ غير مقروءة",
+    "message": "$FOLDER$، غير المقروءة: $COUNT$",
     "description": "Accessible label for a folder with unread chats. Keep both placeholders.",
     "placeholders": {
       "folder": {
@@ -511,7 +511,7 @@
     }
   },
   "reviewAsk": {
-    "message": "هل أعجبتك Refined؟ إن لم تفعل بعد، فتقييم سريع على متجر Chrome يساعد الآخرين في العثور عليها."
+    "message": "هل أعجبتك Refined؟ إن لم تقيّمها بعد، فتقييم قصير في سوق Chrome الإلكتروني يساعد غيرك على اكتشافها."
   },
   "reviewNotNow": {
     "message": "ليس الآن"
@@ -520,16 +520,16 @@
     "message": "إغلاق"
   },
   "whatsNew_1_3_1": {
-    "message": "عاد الشريط الجانبي للمجلدات يعمل بعد آخر تحديث لواتساب.\nأصبحت المجلدات تُكتشف حتى لو غيّر واتساب اسم شريط الفلاتر."
+    "message": "عاد شريط المجلدات الجانبي إلى العمل بعد آخر تحديث لواتساب.\nتتعرّف Refined الآن على المجلدات حتى لو غيّر واتساب اسم شريط الفلاتر."
   },
   "whatsNew_1_3_2": {
-    "message": "على Windows وLinux، أصبح وضع الخصوصية Alt+Shift+P وإعدادات Refined أصبحت Alt+Shift+Comma.\nعادت اختصارات واتساب Ctrl+Alt+P (الملف الشخصي) وCtrl+Alt+Comma (الإعدادات) تعمل."
+    "message": "على Windows وLinux، أصبح اختصار وضع الخصوصية Alt+Shift+P، واختصار إعدادات Refined هو Alt+Shift+Comma.\nعاد اختصارا واتساب Ctrl+Alt+P (الملف الشخصي) وCtrl+Alt+Comma (الإعدادات) إلى العمل."
   },
   "unpinChat": {
     "message": "إلغاء التثبيت"
   },
   "pinnedChatAria": {
-    "message": "$NAME$، مثبتة",
+    "message": "$NAME$، دردشة مثبّتة",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -538,10 +538,10 @@
     }
   },
   "mentionDismiss": {
-    "message": "تجاهل"
+    "message": "إخفاء"
   },
   "mentionAria": {
-    "message": "$NAME$، أشار إليك",
+    "message": "$NAME$، إشارة إليك",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -568,7 +568,7 @@
     }
   },
   "reminderAria": {
-    "message": "$NAME$، تذكير في $TIME$",
+    "message": "$NAME$، موعد التذكير: $TIME$",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -581,52 +581,52 @@
     }
   },
   "shelfPinned": {
-    "message": "المثبتة"
+    "message": "المثبّتة"
   },
   "shelfSnoozed": {
-    "message": "المؤجلة"
+    "message": "المؤجّلة"
   },
   "shelfMentions": {
     "message": "الإشارات"
   },
   "mentionsScanning": {
-    "message": "جارٍ الفحص…"
+    "message": "جارٍ البحث…"
   },
   "mentionsScan": {
-    "message": "فحص كل المحادثات"
+    "message": "البحث في كل الدردشات"
   },
   "chatNotFound": {
-    "message": "تعذّر العثور على هذه المحادثة. ربما تغيّر اسمها."
+    "message": "تعذّر العثور على هذه الدردشة. ربما تغيّر اسمها."
   },
   "remindTomorrow": {
     "message": "غدًا"
   },
   "remindCustom": {
-    "message": "مخصص…"
+    "message": "وقت آخر…"
   },
   "reminderSet": {
-    "message": "تعيين"
+    "message": "حفظ"
   },
   "reminderClear": {
-    "message": "إزالة التذكير"
+    "message": "حذف التذكير"
   },
   "pinChat": {
     "message": "تثبيت في Refined"
   },
   "paletteChats": {
-    "message": "المحادثات"
+    "message": "الدردشات"
   },
   "paletteActions": {
     "message": "الإجراءات"
   },
   "paletteNextUnread": {
-    "message": "فتح المحادثة غير المقروءة التالية"
+    "message": "فتح الدردشة التالية غير المقروءة"
   },
   "paletteUnpinOpen": {
-    "message": "إلغاء تثبيت هذه المحادثة"
+    "message": "إلغاء تثبيت هذه الدردشة"
   },
   "palettePinOpen": {
-    "message": "تثبيت هذه المحادثة"
+    "message": "تثبيت هذه الدردشة"
   },
   "paletteFolders": {
     "message": "المجلدات"
@@ -638,13 +638,13 @@
     "message": "تشغيل وضع الخصوصية"
   },
   "paletteMentions": {
-    "message": "عرض المحادثات التي أشارت إليّ"
+    "message": "عرض الدردشات التي تتضمن إشارة إليّ"
   },
   "paletteSettings": {
     "message": "فتح إعدادات Refined"
   },
   "paletteWhatsAppSearch": {
-    "message": "فتح بحث واتساب"
+    "message": "فتح البحث في واتساب"
   },
   "paletteSearchFor": {
     "message": "البحث في واتساب عن «$QUERY$»",
@@ -662,60 +662,60 @@
     "message": "لوحة أوامر Refined"
   },
   "palettePlaceholder": {
-    "message": "انتقل إلى محادثة أو نفّذ أمرًا…"
+    "message": "انتقل إلى دردشة أو نفّذ أمرًا…"
   },
   "tabTools": {
     "message": "الأدوات"
   },
   "toolsPanelAria": {
-    "message": "أدوات المحادثات"
+    "message": "أدوات الدردشات"
   },
   "pinsSetting": {
-    "message": "تثبيت بلا حدود"
+    "message": "تثبيت بلا حد"
   },
   "pinsSettingHelp": {
-    "message": "ثبّت أي محادثة من صفّها واسحبها لإعادة الترتيب"
+    "message": "ثبّت أي دردشة من القائمة، ثم اسحبها لتغيير ترتيبها"
   },
   "remindersSetting": {
-    "message": "تذكيرات المحادثات"
+    "message": "تذكيرات الدردشات"
   },
   "remindersSettingHelp": {
-    "message": "أجّل محادثة واستعِدها عندما يحين وقتها"
+    "message": "أجّل أي دردشة لتعود إليك في الموعد الذي تختاره"
   },
   "reminderNotificationsSetting": {
     "message": "إشعارات التذكير"
   },
   "reminderNotificationsHelp": {
-    "message": "نبّهني أيضًا عندما يكون واتساب مغلقًا"
+    "message": "تصلك التنبيهات حتى عندما يكون واتساب مغلقًا"
   },
   "paletteSetting": {
     "message": "لوحة الأوامر"
   },
   "mentionsSetting": {
-    "message": "ملخص الإشارات"
+    "message": "تجميع الإشارات"
   },
   "mentionsSettingHelp": {
-    "message": "اجمع المحادثات التي أُشير إليك فيها بـ @"
+    "message": "تُجمع الدردشات التي أشار إليك فيها أحد بعلامة @"
   },
   "reminderNotificationTitle": {
     "message": "تذكير"
   },
   "whatsNew_1_4_0": {
-    "message": "ثبّت ما تشاء من المحادثات فوق قائمة المحادثات، واسحبها بالترتيب الذي تريده.\n«ذكّرني» يؤجل محادثة لتعود في قائمة المؤجلة عندما يحين وقتها.\nCmd/Ctrl+K يفتح لوحة أوامر Refined؛ أضف Shift لبحث واتساب نفسه.\nالمحادثات التي تشير إليك بـ @ تجتمع تحت «الإشارات».\nتصنيفات واتساب للأعمال تظهر في شريط المجلدات بألوانها."
+    "message": "ثبّت ما تشاء من الدردشات أعلى قائمة الدردشات، ورتّبها بالسحب كما تريد.\nيتيح لك خيار «ذكّرني» تأجيل أي دردشة، فتظهر ضمن «المؤجّلة» عندما يحين وقتها.\nيفتح Cmd/Ctrl+K لوحة أوامر Refined، وبإضافة Shift يُفتح بحث واتساب نفسه.\nالدردشات التي يشير إليك فيها أحد بعلامة @ تجدها مجتمعة ضمن «الإشارات».\nتظهر تصنيفات واتساب للأعمال في شريط المجلدات بألوانها الأصلية."
   },
   "mentionsEmpty": {
     "message": "لا توجد إشارات غير مقروءة"
   },
   "reminderOpenChat": {
-    "message": "فتح المحادثة",
+    "message": "فتح الدردشة",
     "description": "Button on a due-reminder alert (system notification and in-page card) that opens the chat."
   },
   "reminderSnooze1h": {
-    "message": "تأجيل ساعة",
+    "message": "تأجيل لساعة",
     "description": "Button on a due-reminder alert that pushes the reminder back by one hour."
   },
   "testNotificationBody": {
-    "message": "إشعارات Refined تعمل.",
+    "message": "إشعارات Refined تعمل كما ينبغي.",
     "description": "Body of the test notification sent from settings."
   },
   "testNotification": {
@@ -723,11 +723,11 @@
     "description": "Settings row title for sending a test notification."
   },
   "testNotificationHelp": {
-    "message": "أرسل إشعارًا الآن للتأكد من وصول التنبيهات إلى شاشتك",
+    "message": "أرسل إشعارًا الآن للتأكد من ظهور التنبيهات على شاشتك",
     "description": "Help text under the test-notification row."
   },
   "testNotificationAction": {
-    "message": "إرسال اختبار",
+    "message": "إرسال إشعار",
     "description": "Button that sends a test notification."
   },
   "testNotificationSending": {
@@ -739,27 +739,27 @@
     "description": "Status after the test notification was sent; followed by a hint on where to allow notifications."
   },
   "testNotificationHintMac": {
-    "message": "لم يظهر شيء؟ افتح إعدادات النظام ← الإشعارات، واختر متصفحك وفعّل السماح بالإشعارات.",
+    "message": "لم يظهر شيء؟ افتح «إعدادات النظام» ← «الإشعارات»، واختر متصفحك، ثم فعّل «السماح بالإشعارات».",
     "description": "macOS hint when a sent test notification did not appear."
   },
   "testNotificationHintWindows": {
-    "message": "لم يظهر شيء؟ افتح الإعدادات ← النظام ← الإشعارات وفعّلها لمتصفحك.",
+    "message": "لم يظهر شيء؟ افتح «الإعدادات» ← «النظام» ← «الإشعارات»، ثم فعّلها لمتصفحك.",
     "description": "Windows hint when a sent test notification did not appear."
   },
   "testNotificationHintOther": {
-    "message": "لم يظهر شيء؟ اسمح بإشعارات متصفحك من إعدادات النظام.",
+    "message": "لم يظهر شيء؟ اسمح لمتصفحك بإرسال الإشعارات من إعدادات النظام.",
     "description": "Hint on other systems when a sent test notification did not appear."
   },
   "testNotificationChrome": {
-    "message": "متصفحك يحظر إشعارات Refined. اسمح بها من إعدادات الإشعارات فيه.",
+    "message": "يحظر متصفحك إشعارات Refined. اسمح بها من إعدادات الإشعارات في المتصفح.",
     "description": "Error when the browser itself denies notifications to the extension."
   },
   "testNotificationPermission": {
-    "message": "فعّل إشعارات التذكير أولًا.",
+    "message": "فعّل «إشعارات التذكير» أولًا.",
     "description": "Error when the notification permission is not granted."
   },
   "testNotificationFailed": {
-    "message": "تعذّر إرسال الإشعار. جرّب مجددًا بعد إعادة تشغيل المتصفح.",
+    "message": "تعذّر إرسال الإشعار. أعد تشغيل المتصفح ثم حاول مرة أخرى.",
     "description": "Generic error for the test notification."
   },
   "presetsSetting": {
@@ -767,11 +767,11 @@
     "description": "Settings block title: the times offered by the Remind me menu."
   },
   "presetsSettingHelp": {
-    "message": "يظهر حتى 5 منها في قائمة «ذكّرني». احذف واحدًا لإفساح المجال.",
+    "message": "تتسع قائمة «ذكّرني» لخمسة أوقات. احذف وقتًا لإضافة غيره.",
     "description": "Help text for the reminder-times block."
   },
   "presetAmountAria": {
-    "message": "الكمية",
+    "message": "العدد",
     "description": "Accessible name of the number field for a new reminder time."
   },
   "presetUnitAria": {
@@ -795,7 +795,7 @@
     "description": "Unit option for a new reminder time."
   },
   "presetTomorrow": {
-    "message": "غدًا 9:00",
+    "message": "غدًا الساعة 9:00",
     "description": "Option for a reminder time of 09:00 the next day."
   },
   "presetAdd": {
@@ -803,35 +803,35 @@
     "description": "Button that adds a reminder time."
   },
   "presetsEmpty": {
-    "message": "تاريخ ووقت مخصصان فقط",
+    "message": "تحديد التاريخ والوقت يدويًا فقط",
     "description": "Shown when every preset was removed; the menu then offers only the date picker."
   },
   "presetsFull": {
-    "message": "وصلت إلى 5. احذف واحدًا لإضافة آخر.",
+    "message": "اكتملت الأوقات الخمسة. احذف واحدًا لإضافة غيره.",
     "description": "Shown when five reminder times are saved."
   },
   "presetsInvalid": {
-    "message": "اختر وقتًا بين دقيقة واحدة وسنة.",
+    "message": "اختر مدة بين دقيقة واحدة وسنة واحدة.",
     "description": "Shown for an out-of-range reminder time."
   },
   "presetsDuplicate": {
-    "message": "هذا الوقت موجود في القائمة.",
+    "message": "هذا الوقت موجود في القائمة بالفعل.",
     "description": "Shown when adding a reminder time that exists."
   },
   "paletteShortcutHelp": {
-    "message": "ابحث عن المحادثات والمجلدات والإجراءات",
+    "message": "البحث عن الدردشات والمجلدات والإجراءات",
     "description": "Help text for the command palette shortcut row."
   },
   "whatsappSearchShortcut": {
-    "message": "بحث واتساب",
+    "message": "البحث في واتساب",
     "description": "Shortcut row: WhatsApp's own extended search."
   },
   "whatsappSearchShortcutHelp": {
-    "message": "اختصار Cmd/Ctrl+K الخاص بواتساب، صار مع Shift",
+    "message": "اختصار واتساب Cmd/Ctrl+K، ويعمل الآن مع Shift",
     "description": "Help text: WhatsApp's search shortcut now needs Shift."
   },
   "releaseNotes": {
-    "message": "ملاحظات الإصدار",
+    "message": "ما الجديد في الإصدارات",
     "description": "Settings row and dialog title listing what changed in each version."
   },
   "releaseNotesAction": {
@@ -839,7 +839,7 @@
     "description": "Button that opens the release notes."
   },
   "releaseNotesInstalled": {
-    "message": "مثبّت",
+    "message": "المثبَّت حاليًا",
     "description": "Tag next to the installed version in the release notes."
   },
   "restoreSettings": {
@@ -851,11 +851,11 @@
     "description": "Button that restores the settings saved before the last reset."
   },
   "resetBackupNote": {
-    "message": "نحتفظ بإعداداتك الحالية، فيمكنك استعادتها بنقرة واحدة.",
+    "message": "سنحتفظ بإعداداتك الحالية لتتمكن من استعادتها بنقرة واحدة.",
     "description": "Line in the reset confirmation dialog."
   },
   "presetRemoveAria": {
-    "message": "إزالة $LABEL$",
+    "message": "حذف: $LABEL$",
     "description": "Accessible name of the button removing a reminder time.",
     "placeholders": {
       "label": {
@@ -865,7 +865,7 @@
     }
   },
   "releaseNotesHelp": {
-    "message": "الإصدار $VERSION$ · ما تغيّر في كل تحديث",
+    "message": "الإصدار $VERSION$ · تغييرات كل تحديث",
     "description": "Help text under the release notes row.",
     "placeholders": {
       "version": {
@@ -875,7 +875,7 @@
     }
   },
   "restoreHelp": {
-    "message": "حُفظت قبل إعادة التعيين في $WHEN$",
+    "message": "حُفظت قبل إعادة التعيين بتاريخ $WHEN$",
     "description": "Help text under the restore row with the date of the reset.",
     "placeholders": {
       "when": {
@@ -885,16 +885,16 @@
     }
   },
   "whatsNew_1_5_0": {
-    "message": "أوقات «ذكّرني» بيدك الآن: أضف أوقاتًا مثل 3 دقائق أو 3 أيام من الإعدادات، وبحد أقصى خمسة.\nعند حلول موعد تذكير تظهر بطاقة في واتساب، وتبقى إشعارات النظام على الشاشة مع زرّي «فتح المحادثة» و«تأجيل».\nأرسل إشعارًا تجريبيًا من الإعدادات للتأكد من وصول التنبيهات إليك.\nلوحة الأوامر الآن ضمن الاختصارات، وتجد مفاتيحها هناك.\nملاحظات كل إصدار متاحة في الإعدادات.\nإعادة التعيين تحتفظ بنسخة من إعداداتك، فيمكنك استعادتها بنقرة واحدة.",
+    "message": "أوقات «ذكّرني» أصبحت من اختيارك: أضف من الإعدادات أوقاتًا مثل 3 دقائق أو 3 أيام، بحد أقصى خمسة.\nعندما يحين موعد التذكير تظهر بطاقة داخل واتساب، ويبقى إشعار النظام على الشاشة مع زرّي «فتح الدردشة» و«تأجيل».\nأرسل إشعارًا تجريبيًا من الإعدادات للتأكد من وصول التنبيهات إليك.\nانتقلت لوحة الأوامر إلى قسم «الاختصارات»، وستجد مفاتيحها هناك.\nتجد تغييرات كل إصدار في قسم «الإعدادات».\nعند إعادة التعيين تُحفظ نسخة احتياطية من إعداداتك، ويمكنك استعادتها بنقرة واحدة.",
     "description": "Release notes for 1.5.0, one note per line."
   },
   "whatsNew_1_5_1": {
-    "message": "لم تعد قوائم «المثبتة» و«المؤجلة» و«الإشارات» ترمش أثناء فتح «البحث في الرسائل»."
+    "message": "لم تعد قوائم «المثبّتة» و«المؤجّلة» و«الإشارات» تومض عندما يكون «البحث في الرسائل» مفتوحًا."
   },
   "whatsNew_1_5_2": {
-    "message": "تبقى المحادثات المثبتة والمؤجلة مرتبطة عند إعادة تسمية جهة الاتصال أو المجموعة.\nفتح محادثة مثبتة أو مؤجلة أصبح فوريًا ولم يعد يُظهر بحث واتساب للحظة."
+    "message": "تبقى الدردشات المثبّتة والمؤجّلة مرتبطة بأصحابها حتى لو غيّرت اسم جهة الاتصال أو المجموعة.\nتُفتح الدردشات المثبّتة والمؤجّلة فورًا، دون أن يظهر بحث واتساب للحظة."
   },
   "whatsNew_1_5_3": {
-    "message": "لم تعد المحادثات المثبتة والمؤجلة تُظهر رقم الهاتف للحظة أثناء تحميل واتساب."
+    "message": "لم يعد رقم الهاتف يظهر للحظة مكان اسم الدردشات المثبّتة والمؤجّلة أثناء تحميل واتساب."
   }
 }
