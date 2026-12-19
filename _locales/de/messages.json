@@ -896,5 +896,28 @@
   },
   "whatsNew_1_5_3": {
     "message": "Bei angehefteten und zurückgestellten Chats erscheint beim Laden von WhatsApp nicht mehr kurz eine Telefonnummer."
+  },
+  "hideStatusViews": {
+    "message": "Status privat ansehen",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "Hier geöffnete Statusmeldungen gelten für andere und für dich als nicht angesehen, bis du sie auf dem Smartphone öffnest. Antworten und Likes bleiben sichtbar",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "Deine Statusaufrufe sind nicht verborgen",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "WhatsApp hat etwas geändert, deshalb kann Refined sie gerade nicht verbergen. Andere sehen, dass du ihren Status angesehen hast.",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "Private Ansicht",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "Sieh dir Statusmeldungen an, ohne dass andere es erfahren: Aktiviere „Status privat ansehen“ in den Refined-Einstellungen unter „Privatsphäre“. Antworten und Likes bleiben sichtbar.\nDie deutschen Texte in Refined sind überarbeitet und klingen jetzt natürlicher."
   }
 }

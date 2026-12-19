@@ -896,5 +896,28 @@
   },
   "whatsNew_1_5_3": {
     "message": "En los chats fijados y pospuestos ya no aparece por un momento un número de teléfono mientras carga WhatsApp."
+  },
+  "hideStatusViews": {
+    "message": "Ver estados en privado",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "Los estados que abras aquí seguirán como no vistos, para su autor y para ti, hasta que los abras en el teléfono. Las respuestas y los Me gusta sí se ven",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "Tus vistas de estados no están ocultas",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "WhatsApp ha cambiado algo y Refined no puede ocultarlas ahora mismo. Los demás sabrán que has visto su estado.",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "Vista privada",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "Mira los estados sin que sus autores lo sepan: activa «Ver estados en privado» en la pestaña «Privacidad» de los ajustes de Refined. Las respuestas y los Me gusta sí se ven.\nHemos revisado los textos en español de Refined para que suenen más naturales."
   }
 }

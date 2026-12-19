@@ -752,6 +752,7 @@
 
   function applyLocaleStrings() {
     applyLocaleScript();
+    labelStatusBadge();
     folderNav?.setAttribute("aria-label", t("navFoldersAria", "WhatsApp chat folders"));
     sidebarActions?.setAttribute("aria-label", t("toolsAria", "Refined WhatsApp™ Web tools"));
     const relabel = (button, label) => {
@@ -778,8 +779,72 @@
     scheduleRefresh();
   }
 
+  /* ---------- hidden status views ----------
+     bridge.js does the hiding; this keeps it in step with the setting. At
+     page load WhatsApp's code may not be there yet, so it asks again until
+     the bridge confirms. If the chat list has been up for a while and it
+     still cannot, WhatsApp changed something: say so, because the user
+     believes their views are hidden. */
+  const STATUS_RETRY_MS = 1000;
+  const STATUS_WARN_AFTER = 10;
+  let statusViewsWanted = false;
+  let statusViewsTicket = 0;
+  let statusViewsCard = null;
+
+  /* The hidden-eye icon on statuses. It shows what the bridge confirmed,
+     never just what the switch says; content.css draws it. */
+  function showStatusBadge(active) {
+    document.documentElement.dataset.wrStatusPrivate = String(active);
+  }
+
+  function labelStatusBadge() {
+    document.documentElement.style.setProperty("--wr-status-label", JSON.stringify(t("statusViewsActive", "Viewing privately")));
+  }
+
+  async function syncStatusViews() {
+    const wanted = settings.enabled && settings.hideStatusViews;
+    if (wanted === statusViewsWanted) return;
+    statusViewsWanted = wanted;
+    const ticket = ++statusViewsTicket;
+    showStatusBadge(false);
+    statusViewsCard?.remove();
+    statusViewsCard = null;
+    let misses = 0;
+    while (ticket === statusViewsTicket) {
+      const hidden = await globalThis.WRChats?.hideStatusViews(wanted);
+      if (ticket !== statusViewsTicket) return;
+      if (hidden || !wanted) {
+        showStatusBadge(Boolean(hidden && wanted));
+        statusViewsCard?.remove();
+        statusViewsCard = null;
+        return;
+      }
+      if (document.querySelector("#side") && ++misses === STATUS_WARN_AFTER) warnStatusViews();
+      await new Promise((resolve) => window.setTimeout(resolve, misses < STATUS_WARN_AFTER ? STATUS_RETRY_MS : 30000));
+    }
+  }
+
+  function warnStatusViews() {
+    const language = utils.uiLanguage(settings.language);
+    statusViewsCard = document.createElement("section");
+    statusViewsCard.id = "wr-status-warning";
+    statusViewsCard.className = "wr-due-toast";
+    statusViewsCard.setAttribute("role", "alert");
+    statusViewsCard.lang = language.replace("_", "-");
+    statusViewsCard.dir = utils.localeDirection(language);
+    statusViewsCard.innerHTML = '<span class="wr-due-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></span><div class="wr-due-copy"><b></b><span></span></div>';
+    statusViewsCard.querySelector("b").textContent = t("statusViewsWarningTitle", "Your status views are not hidden");
+    statusViewsCard.querySelector(".wr-due-copy span").textContent = t("statusViewsWarning", "WhatsApp changed and Refined can't hide them right now. People will see that you viewed their status.");
+    const close = createButton("wr-whats-new-close", t("whatsNewClose", "Close"), '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg>');
+    close.addEventListener("click", () => statusViewsCard?.remove());
+    statusViewsCard.prepend(close);
+    document.body.append(statusViewsCard);
+  }
+
   function applySettings() {
     settings = normalizeSettings(settings);
+    labelStatusBadge();
+    syncStatusViews();
     const root = document.documentElement;
     const attributes = {
       wrEnabled: settings.enabled,

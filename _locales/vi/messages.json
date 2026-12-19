@@ -896,5 +896,28 @@
   },
   "whatsNew_1_5_3": {
     "message": "Đoạn chat đã ghim hoặc tạm hoãn không còn thoáng hiện số điện thoại khi WhatsApp đang tải."
+  },
+  "hideStatusViews": {
+    "message": "Xem trạng thái ở chế độ ẩn",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "Trạng thái bạn mở tại đây vẫn là chưa xem, với cả người đăng lẫn bạn, cho đến khi bạn mở trên điện thoại. Câu trả lời và lượt thích vẫn hiển thị",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "Lượt xem trạng thái của bạn không được ẩn",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "WhatsApp vừa thay đổi nên hiện Refined không thể ẩn lượt xem. Mọi người sẽ thấy bạn đã xem trạng thái của họ.",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "Đang xem ở chế độ ẩn",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "Xem trạng thái mà người đăng không biết: bật “Xem trạng thái ở chế độ ẩn” trong mục Quyền riêng tư của cài đặt Refined. Câu trả lời và lượt thích vẫn hiển thị.\nPhần tiếng Việt của Refined đã được viết lại cho tự nhiên hơn."
   }
 }

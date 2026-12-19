@@ -896,5 +896,28 @@
   },
   "whatsNew_1_5_3": {
     "message": "Un numéro de téléphone ne s’affiche plus brièvement à la place des discussions épinglées et reportées pendant le chargement de WhatsApp."
+  },
+  "hideStatusViews": {
+    "message": "Voir les statuts en privé",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "Les statuts ouverts ici restent non vus, pour leur auteur comme pour vous, jusqu’à ce que vous les ouvriez sur votre téléphone. Vos réponses et vos J’aime restent visibles",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "Vos vues de statuts ne sont pas masquées",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "À la suite d’un changement dans WhatsApp, Refined ne peut pas les masquer pour le moment. Les autres verront que vous avez vu leur statut.",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "Vue privée",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "Regardez les statuts sans que leurs auteurs le sachent : activez « Voir les statuts en privé » sous « Confidentialité » dans les paramètres de Refined. Vos réponses et vos J’aime restent visibles.\nLes textes français de Refined ont été réécrits pour être plus naturels."
   }
 }

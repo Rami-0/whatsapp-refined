@@ -896,5 +896,28 @@
   },
   "whatsNew_1_5_3": {
     "message": "WhatsApp 載入時，釘選和稍後處理的聊天不會再短暫顯示成電話號碼。"
+  },
+  "hideStatusViews": {
+    "message": "悄悄查看動態",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "在這裡開啟的動態，對發布者和你來說都仍是未查看，直到你在手機上開啟。對方仍看得到你的回覆和按讚",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "你的動態查看紀錄沒有隱藏",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "WhatsApp 有所變動，Refined 暫時無法隱藏查看紀錄。對方會知道你看過他們的動態。",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "正在悄悄查看",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "看動態，不讓對方知道：在 Refined 設定的「隱私」中開啟「悄悄查看動態」即可。對方仍看得到你的回覆和按讚。\nRefined 的繁體中文文字已重新撰寫，讀起來更自然。"
   }
 }

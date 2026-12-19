@@ -896,5 +896,28 @@
   },
   "whatsNew_1_5_3": {
     "message": "Пока WhatsApp загружается, вместо закреплённых и отложенных чатов больше не мелькает номер телефона."
+  },
+  "hideStatusViews": {
+    "message": "Смотреть статусы незаметно",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "Открытые здесь статусы остаются непросмотренными и для автора, и для вас, пока вы не откроете их на телефоне. Ответы и отметки «Нравится» видны",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "Ваши просмотры статусов не скрыты",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "В WhatsApp что-то изменилось, и Refined сейчас не может их скрыть. Другие увидят, что вы посмотрели их статус.",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "Незаметный просмотр",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "Смотрите статусы так, чтобы авторы об этом не знали: включите «Смотреть статусы незаметно» в разделе «Приватность» настроек Refined. Ответы и отметки «Нравится» видны.\nРусские тексты в Refined переписаны и теперь звучат естественнее."
   }
 }

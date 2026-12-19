@@ -896,5 +896,28 @@
   },
   "whatsNew_1_5_3": {
     "message": "WhatsApp yüklenirken sabitlenen ve ertelenen sohbetlerde artık bir anlığına telefon numarası görünmüyor."
+  },
+  "hideStatusViews": {
+    "message": "Durumları gizli görüntüle",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "Burada açtığınız durumlar, telefonunuzda açana kadar hem sahibi hem de sizin için görüntülenmemiş kalır. Yanıtlar ve beğeniler görünür",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "Durum görüntülemeleriniz gizli değil",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "WhatsApp'ta bir şey değişti ve Refined şu anda bunları gizleyemiyor. Kişiler, durumlarını görüntülediğinizi görecek.",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "Gizli görüntüleme",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "Durumlara, sahiplerinin haberi olmadan bakın: Refined ayarlarının Gizlilik bölümünde “Durumları gizli görüntüle” seçeneğini açın. Yanıtlar ve beğeniler görünür.\nRefined'ın Türkçe metinleri daha doğal olacak şekilde yeniden yazıldı."
   }
 }

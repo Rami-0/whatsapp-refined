@@ -896,5 +896,28 @@
   },
   "whatsNew_1_5_3": {
     "message": "WhatsApp の読み込み中に、固定したチャットやスヌーズ中のチャットが一瞬電話番号で表示されることがなくなりました。"
+  },
+  "hideStatusViews": {
+    "message": "ステータスをこっそり見る",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "ここで開いたステータスは、スマートフォンで開くまで、相手にも自分にも未閲覧のままになります。返信と「いいね」は相手に表示されます",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "ステータスの閲覧は隠されていません",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "WhatsApp の変更により、現在 Refined では閲覧を隠せません。ステータスを見たことが相手に伝わります。",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "相手に知らせずに閲覧中",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "相手に知られずにステータスを見られます。Refined の設定の「プライバシー」で「ステータスをこっそり見る」をオンにしてください。返信と「いいね」は相手に表示されます。\nRefined の日本語を見直し、より自然な表現にしました。"
   }
 }

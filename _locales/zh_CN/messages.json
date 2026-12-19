@@ -896,5 +896,28 @@
   },
   "whatsNew_1_5_3": {
     "message": "WhatsApp 加载时，置顶和稍后处理的聊天不再短暂显示成电话号码。"
+  },
+  "hideStatusViews": {
+    "message": "悄悄查看动态",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "在这里打开的动态，对发布者和你来说都仍是未查看，直到你在手机上打开。回复和点赞对方仍能看到",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "你的动态查看记录没有隐藏",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "WhatsApp 有所变动，Refined 暂时无法隐藏查看记录。对方会知道你看过他们的动态。",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "正在悄悄查看",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "看动态，不让对方知道：在 Refined 设置的“隐私”中开启“悄悄查看动态”即可。回复和点赞对方仍能看到。\nRefined 的简体中文文案已重新撰写，读起来更自然。"
   }
 }

@@ -896,5 +896,28 @@
   },
   "whatsNew_1_5_3": {
     "message": "Podczas ładowania WhatsApp przypięte i odłożone czaty nie pokazują już przez chwilę numeru telefonu."
+  },
+  "hideStatusViews": {
+    "message": "Oglądaj statusy prywatnie",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "Statusy otwarte tutaj pozostają nieobejrzane, dla autora i dla Ciebie, dopóki nie otworzysz ich na telefonie. Odpowiedzi i polubienia nadal są widoczne",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "Wyświetlenia statusów nie są ukryte",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "W WhatsApp coś się zmieniło i Refined nie może ich teraz ukryć. Inni zobaczą, że ich status został przez Ciebie obejrzany.",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "Oglądasz prywatnie",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "Oglądaj statusy bez wiedzy ich autorów: włącz „Oglądaj statusy prywatnie” na karcie Prywatność w ustawieniach Refined. Odpowiedzi i polubienia nadal są widoczne.\nPolskie teksty w Refined zostały napisane na nowo, aby brzmiały naturalniej."
   }
 }

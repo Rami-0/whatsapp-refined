@@ -896,5 +896,28 @@
   },
   "whatsNew_1_5_3": {
     "message": "Nelle chat fissate e posticipate non compare più per un attimo un numero di telefono durante il caricamento di WhatsApp."
+  },
+  "hideStatusViews": {
+    "message": "Guarda gli stati in privato",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "Gli stati aperti qui restano non visti, per l’autore e per te, finché non li apri sul telefono. Risposte e Mi piace restano visibili",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "Le tue visualizzazioni degli stati non sono nascoste",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "Qualcosa è cambiato in WhatsApp e al momento Refined non può nasconderle. Gli altri vedranno che hai guardato il loro stato.",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "Visione privata",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "Guarda gli stati senza che gli autori lo sappiano: attiva “Guarda gli stati in privato” nella scheda “Privacy” delle impostazioni di Refined. Risposte e Mi piace restano visibili.\nI testi in italiano di Refined sono stati riscritti per essere più naturali."
   }
 }

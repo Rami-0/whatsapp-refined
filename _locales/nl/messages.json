@@ -896,5 +896,28 @@
   },
   "whatsNew_1_5_3": {
     "message": "Bij vastgezette en uitgestelde chats verschijnt niet meer even een telefoonnummer terwijl WhatsApp laadt."
+  },
+  "hideStatusViews": {
+    "message": "Statussen privé bekijken",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "Statussen die je hier opent, blijven onbekeken voor de eigenaar en voor jou, tot je ze op je telefoon opent. Antwoorden en likes blijven zichtbaar",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "Je statusweergaven zijn niet verborgen",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "Er is iets veranderd in WhatsApp, waardoor Refined ze nu niet kan verbergen. Anderen zien dat je hun status hebt bekeken.",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "Privéweergave",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "Bekijk statussen zonder dat de eigenaar het weet: schakel ‘Statussen privé bekijken’ in onder Privacy in de instellingen van Refined. Antwoorden en likes blijven zichtbaar.\nDe Nederlandse teksten in Refined zijn herschreven en klinken nu natuurlijker."
   }
 }

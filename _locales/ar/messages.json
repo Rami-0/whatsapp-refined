@@ -896,5 +896,28 @@
   },
   "whatsNew_1_5_3": {
     "message": "لم يعد رقم الهاتف يظهر للحظة مكان اسم الدردشات المثبّتة والمؤجّلة أثناء تحميل واتساب."
+  },
+  "hideStatusViews": {
+    "message": "مشاهدة الحالات بخصوصية",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "الحالات التي تفتحها هنا تبقى غير مشاهَدة، لدى صاحبها ولديك، حتى تفتحها على هاتفك. أما الردود والإعجابات فتظل ظاهرة",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "مشاهداتك للحالات غير مخفية",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "بسبب تغيير في واتساب، لا تستطيع Refined إخفاءها حاليًا. سيعرف أصحاب الحالات أنك شاهدتها.",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "مشاهدة بخصوصية",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "شاهد الحالات دون أن يعرف أصحابها: فعّل «مشاهدة الحالات بخصوصية» من قسم «الخصوصية» في إعدادات Refined. أما الردود والإعجابات فتظل ظاهرة.\nأعدنا صياغة النصوص العربية في Refined لتصبح أوضح وأقرب إلى لغتك."
   }
 }

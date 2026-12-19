@@ -896,5 +896,28 @@
   },
   "whatsNew_1_5_3": {
     "message": "Chat yang disematkan atau ditunda tidak lagi sempat tampil sebagai nomor telepon saat WhatsApp dimuat."
+  },
+  "hideStatusViews": {
+    "message": "Lihat status secara privat",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "Status yang Anda buka di sini tetap belum dilihat, bagi pemiliknya dan bagi Anda, sampai Anda membukanya di ponsel. Balasan dan suka tetap terlihat",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "Anda masih terlihat saat melihat status",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "Ada perubahan di WhatsApp, jadi Refined belum bisa menyembunyikannya saat ini. Orang lain akan tahu Anda melihat status mereka.",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "Melihat secara privat",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "Lihat status tanpa diketahui pemiliknya: aktifkan “Lihat status secara privat” di tab Privasi pada pengaturan Refined. Balasan dan suka tetap terlihat.\nTeks bahasa Indonesia di Refined ditulis ulang agar terasa lebih alami."
   }
 }

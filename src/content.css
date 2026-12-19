@@ -741,6 +741,50 @@ html[data-wr-enabled="true"][data-wr-privacy="true"][data-wr-reveal-on-hover="tr
 .wr-due-toast[dir="rtl"] .wr-whats-new-close { right: auto; left: 10px; }
 [dir="rtl"] #wr-due-toasts { right: auto; left: 20px; }
 
+/* The hidden eye: on every status in the list, and on the one that is open.
+   Drawn only once bridge.js has confirmed that views are hidden (see
+   showStatusBadge in content.js). Its label is for screen readers. */
+html[data-wr-status-private="true"] [data-testid="status-row-cell"] [data-testid="status-thumbnail"]::after,
+html[data-wr-status-private="true"] [data-testid="status-player-frame"]::after,
+html[data-wr-status-private="true"] body:has([data-testid="status-close"]):not(:has([data-testid="status-player-frame"]))::after {
+  content: "" / var(--wr-status-label, "Viewing privately");
+  position: absolute;
+  z-index: 800;
+  background: #008069 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16.1 7A9 9 0 0 0 12 6c-5.5 0-9 6-9 6a16 16 0 0 0 4.3 4.5M10.3 17.8A8 8 0 0 0 12 18c5.5 0 9-6 9-6a16 16 0 0 0-2-2.6M9.9 9.9a3 3 0 0 0 4.2 4.2M4 4l16 16'/%3E%3C/svg%3E") center / 70% no-repeat;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+html[data-wr-status-private="true"] [data-testid="status-row-cell"] [data-testid="status-thumbnail"]::after {
+  inset-inline-end: 6px;
+  bottom: 3px;
+  width: 20px;
+  height: 20px;
+}
+
+/* Under the poster's name and menu. */
+html[data-wr-status-private="true"] [data-testid="status-player-frame"]::after {
+  inset-inline-end: 14px;
+  top: 76px;
+  width: 32px;
+  height: 32px;
+}
+
+/* WhatsApp's older viewer has no frame: under the close button instead. */
+html[data-wr-status-private="true"] body:has([data-testid="status-close"]):not(:has([data-testid="status-player-frame"]))::after {
+  position: fixed;
+  inset-inline-end: 18px;
+  top: 62px;
+  width: 32px;
+  height: 32px;
+}
+
+/* The warning that status views could not be hidden: a lone card, with room
+   for its whole sentence. Top corner, clear of reminders and release notes. */
+#wr-status-warning { position: fixed; z-index: 1005; top: 20px; right: 20px; width: min(340px, calc(100vw - 40px)); }
+#wr-status-warning .wr-due-copy span { overflow: visible; white-space: normal; }
+[dir="rtl"] #wr-status-warning { right: auto; left: 20px; }
+
 [dir="rtl"] #wr-whats-new { right: auto; left: 20px; }
 #wr-whats-new[dir="rtl"] .wr-whats-new-close { right: auto; left: 10px; }
 #wr-whats-new[dir="rtl"] h2 { margin: 0 0 10px 32px; }

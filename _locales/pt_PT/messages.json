@@ -896,5 +896,28 @@
   },
   "whatsNew_1_5_3": {
     "message": "As conversas afixadas e adiadas já não aparecem por instantes com um número de telefone enquanto o WhatsApp carrega."
+  },
+  "hideStatusViews": {
+    "message": "Ver estados em privado",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "Os estados que abrir aqui continuam por ver, para o autor e para si, até os abrir no telemóvel. As respostas e os gostos continuam visíveis",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "As suas visualizações de estados não estão ocultas",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "Algo mudou no WhatsApp e o Refined não consegue ocultá-las neste momento. As pessoas saberão que viu o estado delas.",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "A ver em privado",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "Veja os estados sem que os autores saibam: ative “Ver estados em privado” no separador “Privacidade” das definições do Refined. As respostas e os gostos continuam visíveis.\nOs textos em português do Refined foram reescritos para soarem mais naturais."
   }
 }
