@@ -88,8 +88,8 @@ test("the bridge never claims views are hidden when WhatsApp's code is missing o
   assert.deepEqual(await page({ WAWebStatusModel: { default: Status } }).ask("statusViews", { hide: true }), { hidden: false });
 });
 
-test("statuses are only viewed privately by choice", () => {
+test("statuses are viewed privately unless the user turns it off", () => {
   const { normalizeSettings } = require("../src/settings.js");
-  assert.equal(normalizeSettings({}).hideStatusViews, false);
-  assert.equal(normalizeSettings({ hideStatusViews: true }).hideStatusViews, true);
+  assert.equal(normalizeSettings({}).hideStatusViews, true);
+  assert.equal(normalizeSettings({ hideStatusViews: false }).hideStatusViews, false);
 });

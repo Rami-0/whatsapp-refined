@@ -10,8 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- **View statuses privately.** A new switch under Settings → Privacy, off by
-  default: statuses opened on WhatsApp Web are not reported to their owner,
+- **View statuses privately.** A new switch under Settings → Privacy, on by
+  default, also for existing users: statuses opened on WhatsApp Web are not reported to their owner,
   and stay unviewed in your own list until you open them on your phone.
   Replies and likes still reach the owner, and chat read receipts are
   unchanged. A hidden-eye icon on each status shows it is working. If a

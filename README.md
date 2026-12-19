@@ -72,7 +72,7 @@ settings drawer. Pins, reminders and mentions are stored on this device only.
 - **Reveal on hover** — temporarily show only the content you point at.
 - **View statuses privately** — look at a status on WhatsApp Web without its
   owner seeing that you did; it stays unviewed until you open it on your
-  phone. Off by default; replies and likes still show.
+  phone. On by default; replies and likes still show.
 - **One-key toggle** — flip privacy mode with a keyboard shortcut when someone
   walks by.
 

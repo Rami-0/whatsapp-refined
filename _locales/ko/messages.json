@@ -918,6 +918,6 @@
     "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
   },
   "whatsNew_1_6_0": {
-    "message": "상대방 모르게 상태를 볼 수 있습니다. Refined 설정의 ‘프라이버시’에서 ‘상태 몰래 보기’를 켜세요. 답장과 좋아요는 상대방에게 보입니다.\nRefined의 한국어 문구를 더 자연스럽게 다듬었습니다."
+    "message": "이제 상태를 봐도 상대방이 알 수 없습니다. 예전처럼 알리고 싶다면 Refined 설정의 ‘프라이버시’에서 ‘상태 몰래 보기’를 끄세요. 답장과 좋아요는 상대방에게 보입니다.\nRefined의 한국어 문구를 더 자연스럽게 다듬었습니다."
   }
 }

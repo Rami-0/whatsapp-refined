@@ -918,6 +918,6 @@
     "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
   },
   "whatsNew_1_6_0": {
-    "message": "看動態，不讓對方知道：在 Refined 設定的「隱私」中開啟「悄悄查看動態」即可。對方仍看得到你的回覆和按讚。\nRefined 的繁體中文文字已重新撰寫，讀起來更自然。"
+    "message": "現在你看動態，對方不會知道。如果想讓對方知道，可在 Refined 設定的「隱私」中關閉「悄悄查看動態」。對方仍看得到你的回覆和按讚。\nRefined 的繁體中文文字已重新撰寫，讀起來更自然。"
   }
 }

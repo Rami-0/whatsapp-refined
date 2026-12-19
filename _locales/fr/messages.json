@@ -918,6 +918,6 @@
     "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
   },
   "whatsNew_1_6_0": {
-    "message": "Regardez les statuts sans que leurs auteurs le sachent : activez « Voir les statuts en privé » sous « Confidentialité » dans les paramètres de Refined. Vos réponses et vos J’aime restent visibles.\nLes textes français de Refined ont été réécrits pour être plus naturels."
+    "message": "Vous regardez désormais les statuts sans que leurs auteurs le sachent. Pour qu’ils voient à nouveau vos vues, désactivez « Voir les statuts en privé » sous « Confidentialité » dans les paramètres de Refined. Vos réponses et vos J’aime restent visibles.\nLes textes français de Refined ont été réécrits pour être plus naturels."
   }
 }

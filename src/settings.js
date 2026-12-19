@@ -25,7 +25,7 @@
     blurAvatars: false,
     revealOnHover: true,
     blurStrength: 8,
-    hideStatusViews: false,
+    hideStatusViews: true,
     language: "auto"
   });
 

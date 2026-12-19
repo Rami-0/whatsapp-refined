@@ -976,7 +976,7 @@
     "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
   },
   "whatsNew_1_6_0": {
-    "message": "Look at statuses without their owners knowing: turn on View statuses privately under Privacy in Refined settings. Replies and likes still show.\nRefined now reads more naturally in its 18 other languages.",
+    "message": "You now look at statuses without their owners knowing. To let them see your views again, turn off View statuses privately under Privacy in Refined settings. Replies and likes still show.\nRefined now reads more naturally in its 18 other languages.",
     "description": "Release notes for 1.6.0, one note per line."
   }
 }

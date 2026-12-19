@@ -918,6 +918,6 @@
     "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
   },
   "whatsNew_1_6_0": {
-    "message": "Durumlara, sahiplerinin haberi olmadan bakın: Refined ayarlarının Gizlilik bölümünde “Durumları gizli görüntüle” seçeneğini açın. Yanıtlar ve beğeniler görünür.\nRefined'ın Türkçe metinleri daha doğal olacak şekilde yeniden yazıldı."
+    "message": "Artık durumlara, sahiplerinin haberi olmadan bakıyorsunuz. Haberleri olsun isterseniz Refined ayarlarının Gizlilik bölümünde “Durumları gizli görüntüle” seçeneğini kapatın. Yanıtlar ve beğeniler görünür.\nRefined'ın Türkçe metinleri daha doğal olacak şekilde yeniden yazıldı."
   }
 }

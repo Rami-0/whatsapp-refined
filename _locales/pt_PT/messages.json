@@ -918,6 +918,6 @@
     "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
   },
   "whatsNew_1_6_0": {
-    "message": "Veja os estados sem que os autores saibam: ative “Ver estados em privado” no separador “Privacidade” das definições do Refined. As respostas e os gostos continuam visíveis.\nOs textos em português do Refined foram reescritos para soarem mais naturais."
+    "message": "Agora vê os estados sem que os autores saibam. Se preferir que saibam, desative “Ver estados em privado” no separador “Privacidade” das definições do Refined. As respostas e os gostos continuam visíveis.\nOs textos em português do Refined foram reescritos para soarem mais naturais."
   }
 }

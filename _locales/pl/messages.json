@@ -918,6 +918,6 @@
     "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
   },
   "whatsNew_1_6_0": {
-    "message": "Oglądaj statusy bez wiedzy ich autorów: włącz „Oglądaj statusy prywatnie” na karcie Prywatność w ustawieniach Refined. Odpowiedzi i polubienia nadal są widoczne.\nPolskie teksty w Refined zostały napisane na nowo, aby brzmiały naturalniej."
+    "message": "Teraz oglądasz statusy bez wiedzy ich autorów. Jeśli wolisz, aby o tym wiedzieli, wyłącz „Oglądaj statusy prywatnie” na karcie Prywatność w ustawieniach Refined. Odpowiedzi i polubienia nadal są widoczne.\nPolskie teksty w Refined zostały napisane na nowo, aby brzmiały naturalniej."
   }
 }

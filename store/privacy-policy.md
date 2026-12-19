@@ -10,7 +10,7 @@ Refined WhatsApp™ Web does not collect, transmit, sell, or share personal data
 
 ## Page access
 
-Refined WhatsApp™ Web runs only on `https://web.whatsapp.com/*`. It reads the visible page structure needed to locate interface elements such as the chat list, filter tabs, navigation buttons, and message surfaces. It also reads the list of chats WhatsApp keeps in the page (each chat's internal id and current name) so that it can open a pinned or snoozed chat directly and keep it linked after the chat is renamed. This processing happens locally in the browser. If the user turns on View statuses privately, it also tells WhatsApp’s own code in the page not to record or send that a status was viewed. The extension does not copy, store, or transmit messages, media, or account information, and it never transmits anything it reads.
+Refined WhatsApp™ Web runs only on `https://web.whatsapp.com/*`. It reads the visible page structure needed to locate interface elements such as the chat list, filter tabs, navigation buttons, and message surfaces. It also reads the list of chats WhatsApp keeps in the page (each chat's internal id and current name) so that it can open a pinned or snoozed chat directly and keep it linked after the chat is renamed. This processing happens locally in the browser. Unless the user turns off View statuses privately, which is on by default, it also tells WhatsApp’s own code in the page not to record or send that a status was viewed. The extension does not copy, store, or transmit messages, media, or account information, and it never transmits anything it reads.
 
 ## Local preferences and chat tools
 

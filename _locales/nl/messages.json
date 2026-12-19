@@ -918,6 +918,6 @@
     "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
   },
   "whatsNew_1_6_0": {
-    "message": "Bekijk statussen zonder dat de eigenaar het weet: schakel ‘Statussen privé bekijken’ in onder Privacy in de instellingen van Refined. Antwoorden en likes blijven zichtbaar.\nDe Nederlandse teksten in Refined zijn herschreven en klinken nu natuurlijker."
+    "message": "Je bekijkt statussen nu zonder dat de eigenaar het weet. Wil je dat liever niet, schakel dan ‘Statussen privé bekijken’ uit onder Privacy in de instellingen van Refined. Antwoorden en likes blijven zichtbaar.\nDe Nederlandse teksten in Refined zijn herschreven en klinken nu natuurlijker."
   }
 }
