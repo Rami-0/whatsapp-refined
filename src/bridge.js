@@ -6,10 +6,12 @@
      permanent id lives: WhatsApp's chat rows carry only the chat's name, so
      a pin keyed by name was lost the moment the chat was renamed.
 
-     It answers three questions from chats.js, and nothing else:
-       lookup  names -> chat ids (only when the name is unambiguous)
-       titles  chat ids -> their current names
-       open    a chat id -> opens that chat, archived ones included
+     It answers these requests from chats.js, and nothing else:
+       lookup       names -> chat ids (only when the name is unambiguous)
+       titles       chat ids -> their current names
+       open         a chat id -> opens that chat, archived ones included
+       statusViews  whether to hide your status views -> whether that is
+                    in effect
      Requests and answers travel as JSON strings in CustomEvents on the
      document (objects do not cross between extension and page worlds
      reliably). Nothing is stored or sent anywhere.
@@ -72,6 +74,47 @@
     return activeChat(Chat) === chat;
   }
 
+  /* ---------- hidden status views ----------
+     Every status you look at goes through StatusModel.sendReadStatus, which
+     tells its owner and then marks it as viewed on this device. While hiding
+     is on the call is dropped, so neither happens: the status stays new here
+     until it is viewed on the phone, which WhatsApp syncs back. The viewer
+     keeps its own list of what it just played, so nothing plays twice. Chat
+     read receipts take another path and are not touched. The wrapper goes in
+     the first time hiding is asked for, and passes calls through while it is
+     off. */
+  let hideViews = false;
+  let wrappedStatus = null;
+
+  function wrapStatusViews() {
+    try {
+      if (typeof window.require !== "function") return false;
+      const found = window.require("WAWebStatusModel");
+      const prototype = (found?.default || found)?.prototype;
+      if (typeof prototype?.sendReadStatus !== "function") return false;
+      if (wrappedStatus && prototype.sendReadStatus === wrappedStatus) return true;
+      const original = prototype.sendReadStatus;
+      const wrapper = function sendReadStatus(...args) {
+        return hideViews ? Promise.resolve() : original.apply(this, args);
+      };
+      prototype.sendReadStatus = wrapper;
+      if (prototype.sendReadStatus !== wrapper) return false;
+      wrappedStatus = wrapper;
+      return true;
+    } catch (_error) {
+      return false;
+    }
+  }
+
+  /* These do not need the chat modules, so a rename there cannot take
+     hidden status views down with it. */
+  const standalone = {
+    statusViews({ hide }) {
+      hideViews = Boolean(hide);
+      return { hidden: hideViews && wrapStatusViews() };
+    }
+  };
+
   const handlers = {
     lookup({ Chat }, { names }) {
       const byTitle = new Map();
@@ -128,10 +171,13 @@
     } catch (_error) {
       return;
     }
-    if (!request?.seq || !Object.prototype.hasOwnProperty.call(handlers, request.type)) return;
+    const has = (group) => Object.prototype.hasOwnProperty.call(group, request.type);
+    if (!request?.seq || !(has(handlers) || has(standalone))) return;
     let result = null;
-    const found = modules();
-    if (found) {
+    const found = has(handlers) ? modules() : null;
+    if (has(standalone)) {
+      result = standalone[request.type](request.args || {});
+    } else if (found) {
       try {
         result = await handlers[request.type](found, request.args || {});
       } catch (_error) {

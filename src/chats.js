@@ -302,6 +302,12 @@
     return (await askBridge("titles", { ids }))?.titles || null;
   }
 
+  /* Turns hidden status views on or off. True only when WhatsApp will really
+     keep them from the status owners. */
+  async function hideStatusViews(hide) {
+    return Boolean((await askBridge("statusViews", { hide }))?.hidden);
+  }
+
   /* Opens a chat: by its id through the bridge when it has one (instant,
      survives renames, reaches archived chats), otherwise by name: clicks
      its row when it is drawn, otherwise finds it further down the list
@@ -386,5 +392,5 @@
     };
   }
 
-  global.WRChats = Object.freeze({ titleText, chatPane, chatGrid, readRow, readRows, findRow, openChat, openChatName, observeRows, setSearch, chatIds, chatTitles });
+  global.WRChats = Object.freeze({ titleText, chatPane, chatGrid, readRow, readRows, findRow, openChat, openChatName, observeRows, setSearch, chatIds, chatTitles, hideStatusViews });
 })(typeof globalThis !== "undefined" ? globalThis : this);

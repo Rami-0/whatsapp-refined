@@ -8,7 +8,7 @@
     "description": "Short extension name. Brand name — keep untranslated."
   },
   "appDesc": {
-    "message": "WhatsApp Web más tranquilo y privado, con controles de diseño nativos, desenfoque de privacidad y atajos de teclado.",
+    "message": "Más calma y privacidad en WhatsApp Web: ajusta el diseño, desenfoca lo que quieras ocultar y usa atajos de teclado.",
     "description": "Store/extension description. Must stay under 132 characters."
   },
   "settingsTitle": {
@@ -16,7 +16,7 @@
     "description": "Title of the settings page and drawer."
   },
   "aboutTagline": {
-    "message": "Un espacio más tranquilo para WhatsApp Web.",
+    "message": "WhatsApp Web, con más calma.",
     "description": "Tagline under the extension name in the toolbar popup."
   },
   "extensionStatus": {
@@ -32,11 +32,11 @@
     "description": "Heading when the extension is disabled."
   },
   "activeHelp": {
-    "message": "Se están aplicando tus preferencias de diseño y privacidad.",
+    "message": "Tus preferencias de diseño y privacidad están aplicadas.",
     "description": "Help text when enabled."
   },
   "pausedHelp": {
-    "message": "Actívalo para recuperar tus preferencias de interfaz guardadas.",
+    "message": "Actívalo para recuperar las preferencias que tenías guardadas.",
     "description": "Help text when disabled."
   },
   "pauseButton": {
@@ -64,7 +64,7 @@
     "description": "Label in privacy summary row."
   },
   "dataValue": {
-    "message": "Se quedan en tu dispositivo",
+    "message": "No salen de tu dispositivo",
     "description": "Value in privacy summary row about data."
   },
   "accessLabel": {
@@ -88,11 +88,11 @@
     "description": "Accessible name for the project links row."
   },
   "reviewLink": {
-    "message": "Dejar una reseña",
+    "message": "Escribir una reseña",
     "description": "Tooltip and accessible name of the icon-only link to the extension's store reviews."
   },
   "featureRequestLink": {
-    "message": "Solicitar una función",
+    "message": "Sugerir una función",
     "description": "Tooltip and accessible name of the icon-only link that opens a GitHub feature request."
   },
   "githubLink": {
@@ -104,7 +104,7 @@
     "description": "Button that restarts the extension to apply a downloaded update."
   },
   "updateUpToDate": {
-    "message": "Actualizado",
+    "message": "Al día",
     "description": "Badge shown when the installed version is current."
   },
   "updateReady": {
@@ -116,7 +116,7 @@
     "description": "Badge shown while the update check is in flight."
   },
   "updateVersionReady": {
-    "message": "La versión $VERSION$ está lista",
+    "message": "Ya está lista la versión $VERSION$",
     "description": "Update card heading naming the new version. Keep the $VERSION$ placeholder.",
     "placeholders": {
       "version": {
@@ -130,7 +130,7 @@
     "description": "Update card heading when the new version number is unknown."
   },
   "updateReadyHelp": {
-    "message": "Chrome ya la ha descargado. Reinicia y recarga las pestañas de WhatsApp abiertas.",
+    "message": "Chrome ya ha descargado la actualización. Reinicia y luego recarga las pestañas de WhatsApp que tengas abiertas.",
     "description": "Update card help text. 'Chrome' is a brand name."
   },
   "aboutFooter": {
@@ -138,7 +138,7 @@
     "description": "Footer hint in the toolbar popup."
   },
   "headerTagline": {
-    "message": "Haz que tu espacio de trabajo sea realmente tuyo.",
+    "message": "Adapta tu espacio de trabajo a tu gusto.",
     "description": "Tagline in the settings drawer header."
   },
   "masterToggleTitle": {
@@ -146,7 +146,7 @@
     "description": "Tooltip on the master on/off toggle."
   },
   "tabsAria": {
-    "message": "Secciones de ajustes",
+    "message": "Secciones de los ajustes",
     "description": "Accessible label for the settings tab bar."
   },
   "tabLayout": {
@@ -174,15 +174,15 @@
     "description": "Setting group title."
   },
   "chatFoldersHelp": {
-    "message": "Usa las pestañas de WhatsApp o pásalas a la barra lateral",
+    "message": "Deja las pestañas de WhatsApp como están o llévalas a la barra lateral",
     "description": "Help text for the chat folders setting."
   },
   "folderLayoutAria": {
-    "message": "Diseño de las carpetas de chats",
+    "message": "Ubicación de las carpetas de chats",
     "description": "Accessible label for the folder layout choice."
   },
   "nativeTabs": {
-    "message": "Pestañas nativas",
+    "message": "Pestañas de WhatsApp",
     "description": "Folder layout option: WhatsApp's own tabs."
   },
   "whatsappSidebar": {
@@ -190,15 +190,15 @@
     "description": "Folder layout option: vertical sidebar."
   },
   "resizablePanel": {
-    "message": "Panel de chat ajustable",
+    "message": "Panel de chats ajustable",
     "description": "Setting title."
   },
   "resizablePanelHelp": {
-    "message": "Arrastra el borde derecho cuando quieras; también funcionan las flechas",
+    "message": "Arrastra el borde derecho cuando quieras, o selecciona el tirador y usa las flechas",
     "description": "Help text for the resizable panel setting."
   },
   "panelWidth": {
-    "message": "Ancho del panel de chat",
+    "message": "Ancho del panel de chats",
     "description": "Setting title for the width slider."
   },
   "pxValue": {
@@ -212,7 +212,7 @@
     }
   },
   "interfaceOptionsAria": {
-    "message": "Opciones de interfaz",
+    "message": "Opciones de la interfaz",
     "description": "Accessible label for the interface switches list."
   },
   "messagePreviews": {
@@ -224,11 +224,11 @@
     "description": "Help text."
   },
   "hideNotification": {
-    "message": "Ocultar aviso de notificaciones",
+    "message": "Ocultar solicitud de notificaciones",
     "description": "Setting title."
   },
   "hideNotificationHelp": {
-    "message": "Quita el aviso de «activar notificaciones»",
+    "message": "Quita el aviso «Activar notificaciones»",
     "description": "Help text."
   },
   "hideMetaAI": {
@@ -236,7 +236,7 @@
     "description": "Setting title. 'Meta AI' is a product name — keep untranslated."
   },
   "hideMetaAIHelp": {
-    "message": "Quita su botón de la navegación",
+    "message": "Quita su botón de la barra de navegación",
     "description": "Help text."
   },
   "hideChannels": {
@@ -244,7 +244,7 @@
     "description": "Setting title. 'Channels' is WhatsApp's feature — use WhatsApp's official localized term."
   },
   "hideChannelsHelp": {
-    "message": "Quita su botón de la navegación",
+    "message": "Quita su botón de la barra de navegación",
     "description": "Help text."
   },
   "privacyPanelAria": {
@@ -252,11 +252,11 @@
     "description": "Accessible label for the privacy panel."
   },
   "privacyMode": {
-    "message": "Modo de privacidad",
+    "message": "Modo privacidad",
     "description": "Master privacy toggle title; also used as a shortcut row label."
   },
   "privacyModeHelp": {
-    "message": "Usa el atajo de tu sistema, indicado en la pestaña «Atajos»",
+    "message": "Usa el atajo de tu sistema, que verás en la pestaña «Atajos»",
     "description": "Help text for the privacy mode toggle."
   },
   "privacyBlurAria": {
@@ -264,7 +264,7 @@
     "description": "Accessible label for the blur switches list."
   },
   "blurPreviews": {
-    "message": "Desenfocar vistas previas de chats",
+    "message": "Desenfocar vistas previas",
     "description": "Setting title."
   },
   "blurPreviewsHelp": {
@@ -272,11 +272,11 @@
     "description": "Help text."
   },
   "blurMessages": {
-    "message": "Desenfocar mensajes abiertos",
+    "message": "Desenfocar el chat abierto",
     "description": "Setting title."
   },
   "blurMessagesHelp": {
-    "message": "Oculta las burbujas de la conversación",
+    "message": "Oculta los globos de mensaje",
     "description": "Help text."
   },
   "blurImages": {
@@ -284,7 +284,7 @@
     "description": "Setting title."
   },
   "blurImagesHelp": {
-    "message": "Fotos, stickers y miniaturas de enlaces; los emojis y los iconos no",
+    "message": "Fotos, stickers y miniaturas de enlaces, pero no los emojis ni los iconos",
     "description": "Help text."
   },
   "blurVideos": {
@@ -292,7 +292,7 @@
     "description": "Setting title."
   },
   "blurVideosHelp": {
-    "message": "Los vídeos siguen desenfocados",
+    "message": "Los vídeos permanecen desenfocados",
     "description": "Help text."
   },
   "blurNames": {
@@ -300,7 +300,7 @@
     "description": "Setting title."
   },
   "blurNamesHelp": {
-    "message": "Nombres de chats y conversaciones",
+    "message": "Los nombres de la lista y del chat abierto",
     "description": "Help text."
   },
   "blurAvatars": {
@@ -316,7 +316,7 @@
     "description": "Setting title."
   },
   "revealOnHoverHelp": {
-    "message": "Muestra temporalmente solo lo que señalas con el cursor",
+    "message": "Muestra solo lo que señales, mientras lo señalas",
     "description": "Help text."
   },
   "blurStrength": {
@@ -344,7 +344,7 @@
     "description": "Platform card title on Linux."
   },
   "platformOther": {
-    "message": "Atajos de escritorio",
+    "message": "Atajos para ordenador",
     "description": "Platform card title on other platforms."
   },
   "platformHelpMac": {
@@ -360,7 +360,7 @@
     "description": "Toggle title for the extension's shortcuts. 'Refined' is the brand name."
   },
   "refinedShortcutsHelp": {
-    "message": "Activos mientras la pestaña de WhatsApp está en primer plano",
+    "message": "Funcionan mientras estás en la pestaña de WhatsApp",
     "description": "Help text."
   },
   "shortcutListAria": {
@@ -372,7 +372,7 @@
     "description": "Shortcut row title."
   },
   "focusSearchHelp": {
-    "message": "Activa el campo de búsqueda de WhatsApp",
+    "message": "Te lleva al buscador de WhatsApp",
     "description": "Help text."
   },
   "newChat": {
@@ -388,11 +388,11 @@
     "description": "Shortcut row title."
   },
   "folderCycleHelp": {
-    "message": "Recorre las pestañas nativas o las carpetas de la barra lateral",
+    "message": "Recorre las pestañas dentro de WhatsApp o las carpetas de la barra lateral",
     "description": "Help text."
   },
   "privacyShortcutHelp": {
-    "message": "Desenfoca o revela el contenido protegido",
+    "message": "Desenfoca o muestra el contenido protegido",
     "description": "Help text for the privacy mode shortcut row."
   },
   "refinedSettings": {
@@ -400,23 +400,23 @@
     "description": "Shortcut row title; opens this settings drawer. 'Refined' is the brand name."
   },
   "refinedSettingsHelp": {
-    "message": "Abre o cierra este panel de ajustes",
+    "message": "Abre o cierra este panel",
     "description": "Help text."
   },
   "shortcutNote": {
-    "message": "Los atajos de teclado propios de WhatsApp siguen funcionando igual. Pulsa Escape para cerrar el panel de ajustes.",
+    "message": "Los atajos propios de WhatsApp siguen funcionando como siempre. Pulsa Escape para cerrar el panel de ajustes.",
     "description": "Note under the shortcut list. Keep the key name Escape."
   },
   "footerSaved": {
-    "message": "Guardado localmente en este navegador",
+    "message": "Se guarda solo en este navegador",
     "description": "Footer note about where settings are stored."
   },
   "resetDefaults": {
-    "message": "Restablecer valores predeterminados",
+    "message": "Restablecer ajustes",
     "description": "Button that restores default settings."
   },
   "resetDefaultsHelp": {
-    "message": "Devuelve todas las opciones de Refined a su estado original",
+    "message": "Devuelve todas las opciones de Refined a sus valores de fábrica",
     "description": "Help text under the reset-defaults row."
   },
   "resetAction": {
@@ -428,7 +428,7 @@
     "description": "Heading of the confirmation dialog shown before resetting."
   },
   "resetConfirmBody": {
-    "message": "Todas las opciones de Refined vuelven a sus valores predeterminados. Tu cuenta de WhatsApp, tus chats y tus mensajes no se ven afectados.",
+    "message": "Todas las opciones de Refined volverán a sus valores predeterminados. Tu cuenta de WhatsApp, tus chats y tus mensajes no cambiarán.",
     "description": "Body text of the reset confirmation dialog."
   },
   "cancel": {
@@ -440,7 +440,7 @@
     "description": "Setting title for the manual language picker."
   },
   "languageHelp": {
-    "message": "Sigue el idioma del navegador, salvo que elijas uno",
+    "message": "Se usa el idioma del navegador, salvo que elijas otro",
     "description": "Help text for the language picker."
   },
   "languageAuto": {
@@ -456,7 +456,7 @@
     "description": "Accessible label for the injected action buttons. Brand name — keep untranslated."
   },
   "togglePrivacyAria": {
-    "message": "Activar o desactivar el modo de privacidad",
+    "message": "Activar o desactivar el modo privacidad",
     "description": "Label/tooltip for the privacy button in WhatsApp's sidebar."
   },
   "privacyLabel": {
@@ -464,7 +464,7 @@
     "description": "Short caption under the privacy button."
   },
   "openSettingsAria": {
-    "message": "Abrir ajustes de Refined",
+    "message": "Abrir los ajustes de Refined",
     "description": "Label/tooltip for the settings button in WhatsApp's sidebar."
   },
   "settingsLabel": {
@@ -472,15 +472,15 @@
     "description": "Short caption under the settings button."
   },
   "closeSettingsAria": {
-    "message": "Cerrar ajustes de Refined",
+    "message": "Cerrar los ajustes de Refined",
     "description": "Label for the drawer close button."
   },
   "resizePanelAria": {
-    "message": "Redimensionar el panel de chat",
+    "message": "Cambiar el ancho del panel de chats",
     "description": "Accessible label for the drag handle that resizes the chat panel."
   },
   "openListsMenu": {
-    "message": "Abrir el menú Listas",
+    "message": "Abrir el menú «Listas»",
     "description": "Accessible label for the folder overflow/action button."
   },
   "listsLabel": {
@@ -488,7 +488,7 @@
     "description": "Rail label for the folder overflow button that opens WhatsApp's lists."
   },
   "folderUnread": {
-    "message": "$FOLDER$, $COUNT$ chats sin leer",
+    "message": "$FOLDER$, sin leer: $COUNT$",
     "description": "Accessible label for a folder with unread chats. Keep both placeholders.",
     "placeholders": {
       "folder": {
@@ -511,7 +511,7 @@
     }
   },
   "reviewAsk": {
-    "message": "¿Te gusta Refined? Si aún no lo has hecho, una reseña rápida en Chrome Web Store ayuda a otras personas a encontrarlo."
+    "message": "¿Te gusta Refined? Si aún no has dejado tu reseña, unas líneas en Chrome Web Store ayudan a que más gente lo descubra."
   },
   "reviewNotNow": {
     "message": "Ahora no"
@@ -520,10 +520,10 @@
     "message": "Cerrar"
   },
   "whatsNew_1_3_1": {
-    "message": "La barra lateral de carpetas vuelve a funcionar tras la última actualización de WhatsApp.\nLas carpetas se detectan aunque WhatsApp cambie el nombre de su barra de filtros."
+    "message": "La barra lateral de carpetas vuelve a funcionar tras la última actualización de WhatsApp.\nAhora las carpetas se encuentran aunque WhatsApp cambie el nombre de su barra de filtros."
   },
   "whatsNew_1_3_2": {
-    "message": "En Windows y Linux, el modo privacidad ahora es Alt+Shift+P y los ajustes de Refined Alt+Shift+Coma.\nLos atajos de WhatsApp Ctrl+Alt+P (Perfil) y Ctrl+Alt+Coma (Ajustes) vuelven a funcionar."
+    "message": "En Windows y Linux, el modo privacidad se activa ahora con Alt+Shift+P y los ajustes de Refined se abren con Alt+Shift+Coma.\nLos atajos propios de WhatsApp, Ctrl+Alt+P (Perfil) y Ctrl+Alt+Coma (Ajustes), vuelven a funcionar."
   },
   "unpinChat": {
     "message": "Desfijar"
@@ -541,7 +541,7 @@
     "message": "Descartar"
   },
   "mentionAria": {
-    "message": "$NAME$, te mencionó",
+    "message": "$NAME$, te han mencionado",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -559,7 +559,7 @@
     "message": "Recordarme"
   },
   "reminderDueAria": {
-    "message": "$NAME$, recordatorio pendiente",
+    "message": "$NAME$, es la hora del recordatorio",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -568,7 +568,7 @@
     }
   },
   "reminderAria": {
-    "message": "$NAME$, recordatorio a las $TIME$",
+    "message": "$NAME$, recordatorio: $TIME$",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -593,19 +593,19 @@
     "message": "Buscando…"
   },
   "mentionsScan": {
-    "message": "Revisar todos los chats"
+    "message": "Buscar en todos los chats"
   },
   "chatNotFound": {
-    "message": "No se encontró este chat. Puede que le hayan cambiado el nombre."
+    "message": "No encontramos este chat. Puede que haya cambiado de nombre."
   },
   "remindTomorrow": {
     "message": "Mañana"
   },
   "remindCustom": {
-    "message": "Personalizado…"
+    "message": "Elegir hora…"
   },
   "reminderSet": {
-    "message": "Fijar"
+    "message": "Guardar"
   },
   "reminderClear": {
     "message": "Quitar recordatorio"
@@ -620,7 +620,7 @@
     "message": "Acciones"
   },
   "paletteNextUnread": {
-    "message": "Abrir el siguiente chat no leído"
+    "message": "Abrir el siguiente chat sin leer"
   },
   "paletteUnpinOpen": {
     "message": "Desfijar este chat"
@@ -638,10 +638,10 @@
     "message": "Activar el modo privacidad"
   },
   "paletteMentions": {
-    "message": "Mostrar chats que me mencionan"
+    "message": "Mostrar los chats en los que me mencionan"
   },
   "paletteSettings": {
-    "message": "Abrir ajustes de Refined"
+    "message": "Abrir los ajustes de Refined"
   },
   "paletteWhatsAppSearch": {
     "message": "Abrir la búsqueda de WhatsApp"
@@ -662,46 +662,46 @@
     "message": "Paleta de comandos de Refined"
   },
   "palettePlaceholder": {
-    "message": "Ir a un chat o ejecutar un comando…"
+    "message": "Busca un chat o ejecuta un comando…"
   },
   "tabTools": {
     "message": "Herramientas"
   },
   "toolsPanelAria": {
-    "message": "Herramientas de chat"
+    "message": "Herramientas para chats"
   },
   "pinsSetting": {
-    "message": "Fijados ilimitados"
+    "message": "Chats fijados sin límite"
   },
   "pinsSettingHelp": {
-    "message": "Fija cualquier chat desde su fila y arrástralo para ordenarlo"
+    "message": "Fija cualquier chat desde la lista y arrástralo para cambiar el orden"
   },
   "remindersSetting": {
-    "message": "Recordatorios de chat"
+    "message": "Recordatorios de chats"
   },
   "remindersSettingHelp": {
-    "message": "Pospón un chat y recupéralo cuando toque"
+    "message": "Pospón un chat y volverá a aparecer cuando llegue la hora"
   },
   "reminderNotificationsSetting": {
-    "message": "Notificaciones de recordatorio"
+    "message": "Notificaciones de recordatorios"
   },
   "reminderNotificationsHelp": {
-    "message": "Avisar también con WhatsApp cerrado"
+    "message": "Te avisa también con WhatsApp cerrado"
   },
   "paletteSetting": {
     "message": "Paleta de comandos"
   },
   "mentionsSetting": {
-    "message": "Resumen de menciones"
+    "message": "Menciones reunidas"
   },
   "mentionsSettingHelp": {
-    "message": "Reúne los chats donde te @mencionaron"
+    "message": "Reúne los chats en los que te han mencionado con @"
   },
   "reminderNotificationTitle": {
     "message": "Recordatorio"
   },
   "whatsNew_1_4_0": {
-    "message": "Fija todos los chats que quieras encima de la lista y ordénalos arrastrando.\n«Recordarme» pospone un chat; vuelve en Pospuestos cuando toca.\nCmd/Ctrl+K abre la paleta de comandos de Refined; con Shift, la búsqueda de WhatsApp.\nLos chats que te @mencionan se reúnen en Menciones.\nLas etiquetas de WhatsApp Business aparecen en la barra de carpetas con sus colores."
+    "message": "Fija todos los chats que quieras encima de la lista y arrástralos para ponerlos en el orden que prefieras.\n«Recordarme» pospone un chat, que vuelve a aparecer en Pospuestos cuando llega la hora.\nCmd/Ctrl+K abre la paleta de comandos de Refined; si añades Shift, se abre la búsqueda de WhatsApp.\nLos chats en los que te mencionan con @ se reúnen en Menciones.\nLas etiquetas de WhatsApp Business aparecen en la barra de carpetas, cada una con su color."
   },
   "mentionsEmpty": {
     "message": "No hay menciones sin leer"
@@ -723,7 +723,7 @@
     "description": "Settings row title for sending a test notification."
   },
   "testNotificationHelp": {
-    "message": "Envía una ahora para comprobar que los avisos llegan a tu pantalla",
+    "message": "Envía una ahora para comprobar que aparece en tu pantalla",
     "description": "Help text under the test-notification row."
   },
   "testNotificationAction": {
@@ -739,7 +739,7 @@
     "description": "Status after the test notification was sent; followed by a hint on where to allow notifications."
   },
   "testNotificationHintMac": {
-    "message": "¿No ha aparecido nada? Abre Ajustes del Sistema → Notificaciones, elige tu navegador y activa Permitir notificaciones.",
+    "message": "¿No ha aparecido nada? Abre Ajustes del Sistema → Notificaciones, elige tu navegador y activa «Permitir notificaciones».",
     "description": "macOS hint when a sent test notification did not appear."
   },
   "testNotificationHintWindows": {
@@ -747,27 +747,27 @@
     "description": "Windows hint when a sent test notification did not appear."
   },
   "testNotificationHintOther": {
-    "message": "¿No ha aparecido nada? Permite las notificaciones de tu navegador en los ajustes del sistema.",
+    "message": "¿No ha aparecido nada? Permite las notificaciones del navegador en los ajustes del sistema.",
     "description": "Hint on other systems when a sent test notification did not appear."
   },
   "testNotificationChrome": {
-    "message": "Tu navegador está bloqueando las notificaciones de Refined. Permítelas en sus ajustes de notificaciones.",
+    "message": "Tu navegador está bloqueando las notificaciones de Refined. Permítelas en los ajustes de notificaciones del navegador.",
     "description": "Error when the browser itself denies notifications to the extension."
   },
   "testNotificationPermission": {
-    "message": "Activa primero las notificaciones de recordatorio.",
+    "message": "Activa primero «Notificaciones de recordatorios».",
     "description": "Error when the notification permission is not granted."
   },
   "testNotificationFailed": {
-    "message": "No se pudo enviar la notificación. Inténtalo de nuevo tras reiniciar el navegador.",
+    "message": "No se ha podido enviar la notificación. Reinicia el navegador y vuelve a intentarlo.",
     "description": "Generic error for the test notification."
   },
   "presetsSetting": {
-    "message": "Horas de recordatorio",
+    "message": "Opciones de recordatorio",
     "description": "Settings block title: the times offered by the Remind me menu."
   },
   "presetsSettingHelp": {
-    "message": "Hasta 5 aparecen en el menú Recordarme. Quita una para hacer sitio.",
+    "message": "En el menú Recordarme caben 5 opciones. Quita una para añadir otra.",
     "description": "Help text for the reminder-times block."
   },
   "presetAmountAria": {
@@ -795,7 +795,7 @@
     "description": "Unit option for a new reminder time."
   },
   "presetTomorrow": {
-    "message": "Mañana 9:00",
+    "message": "Mañana a las 9:00",
     "description": "Option for a reminder time of 09:00 the next day."
   },
   "presetAdd": {
@@ -803,23 +803,23 @@
     "description": "Button that adds a reminder time."
   },
   "presetsEmpty": {
-    "message": "Solo fecha y hora personalizadas",
+    "message": "Solo fecha y hora a elegir",
     "description": "Shown when every preset was removed; the menu then offers only the date picker."
   },
   "presetsFull": {
-    "message": "Ya son 5. Quita una para añadir otra.",
+    "message": "Ya tienes 5. Quita una para añadir otra.",
     "description": "Shown when five reminder times are saved."
   },
   "presetsInvalid": {
-    "message": "Elige un tiempo entre 1 minuto y 1 año.",
+    "message": "Elige un plazo entre 1 minuto y 1 año.",
     "description": "Shown for an out-of-range reminder time."
   },
   "presetsDuplicate": {
-    "message": "Esa hora ya está en la lista.",
+    "message": "Esa opción ya está en la lista.",
     "description": "Shown when adding a reminder time that exists."
   },
   "paletteShortcutHelp": {
-    "message": "Busca chats, carpetas y acciones",
+    "message": "Encuentra chats, carpetas y acciones",
     "description": "Help text for the command palette shortcut row."
   },
   "whatsappSearchShortcut": {
@@ -827,11 +827,11 @@
     "description": "Shortcut row: WhatsApp's own extended search."
   },
   "whatsappSearchShortcutHelp": {
-    "message": "El Cmd/Ctrl+K de WhatsApp, ahora con Shift",
+    "message": "El Cmd/Ctrl+K de WhatsApp, ahora añadiendo Shift",
     "description": "Help text: WhatsApp's search shortcut now needs Shift."
   },
   "releaseNotes": {
-    "message": "Notas de la versión",
+    "message": "Novedades de cada versión",
     "description": "Settings row and dialog title listing what changed in each version."
   },
   "releaseNotesAction": {
@@ -843,19 +843,19 @@
     "description": "Tag next to the installed version in the release notes."
   },
   "restoreSettings": {
-    "message": "Restaurar ajustes anteriores",
+    "message": "Recuperar los ajustes anteriores",
     "description": "Settings row offering to undo the last reset."
   },
   "restoreAction": {
-    "message": "Restaurar",
+    "message": "Recuperar",
     "description": "Button that restores the settings saved before the last reset."
   },
   "resetBackupNote": {
-    "message": "Tus ajustes actuales se conservan, así que puedes restaurarlos con un clic.",
+    "message": "Guardaremos tus ajustes actuales para que puedas recuperarlos con un clic.",
     "description": "Line in the reset confirmation dialog."
   },
   "presetRemoveAria": {
-    "message": "Quitar $LABEL$",
+    "message": "Quitar: $LABEL$",
     "description": "Accessible name of the button removing a reminder time.",
     "placeholders": {
       "label": {
@@ -865,7 +865,7 @@
     }
   },
   "releaseNotesHelp": {
-    "message": "Versión $VERSION$ · qué cambió en cada actualización",
+    "message": "Versión $VERSION$ · los cambios de cada actualización",
     "description": "Help text under the release notes row.",
     "placeholders": {
       "version": {
@@ -875,7 +875,7 @@
     }
   },
   "restoreHelp": {
-    "message": "Guardados antes del restablecimiento del $WHEN$",
+    "message": "Guardados antes de restablecer el $WHEN$",
     "description": "Help text under the restore row with the date of the reset.",
     "placeholders": {
       "when": {
@@ -885,16 +885,39 @@
     }
   },
   "whatsNew_1_5_0": {
-    "message": "Las horas de Recordarme las eliges tú: añade en ajustes opciones como 3 minutos o 3 días, hasta cinco.\nUn recordatorio vencido ahora muestra una tarjeta en WhatsApp, y las notificaciones del sistema se quedan en pantalla con los botones Abrir chat y Posponer.\nEnvía una notificación de prueba desde ajustes para comprobar que los avisos te llegan.\nLa paleta de comandos ahora está en Atajos, donde verás sus teclas.\nLas notas de todas las versiones están en Ajustes.\nRestablecer conserva una copia de tus ajustes, para que puedas restaurarlos con un clic.",
+    "message": "Ahora eliges tú las opciones de Recordarme: añade en los ajustes hasta cinco, como 3 minutos o 3 días.\nCuando llega la hora de un recordatorio, aparece una tarjeta en WhatsApp, y las notificaciones del sistema permanecen en pantalla con los botones Abrir chat y Posponer.\nEnvía una notificación de prueba desde los ajustes para comprobar que te llegan los avisos.\nLa paleta de comandos está ahora en Atajos, junto con las teclas que la abren.\nLas novedades de todas las versiones están en Ajustes.\nAl restablecer se guarda una copia de tus ajustes, que puedes recuperar con un clic.",
     "description": "Release notes for 1.5.0, one note per line."
   },
   "whatsNew_1_5_1": {
-    "message": "Las listas Fijados, Pospuestos y Menciones ya no parpadean mientras Buscar mensajes está abierto."
+    "message": "Las listas Fijados, Pospuestos y Menciones ya no parpadean cuando está abierta la búsqueda de mensajes."
   },
   "whatsNew_1_5_2": {
-    "message": "Los chats fijados y pospuestos siguen vinculados aunque cambies el nombre del contacto o del grupo.\nAbrir un chat fijado o pospuesto es instantáneo y ya no hace parpadear la búsqueda de WhatsApp."
+    "message": "Los chats fijados y pospuestos siguen vinculados aunque cambies el nombre del contacto o del grupo.\nLos chats fijados y pospuestos se abren al instante, sin que aparezca por un momento la búsqueda de WhatsApp."
   },
   "whatsNew_1_5_3": {
-    "message": "Los chats fijados y pospuestos ya no muestran un número de teléfono por un momento mientras WhatsApp carga."
+    "message": "En los chats fijados y pospuestos ya no aparece por un momento un número de teléfono mientras carga WhatsApp."
+  },
+  "hideStatusViews": {
+    "message": "Ver estados en privado",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "Los estados que abras aquí seguirán como no vistos, para su autor y para ti, hasta que los abras en el teléfono. Las respuestas y los Me gusta sí se ven",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "Tus vistas de estados no están ocultas",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "WhatsApp ha cambiado algo y Refined no puede ocultarlas ahora mismo. Los demás sabrán que has visto su estado.",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "Vista privada",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "Ahora ves los estados sin que sus autores lo sepan. Si prefieres que lo sepan, desactiva «Ver estados en privado» en la pestaña «Privacidad» de los ajustes de Refined. Las respuestas y los Me gusta sí se ven.\nHemos revisado los textos en español de Refined para que suenen más naturales."
   }
 }

@@ -8,7 +8,7 @@
     "description": "Short extension name. Brand name — keep untranslated."
   },
   "appDesc": {
-    "message": "레이아웃 조절, 프라이버시 블러, 키보드 단축키로 WhatsApp Web을 더 차분하고 안전하게 만듭니다.",
+    "message": "WhatsApp Web을 더 차분하고 프라이빗하게. 레이아웃 조절, 프라이버시 블러, 키보드 단축키를 더해 줍니다.",
     "description": "Store/extension description. Must stay under 132 characters."
   },
   "settingsTitle": {
@@ -16,7 +16,7 @@
     "description": "Title of the settings page and drawer."
   },
   "aboutTagline": {
-    "message": "WhatsApp Web을 위한 차분한 작업 공간.",
+    "message": "더 차분하게 쓰는 WhatsApp Web.",
     "description": "Tagline under the extension name in the toolbar popup."
   },
   "extensionStatus": {
@@ -32,11 +32,11 @@
     "description": "Heading when the extension is disabled."
   },
   "activeHelp": {
-    "message": "레이아웃과 프라이버시 설정이 적용되어 있습니다.",
+    "message": "설정한 레이아웃과 프라이버시 옵션이 적용되어 있습니다.",
     "description": "Help text when enabled."
   },
   "pausedHelp": {
-    "message": "다시 켜면 저장한 화면 설정이 그대로 적용됩니다.",
+    "message": "다시 켜면 저장해 둔 화면 설정이 적용됩니다.",
     "description": "Help text when disabled."
   },
   "pauseButton": {
@@ -44,7 +44,7 @@
     "description": "Button that disables the extension."
   },
   "activateButton": {
-    "message": "Refined 활성화",
+    "message": "Refined 켜기",
     "description": "Button that enables the extension."
   },
   "stateActive": {
@@ -64,7 +64,7 @@
     "description": "Label in privacy summary row."
   },
   "dataValue": {
-    "message": "내 기기에만 저장",
+    "message": "내 기기에만 저장됨",
     "description": "Value in privacy summary row about data."
   },
   "accessLabel": {
@@ -72,7 +72,7 @@
     "description": "Label in privacy summary row."
   },
   "accessValue": {
-    "message": "WhatsApp Web에서만",
+    "message": "WhatsApp Web만",
     "description": "Value in privacy summary row about site access."
   },
   "versionLabel": {
@@ -84,7 +84,7 @@
     "description": "Accessible name for the extension-details section."
   },
   "linksAria": {
-    "message": "프로젝트 링크",
+    "message": "프로젝트 관련 링크",
     "description": "Accessible name for the project links row."
   },
   "reviewLink": {
@@ -92,7 +92,7 @@
     "description": "Tooltip and accessible name of the icon-only link to the extension's store reviews."
   },
   "featureRequestLink": {
-    "message": "기능 요청",
+    "message": "기능 제안하기",
     "description": "Tooltip and accessible name of the icon-only link that opens a GitHub feature request."
   },
   "githubLink": {
@@ -104,11 +104,11 @@
     "description": "Button that restarts the extension to apply a downloaded update."
   },
   "updateUpToDate": {
-    "message": "최신 상태",
+    "message": "최신 버전",
     "description": "Badge shown when the installed version is current."
   },
   "updateReady": {
-    "message": "업데이트 준비됨",
+    "message": "업데이트 있음",
     "description": "Badge shown when a newer version has been downloaded."
   },
   "updateChecking": {
@@ -116,7 +116,7 @@
     "description": "Badge shown while the update check is in flight."
   },
   "updateVersionReady": {
-    "message": "버전 $VERSION$ 준비 완료",
+    "message": "$VERSION$ 버전이 준비되었습니다",
     "description": "Update card heading naming the new version. Keep the $VERSION$ placeholder.",
     "placeholders": {
       "version": {
@@ -126,11 +126,11 @@
     }
   },
   "updateGenericReady": {
-    "message": "업데이트 준비 완료",
+    "message": "업데이트가 준비되었습니다",
     "description": "Update card heading when the new version number is unknown."
   },
   "updateReadyHelp": {
-    "message": "Chrome이 내려받았습니다. 다시 시작한 뒤 열려 있는 WhatsApp 탭을 새로고침하세요.",
+    "message": "Chrome이 업데이트를 내려받았습니다. 다시 시작한 다음 열려 있는 WhatsApp 탭을 새로고침하세요.",
     "description": "Update card help text. 'Chrome' is a brand name."
   },
   "aboutFooter": {
@@ -138,7 +138,7 @@
     "description": "Footer hint in the toolbar popup."
   },
   "headerTagline": {
-    "message": "나만의 작업 공간으로 만들어 보세요.",
+    "message": "내 취향에 맞게 꾸며 보세요.",
     "description": "Tagline in the settings drawer header."
   },
   "masterToggleTitle": {
@@ -146,7 +146,7 @@
     "description": "Tooltip on the master on/off toggle."
   },
   "tabsAria": {
-    "message": "설정 섹션",
+    "message": "설정 항목",
     "description": "Accessible label for the settings tab bar."
   },
   "tabLayout": {
@@ -174,7 +174,7 @@
     "description": "Setting group title."
   },
   "chatFoldersHelp": {
-    "message": "WhatsApp 탭을 그대로 두거나 사이드바로 옮깁니다",
+    "message": "WhatsApp 탭을 그대로 쓰거나 사이드바로 옮깁니다",
     "description": "Help text for the chat folders setting."
   },
   "folderLayoutAria": {
@@ -182,7 +182,7 @@
     "description": "Accessible label for the folder layout choice."
   },
   "nativeTabs": {
-    "message": "기본 탭",
+    "message": "WhatsApp 탭",
     "description": "Folder layout option: WhatsApp's own tabs."
   },
   "whatsappSidebar": {
@@ -190,11 +190,11 @@
     "description": "Folder layout option: vertical sidebar."
   },
   "resizablePanel": {
-    "message": "채팅 패널 크기 조절",
+    "message": "채팅 패널 너비 조절",
     "description": "Setting title."
   },
   "resizablePanelHelp": {
-    "message": "오른쪽 가장자리를 드래그하거나 핸들에서 방향키로 조절합니다",
+    "message": "언제든지 오른쪽 가장자리를 드래그하거나, 핸들을 선택하고 방향키로 조절하세요",
     "description": "Help text for the resizable panel setting."
   },
   "panelWidth": {
@@ -212,7 +212,7 @@
     }
   },
   "interfaceOptionsAria": {
-    "message": "인터페이스 옵션",
+    "message": "화면 옵션",
     "description": "Accessible label for the interface switches list."
   },
   "messagePreviews": {
@@ -224,11 +224,11 @@
     "description": "Help text."
   },
   "hideNotification": {
-    "message": "알림 안내 숨기기",
+    "message": "알림 요청 숨기기",
     "description": "Setting title."
   },
   "hideNotificationHelp": {
-    "message": "“알림 켜기” 배너를 없앱니다",
+    "message": "‘알림 켜기’ 배너를 없앱니다",
     "description": "Help text."
   },
   "hideMetaAI": {
@@ -236,7 +236,7 @@
     "description": "Setting title. 'Meta AI' is a product name — keep untranslated."
   },
   "hideMetaAIHelp": {
-    "message": "탐색 메뉴에서 제거합니다",
+    "message": "탐색 메뉴에서 버튼을 없앱니다",
     "description": "Help text."
   },
   "hideChannels": {
@@ -244,7 +244,7 @@
     "description": "Setting title. 'Channels' is WhatsApp's feature — use WhatsApp's official localized term."
   },
   "hideChannelsHelp": {
-    "message": "탐색 메뉴에서 제거합니다",
+    "message": "탐색 메뉴에서 버튼을 없앱니다",
     "description": "Help text."
   },
   "privacyPanelAria": {
@@ -256,11 +256,11 @@
     "description": "Master privacy toggle title; also used as a shortcut row label."
   },
   "privacyModeHelp": {
-    "message": "“단축키” 탭에 표시된 단축키로 켜고 끕니다",
+    "message": "‘단축키’ 탭에서 사용 중인 운영체제의 단축키를 확인하세요",
     "description": "Help text for the privacy mode toggle."
   },
   "privacyBlurAria": {
-    "message": "프라이버시 블러 옵션",
+    "message": "블러 옵션",
     "description": "Accessible label for the blur switches list."
   },
   "blurPreviews": {
@@ -272,11 +272,11 @@
     "description": "Help text."
   },
   "blurMessages": {
-    "message": "열린 메시지 블러",
+    "message": "열린 채팅의 메시지 블러",
     "description": "Setting title."
   },
   "blurMessagesHelp": {
-    "message": "대화 말풍선을 가립니다",
+    "message": "말풍선을 가립니다",
     "description": "Help text."
   },
   "blurImages": {
@@ -284,7 +284,7 @@
     "description": "Setting title."
   },
   "blurImagesHelp": {
-    "message": "사진, 스티커, 링크 썸네일에 적용되며 이모티콘과 아이콘은 제외됩니다",
+    "message": "사진, 스티커, 링크 썸네일을 가립니다. 이모지와 아이콘은 제외됩니다",
     "description": "Help text."
   },
   "blurVideos": {
@@ -292,7 +292,7 @@
     "description": "Setting title."
   },
   "blurVideosHelp": {
-    "message": "동영상 영역을 계속 가립니다",
+    "message": "동영상을 계속 흐리게 표시합니다",
     "description": "Help text."
   },
   "blurNames": {
@@ -300,7 +300,7 @@
     "description": "Setting title."
   },
   "blurNamesHelp": {
-    "message": "채팅 이름과 대화 제목",
+    "message": "채팅 목록과 열린 채팅에 보이는 이름을 가립니다",
     "description": "Help text."
   },
   "blurAvatars": {
@@ -308,15 +308,15 @@
     "description": "Setting title."
   },
   "blurAvatarsHelp": {
-    "message": "프로필 사진만 가립니다. 본문 이모티콘은 그대로 표시됩니다",
+    "message": "프로필 사진만 가립니다. 메시지 속 이모지는 그대로 보입니다",
     "description": "Help text."
   },
   "revealOnHover": {
-    "message": "마우스를 올리면 표시",
+    "message": "마우스를 올리면 보이기",
     "description": "Setting title."
   },
   "revealOnHoverHelp": {
-    "message": "마우스를 올린 부분만 잠시 표시합니다",
+    "message": "마우스로 가리킨 부분만 잠시 보여 줍니다",
     "description": "Help text."
   },
   "blurStrength": {
@@ -344,7 +344,7 @@
     "description": "Platform card title on Linux."
   },
   "platformOther": {
-    "message": "데스크톱 단축키",
+    "message": "컴퓨터용 단축키",
     "description": "Platform card title on other platforms."
   },
   "platformHelpMac": {
@@ -360,7 +360,7 @@
     "description": "Toggle title for the extension's shortcuts. 'Refined' is the brand name."
   },
   "refinedShortcutsHelp": {
-    "message": "WhatsApp 탭이 활성화되어 있을 때 작동합니다",
+    "message": "WhatsApp 탭을 보고 있을 때만 작동합니다",
     "description": "Help text."
   },
   "shortcutListAria": {
@@ -372,7 +372,7 @@
     "description": "Shortcut row title."
   },
   "focusSearchHelp": {
-    "message": "WhatsApp 검색창으로 바로 이동합니다",
+    "message": "WhatsApp 검색으로 바로 이동합니다",
     "description": "Help text."
   },
   "newChat": {
@@ -380,7 +380,7 @@
     "description": "Shortcut row title."
   },
   "newChatHelp": {
-    "message": "WhatsApp의 새 채팅 화면을 엽니다",
+    "message": "WhatsApp의 ‘새 채팅’ 화면을 엽니다",
     "description": "Help text."
   },
   "folderCycle": {
@@ -388,11 +388,11 @@
     "description": "Shortcut row title."
   },
   "folderCycleHelp": {
-    "message": "기본 탭이나 사이드바 폴더를 차례로 넘깁니다",
+    "message": "WhatsApp 안의 탭이나 사이드바 폴더를 차례로 이동합니다",
     "description": "Help text."
   },
   "privacyShortcutHelp": {
-    "message": "보호 중인 콘텐츠를 가리거나 표시합니다",
+    "message": "보호된 내용을 가리거나 보여 줍니다",
     "description": "Help text for the privacy mode shortcut row."
   },
   "refinedSettings": {
@@ -400,11 +400,11 @@
     "description": "Shortcut row title; opens this settings drawer. 'Refined' is the brand name."
   },
   "refinedSettingsHelp": {
-    "message": "이 설정 패널을 열거나 닫습니다",
+    "message": "이 패널을 열거나 닫습니다",
     "description": "Help text."
   },
   "shortcutNote": {
-    "message": "WhatsApp의 키보드 단축키는 그대로 작동합니다. Escape 키를 누르면 설정 패널이 닫힙니다.",
+    "message": "WhatsApp의 자체 단축키는 예전처럼 그대로 쓸 수 있습니다. 설정 패널을 닫으려면 Escape 키를 누르세요.",
     "description": "Note under the shortcut list. Keep the key name Escape."
   },
   "footerSaved": {
@@ -428,7 +428,7 @@
     "description": "Heading of the confirmation dialog shown before resetting."
   },
   "resetConfirmBody": {
-    "message": "Refined의 모든 옵션이 기본값으로 돌아갑니다. WhatsApp 계정과 채팅, 메시지는 그대로 유지됩니다.",
+    "message": "Refined의 모든 옵션이 기본값으로 돌아갑니다. WhatsApp 계정과 채팅, 메시지에는 영향이 없습니다.",
     "description": "Body text of the reset confirmation dialog."
   },
   "cancel": {
@@ -440,7 +440,7 @@
     "description": "Setting title for the manual language picker."
   },
   "languageHelp": {
-    "message": "직접 선택하지 않으면 브라우저 언어를 따릅니다",
+    "message": "따로 선택하지 않으면 브라우저 언어를 따릅니다",
     "description": "Help text for the language picker."
   },
   "languageAuto": {
@@ -456,7 +456,7 @@
     "description": "Accessible label for the injected action buttons. Brand name — keep untranslated."
   },
   "togglePrivacyAria": {
-    "message": "프라이버시 모드 전환",
+    "message": "프라이버시 모드 켜기/끄기",
     "description": "Label/tooltip for the privacy button in WhatsApp's sidebar."
   },
   "privacyLabel": {
@@ -476,7 +476,7 @@
     "description": "Label for the drawer close button."
   },
   "resizePanelAria": {
-    "message": "채팅 패널 크기 조절",
+    "message": "채팅 패널 너비 조절",
     "description": "Accessible label for the drag handle that resizes the chat panel."
   },
   "openListsMenu": {
@@ -511,7 +511,7 @@
     }
   },
   "reviewAsk": {
-    "message": "Refined가 마음에 드시나요? 아직 안 하셨다면 Chrome 웹 스토어에 짧은 리뷰를 남겨 주세요. 다른 사람들이 찾는 데 도움이 됩니다."
+    "message": "Refined가 마음에 드시나요? 아직 리뷰를 남기지 않으셨다면 Chrome 웹 스토어에 한 줄만 남겨 주세요. 다른 분들이 Refined를 찾는 데 큰 도움이 됩니다."
   },
   "reviewNotNow": {
     "message": "나중에"
@@ -520,16 +520,16 @@
     "message": "닫기"
   },
   "whatsNew_1_3_1": {
-    "message": "최신 WhatsApp 업데이트 이후 폴더 사이드바가 다시 작동합니다.\nWhatsApp이 필터 막대 이름을 바꿔도 폴더를 찾을 수 있습니다."
+    "message": "최근 WhatsApp 업데이트 후 멈췄던 폴더 사이드바가 다시 작동합니다.\n이제 WhatsApp이 필터 막대의 이름을 바꿔도 폴더를 찾아냅니다."
   },
   "whatsNew_1_3_2": {
-    "message": "Windows와 Linux에서 개인정보 보호 모드는 Alt+Shift+P, Refined 설정은 Alt+Shift+쉼표로 바뀌었습니다.\nWhatsApp 자체 단축키 Ctrl+Alt+P(프로필)와 Ctrl+Alt+쉼표(설정)가 다시 작동합니다."
+    "message": "Windows와 Linux에서 프라이버시 모드 단축키는 Alt+Shift+P, Refined 설정 단축키는 Alt+Shift+쉼표로 바뀌었습니다.\nWhatsApp의 자체 단축키인 Ctrl+Alt+P(프로필)와 Ctrl+Alt+쉼표(설정)를 다시 쓸 수 있습니다."
   },
   "unpinChat": {
     "message": "고정 해제"
   },
   "pinnedChatAria": {
-    "message": "$NAME$, 고정됨",
+    "message": "$NAME$, 고정된 채팅",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -541,7 +541,7 @@
     "message": "닫기"
   },
   "mentionAria": {
-    "message": "$NAME$, 나를 언급함",
+    "message": "$NAME$, 나를 멘션함",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -556,10 +556,10 @@
     "message": "완료"
   },
   "remindMe": {
-    "message": "알림 설정"
+    "message": "나중에 알림"
   },
   "reminderDueAria": {
-    "message": "$NAME$, 알림 시간",
+    "message": "$NAME$, 리마인더 시간이 됨",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -568,7 +568,7 @@
     }
   },
   "reminderAria": {
-    "message": "$NAME$, $TIME$에 알림",
+    "message": "$NAME$, 리마인더: $TIME$",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -584,16 +584,16 @@
     "message": "고정됨"
   },
   "shelfSnoozed": {
-    "message": "다시 알림"
+    "message": "미룬 채팅"
   },
   "shelfMentions": {
     "message": "멘션"
   },
   "mentionsScanning": {
-    "message": "검색 중…"
+    "message": "찾는 중…"
   },
   "mentionsScan": {
-    "message": "모든 채팅 검색"
+    "message": "모든 채팅에서 찾기"
   },
   "chatNotFound": {
     "message": "이 채팅을 찾을 수 없습니다. 이름이 바뀌었을 수 있습니다."
@@ -602,13 +602,13 @@
     "message": "내일"
   },
   "remindCustom": {
-    "message": "직접 지정…"
+    "message": "시간 선택…"
   },
   "reminderSet": {
-    "message": "설정"
+    "message": "저장"
   },
   "reminderClear": {
-    "message": "알림 삭제"
+    "message": "리마인더 삭제"
   },
   "pinChat": {
     "message": "Refined에 고정"
@@ -620,7 +620,7 @@
     "message": "작업"
   },
   "paletteNextUnread": {
-    "message": "다음 안 읽은 채팅 열기"
+    "message": "읽지 않은 다음 채팅 열기"
   },
   "paletteUnpinOpen": {
     "message": "이 채팅 고정 해제"
@@ -632,13 +632,13 @@
     "message": "폴더"
   },
   "palettePrivacyOff": {
-    "message": "개인정보 보호 모드 끄기"
+    "message": "프라이버시 모드 끄기"
   },
   "palettePrivacyOn": {
-    "message": "개인정보 보호 모드 켜기"
+    "message": "프라이버시 모드 켜기"
   },
   "paletteMentions": {
-    "message": "나를 언급한 채팅 보기"
+    "message": "나를 멘션한 채팅 보기"
   },
   "paletteSettings": {
     "message": "Refined 설정 열기"
@@ -647,7 +647,7 @@
     "message": "WhatsApp 검색 열기"
   },
   "paletteSearchFor": {
-    "message": "WhatsApp에서 “$QUERY$” 검색",
+    "message": "WhatsApp에서 ‘$QUERY$’ 검색",
     "placeholders": {
       "query": {
         "content": "$1",
@@ -656,13 +656,13 @@
     }
   },
   "paletteEmpty": {
-    "message": "결과 없음"
+    "message": "검색 결과 없음"
   },
   "paletteTitle": {
     "message": "Refined 명령 팔레트"
   },
   "palettePlaceholder": {
-    "message": "채팅으로 이동하거나 명령 실행…"
+    "message": "채팅을 찾거나 명령을 실행하세요…"
   },
   "tabTools": {
     "message": "도구"
@@ -671,37 +671,37 @@
     "message": "채팅 도구"
   },
   "pinsSetting": {
-    "message": "무제한 고정"
+    "message": "개수 제한 없이 고정"
   },
   "pinsSettingHelp": {
-    "message": "행에서 채팅을 고정하고 드래그해 순서 변경"
+    "message": "목록에서 원하는 채팅을 고정하고 드래그해 순서를 바꿉니다"
   },
   "remindersSetting": {
-    "message": "채팅 알림"
+    "message": "채팅 리마인더"
   },
   "remindersSettingHelp": {
-    "message": "채팅을 미뤄 두고 시간이 되면 다시 받기"
+    "message": "채팅을 미뤄 두면 정한 시간에 다시 나타납니다"
   },
   "reminderNotificationsSetting": {
-    "message": "알림 표시"
+    "message": "리마인더 알림"
   },
   "reminderNotificationsHelp": {
-    "message": "WhatsApp이 닫혀 있어도 알림"
+    "message": "WhatsApp이 닫혀 있어도 알려 줍니다"
   },
   "paletteSetting": {
     "message": "명령 팔레트"
   },
   "mentionsSetting": {
-    "message": "멘션 모음"
+    "message": "멘션 모아 보기"
   },
   "mentionsSettingHelp": {
-    "message": "@멘션된 채팅 모으기"
+    "message": "나를 @멘션한 채팅을 한곳에 모읍니다"
   },
   "reminderNotificationTitle": {
-    "message": "알림"
+    "message": "리마인더"
   },
   "whatsNew_1_4_0": {
-    "message": "채팅 목록 위에 원하는 만큼 채팅을 고정하고 드래그해 순서를 바꿀 수 있습니다.\n‘알림 설정’으로 채팅을 미루면 시간이 되었을 때 다시 알림 목록에 나타납니다.\nCmd/Ctrl+K는 Refined 명령 팔레트를, Shift를 더하면 WhatsApp 자체 검색을 엽니다.\n나를 @멘션한 채팅은 ‘멘션’에 모입니다.\nWhatsApp Business 라벨이 폴더 막대에 고유 색상으로 표시됩니다."
+    "message": "채팅 목록 위에 채팅을 원하는 만큼 고정하고, 드래그해서 순서를 마음대로 바꿔 보세요.\n‘나중에 알림’으로 채팅을 미뤄 두면 시간이 되었을 때 ‘미룬 채팅’ 목록에 다시 나타납니다.\nCmd/Ctrl+K를 누르면 Refined 명령 팔레트가, Shift를 함께 누르면 WhatsApp의 자체 검색이 열립니다.\n나를 @멘션한 채팅은 ‘멘션’에 모입니다.\nWhatsApp Business 라벨이 폴더 막대에 저마다의 색으로 표시됩니다."
   },
   "mentionsEmpty": {
     "message": "읽지 않은 멘션이 없습니다"
@@ -711,11 +711,11 @@
     "description": "Button on a due-reminder alert (system notification and in-page card) that opens the chat."
   },
   "reminderSnooze1h": {
-    "message": "1시간 뒤로 미루기",
+    "message": "1시간 미루기",
     "description": "Button on a due-reminder alert that pushes the reminder back by one hour."
   },
   "testNotificationBody": {
-    "message": "Refined 알림이 정상적으로 작동합니다.",
+    "message": "Refined 알림이 잘 작동합니다.",
     "description": "Body of the test notification sent from settings."
   },
   "testNotification": {
@@ -723,7 +723,7 @@
     "description": "Settings row title for sending a test notification."
   },
   "testNotificationHelp": {
-    "message": "지금 하나 보내서 알림이 화면에 표시되는지 확인하세요",
+    "message": "지금 하나를 보내 화면에 알림이 뜨는지 확인하세요",
     "description": "Help text under the test-notification row."
   },
   "testNotificationAction": {
@@ -739,15 +739,15 @@
     "description": "Status after the test notification was sent; followed by a hint on where to allow notifications."
   },
   "testNotificationHintMac": {
-    "message": "아무것도 나타나지 않았나요? 시스템 설정 → 알림을 열고 사용 중인 브라우저를 선택한 뒤 알림 허용을 켜세요.",
+    "message": "아무것도 뜨지 않았나요? 시스템 설정 → 알림에서 사용 중인 브라우저를 선택하고 ‘알림 허용’을 켜세요.",
     "description": "macOS hint when a sent test notification did not appear."
   },
   "testNotificationHintWindows": {
-    "message": "아무것도 나타나지 않았나요? 설정 → 시스템 → 알림을 열고 사용 중인 브라우저의 알림을 켜세요.",
+    "message": "아무것도 뜨지 않았나요? 설정 → 시스템 → 알림에서 사용 중인 브라우저의 알림을 켜세요.",
     "description": "Windows hint when a sent test notification did not appear."
   },
   "testNotificationHintOther": {
-    "message": "아무것도 나타나지 않았나요? 시스템 설정에서 브라우저의 알림을 허용하세요.",
+    "message": "아무것도 뜨지 않았나요? 시스템 설정에서 브라우저의 알림을 허용하세요.",
     "description": "Hint on other systems when a sent test notification did not appear."
   },
   "testNotificationChrome": {
@@ -755,23 +755,23 @@
     "description": "Error when the browser itself denies notifications to the extension."
   },
   "testNotificationPermission": {
-    "message": "먼저 알림 표시를 켜세요.",
+    "message": "먼저 ‘리마인더 알림’을 켜세요.",
     "description": "Error when the notification permission is not granted."
   },
   "testNotificationFailed": {
-    "message": "알림을 보내지 못했습니다. 브라우저를 다시 시작한 뒤 다시 시도하세요.",
+    "message": "알림을 보내지 못했습니다. 브라우저를 다시 시작한 후 다시 시도해 보세요.",
     "description": "Generic error for the test notification."
   },
   "presetsSetting": {
-    "message": "알림 시간",
+    "message": "리마인더 시간",
     "description": "Settings block title: the times offered by the Remind me menu."
   },
   "presetsSettingHelp": {
-    "message": "‘알림 설정’ 메뉴에 최대 5개까지 표시됩니다. 하나를 삭제해 자리를 만드세요.",
+    "message": "‘나중에 알림’ 메뉴에는 5개까지 표시됩니다. 새로 추가하려면 하나를 삭제하세요.",
     "description": "Help text for the reminder-times block."
   },
   "presetAmountAria": {
-    "message": "수량",
+    "message": "숫자",
     "description": "Accessible name of the number field for a new reminder time."
   },
   "presetUnitAria": {
@@ -803,15 +803,15 @@
     "description": "Button that adds a reminder time."
   },
   "presetsEmpty": {
-    "message": "직접 지정한 날짜와 시간만",
+    "message": "날짜와 시간 직접 선택만 가능",
     "description": "Shown when every preset was removed; the menu then offers only the date picker."
   },
   "presetsFull": {
-    "message": "5개입니다. 다른 항목을 추가하려면 하나를 삭제하세요.",
+    "message": "이미 5개입니다. 새로 추가하려면 하나를 삭제하세요.",
     "description": "Shown when five reminder times are saved."
   },
   "presetsInvalid": {
-    "message": "1분에서 1년 사이로 지정하세요.",
+    "message": "1분에서 1년 사이의 시간을 선택하세요.",
     "description": "Shown for an out-of-range reminder time."
   },
   "presetsDuplicate": {
@@ -819,7 +819,7 @@
     "description": "Shown when adding a reminder time that exists."
   },
   "paletteShortcutHelp": {
-    "message": "채팅, 폴더, 동작 찾기",
+    "message": "채팅, 폴더, 작업을 찾습니다",
     "description": "Help text for the command palette shortcut row."
   },
   "whatsappSearchShortcut": {
@@ -827,11 +827,11 @@
     "description": "Shortcut row: WhatsApp's own extended search."
   },
   "whatsappSearchShortcutHelp": {
-    "message": "WhatsApp 자체 Cmd/Ctrl+K는 이제 Shift와 함께 사용합니다",
+    "message": "WhatsApp의 자체 Cmd/Ctrl+K로, 이제 Shift를 함께 누릅니다",
     "description": "Help text: WhatsApp's search shortcut now needs Shift."
   },
   "releaseNotes": {
-    "message": "릴리스 노트",
+    "message": "버전별 변경 사항",
     "description": "Settings row and dialog title listing what changed in each version."
   },
   "releaseNotesAction": {
@@ -843,15 +843,15 @@
     "description": "Tag next to the installed version in the release notes."
   },
   "restoreSettings": {
-    "message": "이전 설정 복원",
+    "message": "이전 설정으로 되돌리기",
     "description": "Settings row offering to undo the last reset."
   },
   "restoreAction": {
-    "message": "복원",
+    "message": "되돌리기",
     "description": "Button that restores the settings saved before the last reset."
   },
   "resetBackupNote": {
-    "message": "현재 설정이 보관되므로 한 번에 복원할 수 있습니다.",
+    "message": "현재 설정을 보관해 두므로 클릭 한 번으로 되돌릴 수 있습니다.",
     "description": "Line in the reset confirmation dialog."
   },
   "presetRemoveAria": {
@@ -865,7 +865,7 @@
     }
   },
   "releaseNotesHelp": {
-    "message": "버전 $VERSION$ · 업데이트별 변경 사항",
+    "message": "버전 $VERSION$ · 업데이트마다 달라진 점",
     "description": "Help text under the release notes row.",
     "placeholders": {
       "version": {
@@ -875,7 +875,7 @@
     }
   },
   "restoreHelp": {
-    "message": "$WHEN$ 초기화 전에 저장됨",
+    "message": "초기화 전에 저장됨: $WHEN$",
     "description": "Help text under the restore row with the date of the reset.",
     "placeholders": {
       "when": {
@@ -885,16 +885,39 @@
     }
   },
   "whatsNew_1_5_0": {
-    "message": "‘알림 설정’ 시간을 직접 정할 수 있습니다. 설정에서 3분, 3일 같은 시간을 최대 5개까지 추가하세요.\n알림 시간이 되면 WhatsApp에 카드가 표시되고, 시스템 알림은 채팅 열기와 다시 알림 버튼과 함께 화면에 남습니다.\n설정에서 테스트 알림을 보내 알림이 제대로 도착하는지 확인하세요.\n명령 팔레트가 단축키로 옮겨졌으며, 사용하는 키도 그곳에 나와 있습니다.\n모든 버전의 릴리스 노트는 설정에서 볼 수 있습니다.\n초기화해도 설정 백업이 남아 한 번에 복원할 수 있습니다.",
+    "message": "‘나중에 알림’ 시간을 직접 정할 수 있습니다. 설정에서 3분이나 3일처럼 원하는 시간을 5개까지 추가하세요.\n리마인더 시간이 되면 이제 WhatsApp에 카드가 나타나고, 시스템 알림은 ‘채팅 열기’와 ‘미루기’ 버튼과 함께 화면에 남아 있습니다.\n설정에서 테스트 알림을 보내 알림이 잘 오는지 확인해 보세요.\n명령 팔레트가 ‘단축키’로 옮겨졌습니다. 사용하는 키도 그곳에서 볼 수 있습니다.\n모든 버전의 변경 사항을 ‘설정’에서 볼 수 있습니다.\n초기화해도 설정 백업이 남아 있어 클릭 한 번으로 되돌릴 수 있습니다.",
     "description": "Release notes for 1.5.0, one note per line."
   },
   "whatsNew_1_5_1": {
-    "message": "메시지 검색을 열어 둔 동안 고정됨, 다시 알림, 멘션 목록이 더 이상 깜박이지 않습니다."
+    "message": "메시지 검색이 열려 있을 때 ‘고정됨’, ‘미룬 채팅’, ‘멘션’ 목록이 더 이상 깜박이지 않습니다."
   },
   "whatsNew_1_5_2": {
-    "message": "연락처나 그룹 이름을 바꿔도 고정됨 및 다시 알림 채팅이 계속 연결됩니다.\n고정됨 또는 다시 알림 채팅이 바로 열리며 WhatsApp 검색이 잠깐 나타나지 않습니다."
+    "message": "연락처나 그룹의 이름을 바꿔도 고정하거나 미룬 채팅의 연결이 유지됩니다.\n고정하거나 미룬 채팅이 바로 열리고, WhatsApp 검색이 잠깐 나타났다 사라지는 일도 없습니다."
   },
   "whatsNew_1_5_3": {
-    "message": "WhatsApp이 로드되는 동안 고정됨 및 다시 알림 채팅에 전화번호가 잠깐 표시되지 않습니다."
+    "message": "WhatsApp을 불러오는 동안 고정하거나 미룬 채팅이 잠깐 전화번호로 표시되던 문제가 사라졌습니다."
+  },
+  "hideStatusViews": {
+    "message": "상태 몰래 보기",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "여기서 연 상태는 휴대전화에서 열기 전까지 상대방과 나 모두에게 보지 않은 것으로 표시됩니다. 답장과 좋아요는 상대방에게 보입니다",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "상태를 본 기록이 숨겨지지 않습니다",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "WhatsApp이 변경되어 지금은 Refined가 기록을 숨길 수 없습니다. 상태를 본 사실을 상대방이 알 수 있습니다.",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "몰래 보는 중",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "이제 상태를 봐도 상대방이 알 수 없습니다. 예전처럼 알리고 싶다면 Refined 설정의 ‘프라이버시’에서 ‘상태 몰래 보기’를 끄세요. 답장과 좋아요는 상대방에게 보입니다.\nRefined의 한국어 문구를 더 자연스럽게 다듬었습니다."
   }
 }

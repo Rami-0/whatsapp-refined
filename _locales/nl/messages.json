@@ -8,7 +8,7 @@
     "description": "Short extension name. Brand name — keep untranslated."
   },
   "appDesc": {
-    "message": "Maak WhatsApp Web rustiger en privacyvriendelijker met lay-outopties, vervaging en sneltoetsen.",
+    "message": "Meer rust en privacy in WhatsApp Web: pas de indeling aan, vervaag wat privé is en werk sneller met sneltoetsen.",
     "description": "Store/extension description. Must stay under 132 characters."
   },
   "settingsTitle": {
@@ -16,7 +16,7 @@
     "description": "Title of the settings page and drawer."
   },
   "aboutTagline": {
-    "message": "Een rustigere werkplek voor WhatsApp Web.",
+    "message": "Rustiger werken met WhatsApp Web.",
     "description": "Tagline under the extension name in the toolbar popup."
   },
   "extensionStatus": {
@@ -24,7 +24,7 @@
     "description": "Eyebrow label above the activation state."
   },
   "activeTitle": {
-    "message": "Refined is actief",
+    "message": "Refined is ingeschakeld",
     "description": "Heading when the extension is enabled. 'Refined' is the brand name."
   },
   "pausedTitle": {
@@ -32,11 +32,11 @@
     "description": "Heading when the extension is disabled."
   },
   "activeHelp": {
-    "message": "Je lay-out- en privacyvoorkeuren zijn toegepast.",
+    "message": "Je voorkeuren voor indeling en privacy zijn actief.",
     "description": "Help text when enabled."
   },
   "pausedHelp": {
-    "message": "Activeer Refined om je opgeslagen voorkeuren terug te zetten.",
+    "message": "Schakel Refined in om je opgeslagen voorkeuren weer te gebruiken.",
     "description": "Help text when disabled."
   },
   "pauseButton": {
@@ -44,11 +44,11 @@
     "description": "Button that disables the extension."
   },
   "activateButton": {
-    "message": "Refined activeren",
+    "message": "Refined inschakelen",
     "description": "Button that enables the extension."
   },
   "stateActive": {
-    "message": "Actief",
+    "message": "Ingeschakeld",
     "description": "Tooltip on the state dot when enabled."
   },
   "statePaused": {
@@ -80,7 +80,7 @@
     "description": "Row label next to the installed version number."
   },
   "detailsAria": {
-    "message": "Extensiegegevens",
+    "message": "Details van de extensie",
     "description": "Accessible name for the extension-details section."
   },
   "linksAria": {
@@ -88,11 +88,11 @@
     "description": "Accessible name for the project links row."
   },
   "reviewLink": {
-    "message": "Laat een review achter",
+    "message": "Review schrijven",
     "description": "Tooltip and accessible name of the icon-only link to the extension's store reviews."
   },
   "featureRequestLink": {
-    "message": "Functie aanvragen",
+    "message": "Functie voorstellen",
     "description": "Tooltip and accessible name of the icon-only link that opens a GitHub feature request."
   },
   "githubLink": {
@@ -108,11 +108,11 @@
     "description": "Badge shown when the installed version is current."
   },
   "updateReady": {
-    "message": "Update klaar",
+    "message": "Update beschikbaar",
     "description": "Badge shown when a newer version has been downloaded."
   },
   "updateChecking": {
-    "message": "Controleren…",
+    "message": "Bezig met controleren…",
     "description": "Badge shown while the update check is in flight."
   },
   "updateVersionReady": {
@@ -130,7 +130,7 @@
     "description": "Update card heading when the new version number is unknown."
   },
   "updateReadyHelp": {
-    "message": "Chrome heeft de update gedownload. Start opnieuw en ververs open WhatsApp-tabbladen.",
+    "message": "Chrome heeft de update gedownload. Start opnieuw en vernieuw daarna je open WhatsApp-tabbladen.",
     "description": "Update card help text. 'Chrome' is a brand name."
   },
   "aboutFooter": {
@@ -138,7 +138,7 @@
     "description": "Footer hint in the toolbar popup."
   },
   "headerTagline": {
-    "message": "Maak je werkplek echt van jou.",
+    "message": "Richt je werkplek in zoals jij dat wilt.",
     "description": "Tagline in the settings drawer header."
   },
   "masterToggleTitle": {
@@ -150,7 +150,7 @@
     "description": "Accessible label for the settings tab bar."
   },
   "tabLayout": {
-    "message": "Lay-out",
+    "message": "Indeling",
     "description": "Settings tab name."
   },
   "tabPrivacy": {
@@ -166,7 +166,7 @@
     "description": "Settings tab name (extension-level options: language and reset)."
   },
   "layoutPanelAria": {
-    "message": "Lay-outinstellingen",
+    "message": "Instellingen voor de indeling",
     "description": "Accessible label for the layout panel."
   },
   "chatFolders": {
@@ -174,7 +174,7 @@
     "description": "Setting group title."
   },
   "chatFoldersHelp": {
-    "message": "Behoud de tabbladen van WhatsApp of verplaats ze naar de zijbalk",
+    "message": "Houd de tabbladen van WhatsApp of verplaats ze naar de zijbalk",
     "description": "Help text for the chat folders setting."
   },
   "folderLayoutAria": {
@@ -182,19 +182,19 @@
     "description": "Accessible label for the folder layout choice."
   },
   "nativeTabs": {
-    "message": "Native tabbladen",
+    "message": "WhatsApp-tabbladen",
     "description": "Folder layout option: WhatsApp's own tabs."
   },
   "whatsappSidebar": {
-    "message": "WhatsApp-zijbalk",
+    "message": "Zijbalk van WhatsApp",
     "description": "Folder layout option: vertical sidebar."
   },
   "resizablePanel": {
-    "message": "Verstelbaar chatpaneel",
+    "message": "Breedte van chatpaneel aanpassen",
     "description": "Setting title."
   },
   "resizablePanelHelp": {
-    "message": "Sleep de rechterrand wanneer je wilt; op de greep werken ook de pijltjestoetsen",
+    "message": "Sleep wanneer je wilt aan de rechterrand, of selecteer de greep en gebruik de pijltjestoetsen",
     "description": "Help text for the resizable panel setting."
   },
   "panelWidth": {
@@ -212,7 +212,7 @@
     }
   },
   "interfaceOptionsAria": {
-    "message": "Interfaceopties",
+    "message": "Opties voor de interface",
     "description": "Accessible label for the interface switches list."
   },
   "messagePreviews": {
@@ -220,15 +220,15 @@
     "description": "Setting title."
   },
   "messagePreviewsHelp": {
-    "message": "Toon het laatste bericht in de chatlijst",
+    "message": "Toont het laatste bericht in de chatlijst",
     "description": "Help text."
   },
   "hideNotification": {
-    "message": "Meldingsverzoek verbergen",
+    "message": "Verzoek om meldingen verbergen",
     "description": "Setting title."
   },
   "hideNotificationHelp": {
-    "message": "Verwijder de banner ‘Meldingen inschakelen’",
+    "message": "Verwijdert de banner ‘Meldingen inschakelen’",
     "description": "Help text."
   },
   "hideMetaAI": {
@@ -236,7 +236,7 @@
     "description": "Setting title. 'Meta AI' is a product name — keep untranslated."
   },
   "hideMetaAIHelp": {
-    "message": "Verwijder de knop uit de navigatie",
+    "message": "Verwijdert de knop uit de navigatie",
     "description": "Help text."
   },
   "hideChannels": {
@@ -244,7 +244,7 @@
     "description": "Setting title. 'Channels' is WhatsApp's feature — use WhatsApp's official localized term."
   },
   "hideChannelsHelp": {
-    "message": "Verwijder de knop uit de navigatie",
+    "message": "Verwijdert de knop uit de navigatie",
     "description": "Help text."
   },
   "privacyPanelAria": {
@@ -260,7 +260,7 @@
     "description": "Help text for the privacy mode toggle."
   },
   "privacyBlurAria": {
-    "message": "Vervagingsopties",
+    "message": "Opties voor vervagen",
     "description": "Accessible label for the blur switches list."
   },
   "blurPreviews": {
@@ -268,15 +268,15 @@
     "description": "Setting title."
   },
   "blurPreviewsHelp": {
-    "message": "Bescherm de tekst van recente berichten",
+    "message": "Schermt de tekst van recente berichten af",
     "description": "Help text."
   },
   "blurMessages": {
-    "message": "Geopende berichten vervagen",
+    "message": "Geopende chat vervagen",
     "description": "Setting title."
   },
   "blurMessagesHelp": {
-    "message": "Verberg gespreksballonnen",
+    "message": "Schermt de tekstballonnen af",
     "description": "Help text."
   },
   "blurImages": {
@@ -284,7 +284,7 @@
     "description": "Setting title."
   },
   "blurImagesHelp": {
-    "message": "Foto’s, stickers en linkminiaturen; geen emoji of pictogrammen",
+    "message": "Foto’s, stickers en miniaturen van links; emoji’s en pictogrammen niet",
     "description": "Help text."
   },
   "blurVideos": {
@@ -292,7 +292,7 @@
     "description": "Setting title."
   },
   "blurVideosHelp": {
-    "message": "Videovlakken blijven onscherp",
+    "message": "Video’s blijven onherkenbaar",
     "description": "Help text."
   },
   "blurNames": {
@@ -300,7 +300,7 @@
     "description": "Setting title."
   },
   "blurNamesHelp": {
-    "message": "Namen van chats en gesprekken",
+    "message": "Namen in de chatlijst en bovenaan de chat",
     "description": "Help text."
   },
   "blurAvatars": {
@@ -308,7 +308,7 @@
     "description": "Setting title."
   },
   "blurAvatarsHelp": {
-    "message": "Alleen profielfoto’s; emoji in tekst blijven zichtbaar",
+    "message": "Alleen profielfoto’s; emoji’s in tekst blijven zichtbaar",
     "description": "Help text."
   },
   "revealOnHover": {
@@ -316,11 +316,11 @@
     "description": "Setting title."
   },
   "revealOnHoverHelp": {
-    "message": "Laat tijdelijk alleen zien waar je op wijst",
+    "message": "Toont tijdelijk alleen wat je aanwijst",
     "description": "Help text."
   },
   "blurStrength": {
-    "message": "Vervagingssterkte",
+    "message": "Sterkte van de vervaging",
     "description": "Setting title for the blur slider."
   },
   "shortcutsPanelAria": {
@@ -328,23 +328,23 @@
     "description": "Accessible label for the shortcuts panel."
   },
   "settingsPanelAria": {
-    "message": "Extensie-instellingen",
+    "message": "Instellingen van de extensie",
     "description": "Accessible name for the extension settings panel."
   },
   "platformMac": {
-    "message": "macOS-sneltoetsen",
+    "message": "Sneltoetsen voor macOS",
     "description": "Platform card title on macOS."
   },
   "platformWindows": {
-    "message": "Windows-sneltoetsen",
+    "message": "Sneltoetsen voor Windows",
     "description": "Platform card title on Windows."
   },
   "platformLinux": {
-    "message": "Linux-sneltoetsen",
+    "message": "Sneltoetsen voor Linux",
     "description": "Platform card title on Linux."
   },
   "platformOther": {
-    "message": "Desktopsneltoetsen",
+    "message": "Sneltoetsen voor desktop",
     "description": "Platform card title on other platforms."
   },
   "platformHelpMac": {
@@ -356,11 +356,11 @@
     "description": "Platform card help on non-macOS. Keep key names Ctrl/Alt."
   },
   "refinedShortcuts": {
-    "message": "Refined-sneltoetsen",
+    "message": "Sneltoetsen van Refined",
     "description": "Toggle title for the extension's shortcuts. 'Refined' is the brand name."
   },
   "refinedShortcutsHelp": {
-    "message": "Actief zolang je in het WhatsApp-tabblad werkt",
+    "message": "Werken zolang het WhatsApp-tabblad actief is",
     "description": "Help text."
   },
   "shortcutListAria": {
@@ -368,11 +368,11 @@
     "description": "Accessible label for the shortcut list."
   },
   "focusSearch": {
-    "message": "Naar zoeken gaan",
+    "message": "Naar zoeken",
     "description": "Shortcut row title."
   },
   "focusSearchHelp": {
-    "message": "Spring direct naar het zoekveld van WhatsApp",
+    "message": "Gaat direct naar zoeken in WhatsApp",
     "description": "Help text."
   },
   "newChat": {
@@ -380,7 +380,7 @@
     "description": "Shortcut row title."
   },
   "newChatHelp": {
-    "message": "Open ‘Nieuwe chat’ van WhatsApp zelf",
+    "message": "Opent ‘Nieuwe chat’ van WhatsApp",
     "description": "Help text."
   },
   "folderCycle": {
@@ -388,47 +388,47 @@
     "description": "Shortcut row title."
   },
   "folderCycleHelp": {
-    "message": "Blader door native tabbladen of mappen in de zijbalk",
+    "message": "Bladert door de tabbladen in WhatsApp of de mappen in de zijbalk",
     "description": "Help text."
   },
   "privacyShortcutHelp": {
-    "message": "Vervaag of toon beschermde inhoud",
+    "message": "Vervaagt of toont afgeschermde inhoud",
     "description": "Help text for the privacy mode shortcut row."
   },
   "refinedSettings": {
-    "message": "Refined-instellingen",
+    "message": "Instellingen van Refined",
     "description": "Shortcut row title; opens this settings drawer. 'Refined' is the brand name."
   },
   "refinedSettingsHelp": {
-    "message": "Open of sluit dit paneel",
+    "message": "Opent of sluit dit paneel",
     "description": "Help text."
   },
   "shortcutNote": {
-    "message": "De eigen sneltoetsen van WhatsApp blijven gewoon werken. Druk op Escape om het instellingenpaneel te sluiten.",
+    "message": "De sneltoetsen van WhatsApp zelf blijven gewoon werken. Druk op Escape om het instellingenpaneel te sluiten.",
     "description": "Note under the shortcut list. Keep the key name Escape."
   },
   "footerSaved": {
-    "message": "Lokaal opgeslagen in deze browser",
+    "message": "Alleen lokaal opgeslagen in deze browser",
     "description": "Footer note about where settings are stored."
   },
   "resetDefaults": {
-    "message": "Standaardwaarden herstellen",
+    "message": "Standaardinstellingen terugzetten",
     "description": "Button that restores default settings."
   },
   "resetDefaultsHelp": {
-    "message": "Zet alle Refined-opties terug naar hun standaardwaarden",
+    "message": "Zet alle opties van Refined terug zoals ze waren bij installatie",
     "description": "Help text under the reset-defaults row."
   },
   "resetAction": {
-    "message": "Herstellen",
+    "message": "Resetten",
     "description": "Short label on the button that performs the reset."
   },
   "resetConfirmTitle": {
-    "message": "Alle instellingen herstellen?",
+    "message": "Alle instellingen resetten?",
     "description": "Heading of the confirmation dialog shown before resetting."
   },
   "resetConfirmBody": {
-    "message": "Alle Refined-opties gaan terug naar hun standaardwaarden. Je WhatsApp-account, chats en berichten blijven ongemoeid.",
+    "message": "Alle opties van Refined gaan terug naar de standaardinstellingen. Je WhatsApp-account, chats en berichten blijven zoals ze zijn.",
     "description": "Body text of the reset confirmation dialog."
   },
   "cancel": {
@@ -440,7 +440,7 @@
     "description": "Setting title for the manual language picker."
   },
   "languageHelp": {
-    "message": "Volgt je browser tenzij je zelf een taal kiest",
+    "message": "Volgt de taal van je browser, tenzij je zelf een taal kiest",
     "description": "Help text for the language picker."
   },
   "languageAuto": {
@@ -448,7 +448,7 @@
     "description": "First picker option: follow the browser's UI language."
   },
   "navFoldersAria": {
-    "message": "WhatsApp-chatmappen",
+    "message": "Chatmappen in WhatsApp",
     "description": "Accessible label for the injected folder sidebar."
   },
   "toolsAria": {
@@ -464,7 +464,7 @@
     "description": "Short caption under the privacy button."
   },
   "openSettingsAria": {
-    "message": "Refined-instellingen openen",
+    "message": "Instellingen van Refined openen",
     "description": "Label/tooltip for the settings button in WhatsApp's sidebar."
   },
   "settingsLabel": {
@@ -472,15 +472,15 @@
     "description": "Short caption under the settings button."
   },
   "closeSettingsAria": {
-    "message": "Refined-instellingen sluiten",
+    "message": "Instellingen van Refined sluiten",
     "description": "Label for the drawer close button."
   },
   "resizePanelAria": {
-    "message": "Chatpaneel vergroten of verkleinen",
+    "message": "Breedte van het chatpaneel aanpassen",
     "description": "Accessible label for the drag handle that resizes the chat panel."
   },
   "openListsMenu": {
-    "message": "Menu Lijsten openen",
+    "message": "Menu ‘Lijsten’ openen",
     "description": "Accessible label for the folder overflow/action button."
   },
   "listsLabel": {
@@ -488,7 +488,7 @@
     "description": "Rail label for the folder overflow button that opens WhatsApp's lists."
   },
   "folderUnread": {
-    "message": "$FOLDER$, $COUNT$ ongelezen chats",
+    "message": "$FOLDER$, ongelezen: $COUNT$",
     "description": "Accessible label for a folder with unread chats. Keep both placeholders.",
     "placeholders": {
       "folder": {
@@ -511,7 +511,7 @@
     }
   },
   "reviewAsk": {
-    "message": "Vind je Refined fijn? Als je dat nog niet gedaan hebt, helpt een korte review in de Chrome Web Store anderen het te vinden."
+    "message": "Bevalt Refined je? Als je nog geen review hebt geschreven: een korte review in de Chrome Web Store helpt anderen om Refined te vinden."
   },
   "reviewNotNow": {
     "message": "Niet nu"
@@ -520,10 +520,10 @@
     "message": "Sluiten"
   },
   "whatsNew_1_3_1": {
-    "message": "De mappenzijbalk werkt weer na de nieuwste WhatsApp-update.\nMappen worden nu ook gevonden als WhatsApp zijn filterbalk hernoemt."
+    "message": "De mappen in de zijbalk werken weer na de laatste update van WhatsApp.\nMappen worden nu ook gevonden als WhatsApp zijn filterbalk een andere naam geeft."
   },
   "whatsNew_1_3_2": {
-    "message": "Op Windows en Linux is de privacymodus nu Alt+Shift+P en de Refined-instellingen Alt+Shift+Komma.\nWhatsApps eigen Ctrl+Alt+P (Profiel) en Ctrl+Alt+Komma (Instellingen) werken weer."
+    "message": "Op Windows en Linux is de sneltoets voor de privacymodus nu Alt+Shift+P en die voor de instellingen van Refined Alt+Shift+Komma.\nDe sneltoetsen Ctrl+Alt+P (Profiel) en Ctrl+Alt+Komma (Instellingen) van WhatsApp zelf werken weer."
   },
   "unpinChat": {
     "message": "Losmaken"
@@ -538,10 +538,10 @@
     }
   },
   "mentionDismiss": {
-    "message": "Negeren"
+    "message": "Sluiten"
   },
   "mentionAria": {
-    "message": "$NAME$, heeft je genoemd",
+    "message": "$NAME$, je bent genoemd",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -559,7 +559,7 @@
     "message": "Herinner me"
   },
   "reminderDueAria": {
-    "message": "$NAME$, herinnering nu",
+    "message": "$NAME$, tijd voor je herinnering",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -568,7 +568,7 @@
     }
   },
   "reminderAria": {
-    "message": "$NAME$, herinnering om $TIME$",
+    "message": "$NAME$, herinnering: $TIME$",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -596,13 +596,13 @@
     "message": "Alle chats doorzoeken"
   },
   "chatNotFound": {
-    "message": "Deze chat is niet gevonden. Misschien is hij hernoemd."
+    "message": "Deze chat is niet gevonden. Misschien heeft hij een andere naam gekregen."
   },
   "remindTomorrow": {
     "message": "Morgen"
   },
   "remindCustom": {
-    "message": "Aangepast…"
+    "message": "Tijd kiezen…"
   },
   "reminderSet": {
     "message": "Instellen"
@@ -632,19 +632,19 @@
     "message": "Mappen"
   },
   "palettePrivacyOff": {
-    "message": "Privacymodus uit"
+    "message": "Privacymodus uitschakelen"
   },
   "palettePrivacyOn": {
-    "message": "Privacymodus aan"
+    "message": "Privacymodus inschakelen"
   },
   "paletteMentions": {
-    "message": "Chats tonen die mij noemen"
+    "message": "Chats tonen waarin ik word genoemd"
   },
   "paletteSettings": {
-    "message": "Refined-instellingen openen"
+    "message": "Instellingen van Refined openen"
   },
   "paletteWhatsAppSearch": {
-    "message": "WhatsApp-zoeken openen"
+    "message": "Zoeken in WhatsApp openen"
   },
   "paletteSearchFor": {
     "message": "In WhatsApp zoeken naar ‘$QUERY$’",
@@ -659,49 +659,49 @@
     "message": "Geen resultaten"
   },
   "paletteTitle": {
-    "message": "Refined-opdrachtpalet"
+    "message": "Opdrachtenpalet van Refined"
   },
   "palettePlaceholder": {
-    "message": "Naar een chat gaan of een opdracht uitvoeren…"
+    "message": "Ga naar een chat of voer een opdracht uit…"
   },
   "tabTools": {
-    "message": "Hulpmiddelen"
+    "message": "Tools"
   },
   "toolsPanelAria": {
-    "message": "Chathulpmiddelen"
+    "message": "Tools voor chats"
   },
   "pinsSetting": {
     "message": "Onbeperkt vastzetten"
   },
   "pinsSettingHelp": {
-    "message": "Zet elke chat vast vanuit de rij en sleep om te ordenen"
+    "message": "Zet een chat vast vanuit de lijst en sleep om de volgorde te wijzigen"
   },
   "remindersSetting": {
-    "message": "Chatherinneringen"
+    "message": "Herinneringen voor chats"
   },
   "remindersSettingHelp": {
-    "message": "Stel een chat uit en krijg hem terug als het tijd is"
+    "message": "Stel een chat uit en zie hem weer zodra het tijd is"
   },
   "reminderNotificationsSetting": {
     "message": "Meldingen voor herinneringen"
   },
   "reminderNotificationsHelp": {
-    "message": "Ook melden als WhatsApp gesloten is"
+    "message": "Je krijgt ook een melding als WhatsApp gesloten is"
   },
   "paletteSetting": {
-    "message": "Opdrachtpalet"
+    "message": "Opdrachtenpalet"
   },
   "mentionsSetting": {
-    "message": "Overzicht vermeldingen"
+    "message": "Vermeldingen bij elkaar"
   },
   "mentionsSettingHelp": {
-    "message": "Verzamel chats waarin je @genoemd bent"
+    "message": "Verzamelt de chats waarin je met @ bent genoemd"
   },
   "reminderNotificationTitle": {
     "message": "Herinnering"
   },
   "whatsNew_1_4_0": {
-    "message": "Zet zoveel chats vast als je wilt boven de chatlijst en sleep ze in elke volgorde.\n‘Herinner me’ stelt een chat uit; hij komt terug in Uitgesteld als het tijd is.\nCmd/Ctrl+K opent het opdrachtpalet van Refined; met Shift het zoeken van WhatsApp zelf.\nChats waarin je @genoemd wordt, verzamelen zich onder Vermeldingen.\nWhatsApp Business-labels verschijnen in de mappenbalk in hun eigen kleuren."
+    "message": "Zet zoveel chats vast als je wilt boven de chatlijst en sleep ze in de gewenste volgorde.\nMet ‘Herinner me’ stel je een chat uit; zodra het tijd is, verschijnt hij weer in de lijst Uitgesteld.\nCmd/Ctrl+K opent het opdrachtenpalet van Refined; met Shift erbij open je de zoekfunctie van WhatsApp.\nChats waarin je met @ wordt genoemd, vind je bij elkaar onder Vermeldingen.\nLabels van WhatsApp Business verschijnen in de mappenbalk in hun eigen kleur."
   },
   "mentionsEmpty": {
     "message": "Geen ongelezen vermeldingen"
@@ -723,7 +723,7 @@
     "description": "Settings row title for sending a test notification."
   },
   "testNotificationHelp": {
-    "message": "Stuur er nu een om te controleren of meldingen je scherm bereiken",
+    "message": "Stuur er nu een om te controleren of meldingen op je scherm verschijnen",
     "description": "Help text under the test-notification row."
   },
   "testNotificationAction": {
@@ -735,31 +735,31 @@
     "description": "Status while the test notification is being sent."
   },
   "testNotificationSent": {
-    "message": "Verzonden.",
+    "message": "Verstuurd.",
     "description": "Status after the test notification was sent; followed by a hint on where to allow notifications."
   },
   "testNotificationHintMac": {
-    "message": "Niets te zien? Open Systeeminstellingen → Meldingen, kies je browser en zet Sta meldingen toe aan.",
+    "message": "Niets gezien? Open Systeeminstellingen → Meldingen, kies je browser en schakel ‘Sta meldingen toe’ in.",
     "description": "macOS hint when a sent test notification did not appear."
   },
   "testNotificationHintWindows": {
-    "message": "Niets te zien? Open Instellingen → Systeem → Meldingen en zet ze aan voor je browser.",
+    "message": "Niets gezien? Open Instellingen → Systeem → Meldingen en schakel ze in voor je browser.",
     "description": "Windows hint when a sent test notification did not appear."
   },
   "testNotificationHintOther": {
-    "message": "Niets te zien? Sta meldingen van je browser toe in de systeeminstellingen.",
+    "message": "Niets gezien? Sta meldingen van je browser toe in de systeeminstellingen.",
     "description": "Hint on other systems when a sent test notification did not appear."
   },
   "testNotificationChrome": {
-    "message": "Je browser blokkeert de meldingen van Refined. Sta ze toe in de meldingsinstellingen ervan.",
+    "message": "Je browser blokkeert de meldingen van Refined. Sta ze toe in de meldingsinstellingen van je browser.",
     "description": "Error when the browser itself denies notifications to the extension."
   },
   "testNotificationPermission": {
-    "message": "Zet eerst de meldingen voor herinneringen aan.",
+    "message": "Schakel eerst ‘Meldingen voor herinneringen’ in.",
     "description": "Error when the notification permission is not granted."
   },
   "testNotificationFailed": {
-    "message": "De melding kon niet worden verstuurd. Probeer het opnieuw na het herstarten van de browser.",
+    "message": "De melding kon niet worden verstuurd. Start de browser opnieuw en probeer het nog eens.",
     "description": "Generic error for the test notification."
   },
   "presetsSetting": {
@@ -767,7 +767,7 @@
     "description": "Settings block title: the times offered by the Remind me menu."
   },
   "presetsSettingHelp": {
-    "message": "Maximaal 5 staan in het menu Herinner me. Verwijder er een om ruimte te maken.",
+    "message": "In het menu Herinner me passen maximaal 5 tijden. Verwijder er een om een nieuwe toe te voegen.",
     "description": "Help text for the reminder-times block."
   },
   "presetAmountAria": {
@@ -803,15 +803,15 @@
     "description": "Button that adds a reminder time."
   },
   "presetsEmpty": {
-    "message": "Alleen een eigen datum en tijd",
+    "message": "Alleen zelf een datum en tijd kiezen",
     "description": "Shown when every preset was removed; the menu then offers only the date picker."
   },
   "presetsFull": {
-    "message": "Dat zijn er 5. Verwijder er een om een andere toe te voegen.",
+    "message": "Je hebt er al 5. Verwijder er een om een nieuwe toe te voegen.",
     "description": "Shown when five reminder times are saved."
   },
   "presetsInvalid": {
-    "message": "Kies een tijd tussen 1 minuut en 1 jaar.",
+    "message": "Kies een tijdsduur tussen 1 minuut en 1 jaar.",
     "description": "Shown for an out-of-range reminder time."
   },
   "presetsDuplicate": {
@@ -823,15 +823,15 @@
     "description": "Help text for the command palette shortcut row."
   },
   "whatsappSearchShortcut": {
-    "message": "WhatsApp-zoeken",
+    "message": "Zoeken in WhatsApp",
     "description": "Shortcut row: WhatsApp's own extended search."
   },
   "whatsappSearchShortcutHelp": {
-    "message": "WhatsApps eigen Cmd/Ctrl+K, nu met Shift",
+    "message": "Cmd/Ctrl+K van WhatsApp zelf, nu met Shift erbij",
     "description": "Help text: WhatsApp's search shortcut now needs Shift."
   },
   "releaseNotes": {
-    "message": "Release-opmerkingen",
+    "message": "Wat is er nieuw per versie",
     "description": "Settings row and dialog title listing what changed in each version."
   },
   "releaseNotesAction": {
@@ -843,19 +843,19 @@
     "description": "Tag next to the installed version in the release notes."
   },
   "restoreSettings": {
-    "message": "Vorige instellingen herstellen",
+    "message": "Vorige instellingen terugzetten",
     "description": "Settings row offering to undo the last reset."
   },
   "restoreAction": {
-    "message": "Herstellen",
+    "message": "Terugzetten",
     "description": "Button that restores the settings saved before the last reset."
   },
   "resetBackupNote": {
-    "message": "Je huidige instellingen blijven bewaard, dus je kunt ze met één klik herstellen.",
+    "message": "Je huidige instellingen worden bewaard, zodat je ze met één klik kunt terugzetten.",
     "description": "Line in the reset confirmation dialog."
   },
   "presetRemoveAria": {
-    "message": "$LABEL$ verwijderen",
+    "message": "Verwijderen: $LABEL$",
     "description": "Accessible name of the button removing a reminder time.",
     "placeholders": {
       "label": {
@@ -865,7 +865,7 @@
     }
   },
   "releaseNotesHelp": {
-    "message": "Versie $VERSION$ · wat er met elke update veranderde",
+    "message": "Versie $VERSION$ · wat er per update is veranderd",
     "description": "Help text under the release notes row.",
     "placeholders": {
       "version": {
@@ -875,7 +875,7 @@
     }
   },
   "restoreHelp": {
-    "message": "Bewaard vóór het herstellen op $WHEN$",
+    "message": "Bewaard vóór de reset op $WHEN$",
     "description": "Help text under the restore row with the date of the reset.",
     "placeholders": {
       "when": {
@@ -885,16 +885,39 @@
     }
   },
   "whatsNew_1_5_0": {
-    "message": "De tijden van Herinner me bepaal je zelf: voeg in de instellingen tijden toe zoals 3 minuten of 3 dagen, tot vijf.\nEen verlopen herinnering toont nu een kaart in WhatsApp, en systeemmeldingen blijven op het scherm met de knoppen Chat openen en Uitstellen.\nStuur een testmelding vanuit de instellingen om te controleren of meldingen bij je aankomen.\nHet opdrachtpalet hoort nu bij Sneltoetsen; daar staan de toetsen.\nRelease-opmerkingen van elke versie staan onder Instellingen.\nHerstellen bewaart een back-up van je instellingen, zodat je ze met één klik terugzet.",
+    "message": "De tijden in het menu Herinner me bepaal je nu zelf: voeg in de instellingen bijvoorbeeld 3 minuten of 3 dagen toe, tot maximaal vijf.\nAls het tijd is voor een herinnering, verschijnt er nu een kaart in WhatsApp. Systeemmeldingen blijven op het scherm staan, met de knoppen Chat openen en Uitstellen.\nStuur een testmelding vanuit de instellingen om te controleren of meldingen bij je aankomen.\nHet opdrachtenpalet staat nu onder Sneltoetsen, samen met de bijbehorende toetsen.\nWat er per versie is veranderd, lees je onder Instellingen.\nBij een reset wordt een back-up van je instellingen bewaard, die je met één klik terugzet.",
     "description": "Release notes for 1.5.0, one note per line."
   },
   "whatsNew_1_5_1": {
-    "message": "De lijsten Vastgezet, Uitgesteld en Vermeldingen knipperen niet meer terwijl Berichten zoeken open is."
+    "message": "De lijsten Vastgezet, Uitgesteld en Vermeldingen flikkeren niet meer als Berichten zoeken open is."
   },
   "whatsNew_1_5_2": {
-    "message": "Vastgezette en uitgestelde chats blijven gekoppeld als je het contact of de groep een andere naam geeft.\nEen vastgezette of uitgestelde chat opent meteen, zonder dat de zoekfunctie van WhatsApp even oplicht."
+    "message": "Vastgezette en uitgestelde chats blijven gekoppeld als je het contact of de groep een andere naam geeft.\nVastgezette en uitgestelde chats openen meteen, zonder dat de zoekfunctie van WhatsApp even in beeld flitst."
   },
   "whatsNew_1_5_3": {
-    "message": "Vastgezette en uitgestelde chats tonen niet langer even een telefoonnummer terwijl WhatsApp laadt."
+    "message": "Bij vastgezette en uitgestelde chats verschijnt niet meer even een telefoonnummer terwijl WhatsApp laadt."
+  },
+  "hideStatusViews": {
+    "message": "Statussen privé bekijken",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "Statussen die je hier opent, blijven onbekeken voor de eigenaar en voor jou, tot je ze op je telefoon opent. Antwoorden en likes blijven zichtbaar",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "Je statusweergaven zijn niet verborgen",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "Er is iets veranderd in WhatsApp, waardoor Refined ze nu niet kan verbergen. Anderen zien dat je hun status hebt bekeken.",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "Privéweergave",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "Je bekijkt statussen nu zonder dat de eigenaar het weet. Wil je dat liever niet, schakel dan ‘Statussen privé bekijken’ uit onder Privacy in de instellingen van Refined. Antwoorden en likes blijven zichtbaar.\nDe Nederlandse teksten in Refined zijn herschreven en klinken nu natuurlijker."
   }
 }

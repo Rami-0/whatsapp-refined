@@ -6,6 +6,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.6.0] — 2026-12-19
+
+### Added
+
+- **View statuses privately.** A new switch under Settings → Privacy, on by
+  default, also for existing users: statuses opened on WhatsApp Web are not reported to their owner,
+  and stay unviewed in your own list until you open them on your phone.
+  Replies and likes still reach the owner, and chat read receipts are
+  unchanged. A hidden-eye icon on each status shows it is working. If a
+  WhatsApp update ever stops this from working, Refined shows a warning on
+  the page instead of failing silently.
+
+### Changed
+
+- **Translations rewritten.** The text in all 18 other languages was reviewed
+  and reworded to read naturally, with one form of address and one term per
+  concept in each language.
+
 ## [1.5.3] — 2026-12-12
 
 ### Fixed

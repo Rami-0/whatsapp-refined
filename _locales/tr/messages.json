@@ -8,7 +8,7 @@
     "description": "Short extension name. Brand name — keep untranslated."
   },
   "appDesc": {
-    "message": "WhatsApp Web'i sakinleştirin ve gizliliğinizi koruyun: düzen denetimleri, bulanıklaştırma ve klavye kısayolları.",
+    "message": "WhatsApp Web'i daha sakin ve özel hâle getirin: uygulamayla uyumlu düzen seçenekleri, bulanıklaştırma ve klavye kısayolları.",
     "description": "Store/extension description. Must stay under 132 characters."
   },
   "settingsTitle": {
@@ -24,7 +24,7 @@
     "description": "Eyebrow label above the activation state."
   },
   "activeTitle": {
-    "message": "Refined etkin",
+    "message": "Refined açık",
     "description": "Heading when the extension is enabled. 'Refined' is the brand name."
   },
   "pausedTitle": {
@@ -36,7 +36,7 @@
     "description": "Help text when enabled."
   },
   "pausedHelp": {
-    "message": "Kayıtlı arayüz tercihlerinizi geri yüklemek için etkinleştirin.",
+    "message": "Kayıtlı arayüz tercihlerinize dönmek için etkinleştirin.",
     "description": "Help text when disabled."
   },
   "pauseButton": {
@@ -48,7 +48,7 @@
     "description": "Button that enables the extension."
   },
   "stateActive": {
-    "message": "Etkin",
+    "message": "Açık",
     "description": "Tooltip on the state dot when enabled."
   },
   "statePaused": {
@@ -88,11 +88,11 @@
     "description": "Accessible name for the project links row."
   },
   "reviewLink": {
-    "message": "Değerlendirme yaz",
+    "message": "Yorum yaz",
     "description": "Tooltip and accessible name of the icon-only link to the extension's store reviews."
   },
   "featureRequestLink": {
-    "message": "Özellik iste",
+    "message": "Özellik öner",
     "description": "Tooltip and accessible name of the icon-only link that opens a GitHub feature request."
   },
   "githubLink": {
@@ -112,7 +112,7 @@
     "description": "Badge shown when a newer version has been downloaded."
   },
   "updateChecking": {
-    "message": "Denetleniyor…",
+    "message": "Kontrol ediliyor…",
     "description": "Badge shown while the update check is in flight."
   },
   "updateVersionReady": {
@@ -126,7 +126,7 @@
     }
   },
   "updateGenericReady": {
-    "message": "Yeni bir güncelleme hazır",
+    "message": "Güncelleme hazır",
     "description": "Update card heading when the new version number is unknown."
   },
   "updateReadyHelp": {
@@ -134,11 +134,11 @@
     "description": "Update card help text. 'Chrome' is a brand name."
   },
   "aboutFooter": {
-    "message": "Refined'ı WhatsApp kenar çubuğundaki “Ayarlar” düğmesinden açın.",
+    "message": "Refined'ı WhatsApp kenar çubuğundaki “Ayarlar” düğmesinden açabilirsiniz.",
     "description": "Footer hint in the toolbar popup."
   },
   "headerTagline": {
-    "message": "Çalışma alanınızı size özel hale getirin.",
+    "message": "Çalışma alanınızı kendinize göre düzenleyin.",
     "description": "Tagline in the settings drawer header."
   },
   "masterToggleTitle": {
@@ -174,7 +174,7 @@
     "description": "Setting group title."
   },
   "chatFoldersHelp": {
-    "message": "WhatsApp sekmelerini koruyun veya kenar çubuğuna taşıyın",
+    "message": "WhatsApp sekmelerini olduğu gibi bırakın veya kenar çubuğuna taşıyın",
     "description": "Help text for the chat folders setting."
   },
   "folderLayoutAria": {
@@ -190,11 +190,11 @@
     "description": "Folder layout option: vertical sidebar."
   },
   "resizablePanel": {
-    "message": "Boyutlandırılabilir sohbet paneli",
+    "message": "Sohbet panelini boyutlandırma",
     "description": "Setting title."
   },
   "resizablePanelHelp": {
-    "message": "Sağ kenarını istediğiniz zaman sürükleyin; tutamaçta ok tuşları da çalışır",
+    "message": "Sağ kenarından dilediğiniz zaman sürükleyin; tutamacı seçip ok tuşlarını da kullanabilirsiniz",
     "description": "Help text for the resizable panel setting."
   },
   "panelWidth": {
@@ -228,7 +228,7 @@
     "description": "Setting title."
   },
   "hideNotificationHelp": {
-    "message": "“Bildirimleri aç” uyarısını kaldırır",
+    "message": "“Bildirimleri aç” şeridini kaldırır",
     "description": "Help text."
   },
   "hideMetaAI": {
@@ -268,11 +268,11 @@
     "description": "Setting title."
   },
   "blurPreviewsHelp": {
-    "message": "Son mesajların metnini korur",
+    "message": "Son mesajların metnini gizler",
     "description": "Help text."
   },
   "blurMessages": {
-    "message": "Açık mesajları bulanıklaştır",
+    "message": "Açık sohbeti bulanıklaştır",
     "description": "Setting title."
   },
   "blurMessagesHelp": {
@@ -284,7 +284,7 @@
     "description": "Setting title."
   },
   "blurImagesHelp": {
-    "message": "Fotoğraflar, çıkartmalar ve bağlantı küçük resimleri; emoji ve simgeler hariç",
+    "message": "Fotoğraflar, çıkartmalar ve bağlantı önizleme görselleri; emoji ve simgeler hariç",
     "description": "Help text."
   },
   "blurVideos": {
@@ -292,15 +292,15 @@
     "description": "Setting title."
   },
   "blurVideosHelp": {
-    "message": "Video alanları bulanık kalır",
+    "message": "Videolar bulanık kalır",
     "description": "Help text."
   },
   "blurNames": {
-    "message": "İsimleri bulanıklaştır",
+    "message": "Adları bulanıklaştır",
     "description": "Setting title."
   },
   "blurNamesHelp": {
-    "message": "Sohbet adları ve başlıkları",
+    "message": "Sohbet listesindeki ve sohbet başlığındaki adlar",
     "description": "Help text."
   },
   "blurAvatars": {
@@ -308,7 +308,7 @@
     "description": "Setting title."
   },
   "blurAvatarsHelp": {
-    "message": "Yalnızca profil fotoğrafları; satır içi emojiler görünür kalır",
+    "message": "Yalnızca profil fotoğrafları; metin içindeki emojiler görünmeye devam eder",
     "description": "Help text."
   },
   "revealOnHover": {
@@ -316,7 +316,7 @@
     "description": "Setting title."
   },
   "revealOnHoverHelp": {
-    "message": "İmleci getirdiğiniz ögeyi geçici olarak gösterir",
+    "message": "Yalnızca imlecin üzerinde durduğu öğeyi geçici olarak gösterir",
     "description": "Help text."
   },
   "blurStrength": {
@@ -348,11 +348,11 @@
     "description": "Platform card title on other platforms."
   },
   "platformHelpMac": {
-    "message": "Command (⌘) ve Option (⌥) kullanır",
+    "message": "Command (⌘) ve Option (⌥) tuşları kullanılır",
     "description": "Platform card help on macOS. Keep key symbols."
   },
   "platformHelpOther": {
-    "message": "Ctrl ve Alt kullanır",
+    "message": "Ctrl ve Alt tuşları kullanılır",
     "description": "Platform card help on non-macOS. Keep key names Ctrl/Alt."
   },
   "refinedShortcuts": {
@@ -360,7 +360,7 @@
     "description": "Toggle title for the extension's shortcuts. 'Refined' is the brand name."
   },
   "refinedShortcutsHelp": {
-    "message": "WhatsApp sekmesi etkinken çalışır",
+    "message": "WhatsApp sekmesi açık ve etkinken çalışır",
     "description": "Help text."
   },
   "shortcutListAria": {
@@ -368,11 +368,11 @@
     "description": "Accessible label for the shortcut list."
   },
   "focusSearch": {
-    "message": "Arama kutusuna git",
+    "message": "Aramaya git",
     "description": "Shortcut row title."
   },
   "focusSearchHelp": {
-    "message": "İmleci WhatsApp arama kutusuna taşır",
+    "message": "Doğrudan WhatsApp aramasına geçer",
     "description": "Help text."
   },
   "newChat": {
@@ -388,7 +388,7 @@
     "description": "Shortcut row title."
   },
   "folderCycleHelp": {
-    "message": "Yerleşik sekmeler veya kenar çubuğu klasörleri arasında geçiş yapar",
+    "message": "Yerleşik sekmeler veya kenar çubuğu klasörleri arasında gezinir",
     "description": "Help text."
   },
   "privacyShortcutHelp": {
@@ -404,19 +404,19 @@
     "description": "Help text."
   },
   "shortcutNote": {
-    "message": "WhatsApp'ın kendi klavye kısayolları değişmeden çalışmaya devam eder. Ayar panelini kapatmak için Escape tuşuna basın.",
+    "message": "WhatsApp'ın kendi klavye kısayolları eskisi gibi çalışmaya devam eder. Ayar panelini kapatmak için Escape tuşuna basın.",
     "description": "Note under the shortcut list. Keep the key name Escape."
   },
   "footerSaved": {
-    "message": "Bu tarayıcıda yerel olarak kaydedilir",
+    "message": "Yalnızca bu tarayıcıda saklanır",
     "description": "Footer note about where settings are stored."
   },
   "resetDefaults": {
-    "message": "Varsayılanlara sıfırla",
+    "message": "Varsayılanlara dön",
     "description": "Button that restores default settings."
   },
   "resetDefaultsHelp": {
-    "message": "Tüm Refined seçeneklerini ilk haline döndürür",
+    "message": "Tüm Refined seçeneklerini ilk hâline döndürür",
     "description": "Help text under the reset-defaults row."
   },
   "resetAction": {
@@ -428,7 +428,7 @@
     "description": "Heading of the confirmation dialog shown before resetting."
   },
   "resetConfirmBody": {
-    "message": "Tüm Refined seçenekleri varsayılan değerlerine döner. WhatsApp hesabınız, sohbetleriniz ve mesajlarınız etkilenmez.",
+    "message": "Tüm Refined seçenekleri varsayılan ayarlarına döner. WhatsApp hesabınıza, sohbetlerinize ve mesajlarınıza dokunulmaz.",
     "description": "Body text of the reset confirmation dialog."
   },
   "cancel": {
@@ -440,7 +440,7 @@
     "description": "Setting title for the manual language picker."
   },
   "languageHelp": {
-    "message": "Siz seçmedikçe tarayıcı dilini izler",
+    "message": "Başka bir dil seçmezseniz tarayıcınızın dili kullanılır",
     "description": "Help text for the language picker."
   },
   "languageAuto": {
@@ -456,7 +456,7 @@
     "description": "Accessible label for the injected action buttons. Brand name — keep untranslated."
   },
   "togglePrivacyAria": {
-    "message": "Gizlilik modunu aç/kapat",
+    "message": "Gizlilik modunu aç veya kapat",
     "description": "Label/tooltip for the privacy button in WhatsApp's sidebar."
   },
   "privacyLabel": {
@@ -502,7 +502,7 @@
     }
   },
   "whatsNewTitle": {
-    "message": "Refined $VERSION$ sürümündeki yenilikler",
+    "message": "Refined $VERSION$ ile gelen yenilikler",
     "placeholders": {
       "version": {
         "content": "$1",
@@ -511,7 +511,7 @@
     }
   },
   "reviewAsk": {
-    "message": "Refined'ı beğendiniz mi? Henüz yapmadıysanız, Chrome Web Store'da kısa bir değerlendirme başkalarının onu bulmasına yardımcı olur."
+    "message": "Refined'ı beğendiniz mi? Henüz yorum yazmadıysanız, Chrome Web Store'a bırakacağınız kısa bir yorum başkalarının da onu bulmasına yardımcı olur."
   },
   "reviewNotNow": {
     "message": "Şimdi değil"
@@ -520,16 +520,16 @@
     "message": "Kapat"
   },
   "whatsNew_1_3_1": {
-    "message": "Klasör kenar çubuğu, WhatsApp'ın son güncellemesinden sonra yeniden çalışıyor.\nWhatsApp filtre çubuğunun adını değiştirse bile klasörler bulunuyor."
+    "message": "Klasör kenar çubuğu, WhatsApp'ın son güncellemesinin ardından yeniden çalışıyor.\nWhatsApp filtre çubuğunun adını değiştirse bile klasörler artık bulunuyor."
   },
   "whatsNew_1_3_2": {
-    "message": "Windows ve Linux'ta gizlilik modu artık Alt+Shift+P, Refined ayarları ise Alt+Shift+Virgül.\nWhatsApp'ın kendi Ctrl+Alt+P (Profil) ve Ctrl+Alt+Virgül (Ayarlar) kısayolları yeniden çalışıyor."
+    "message": "Windows ve Linux'ta gizlilik modunun kısayolu artık Alt+Shift+P, Refined ayarlarınınki ise Alt+Shift+Virgül.\nWhatsApp'ın kendi Ctrl+Alt+P (Profil) ve Ctrl+Alt+Virgül (Ayarlar) kısayolları yeniden çalışıyor."
   },
   "unpinChat": {
     "message": "Sabitlemeyi kaldır"
   },
   "pinnedChatAria": {
-    "message": "$NAME$, sabitlendi",
+    "message": "$NAME$, sabitlenmiş",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -538,10 +538,10 @@
     }
   },
   "mentionDismiss": {
-    "message": "Kapat"
+    "message": "Yok say"
   },
   "mentionAria": {
-    "message": "$NAME$, senden bahsetti",
+    "message": "$NAME$, sizden bahsedildi",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -550,16 +550,16 @@
     }
   },
   "reminderDue": {
-    "message": "Zamanı geldi"
+    "message": "Vakti geldi"
   },
   "reminderDone": {
-    "message": "Bitti"
+    "message": "Tamamlandı"
   },
   "remindMe": {
     "message": "Hatırlat"
   },
   "reminderDueAria": {
-    "message": "$NAME$, hatırlatma zamanı",
+    "message": "$NAME$, hatırlatma vakti geldi",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -568,7 +568,7 @@
     }
   },
   "reminderAria": {
-    "message": "$NAME$, $TIME$ hatırlatması",
+    "message": "$NAME$, hatırlatma: $TIME$",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -596,13 +596,13 @@
     "message": "Tüm sohbetleri tara"
   },
   "chatNotFound": {
-    "message": "Bu sohbet bulunamadı. Adı değişmiş olabilir."
+    "message": "Bu sohbet bulunamadı. Adı değiştirilmiş olabilir."
   },
   "remindTomorrow": {
     "message": "Yarın"
   },
   "remindCustom": {
-    "message": "Özel…"
+    "message": "Zaman seç…"
   },
   "reminderSet": {
     "message": "Ayarla"
@@ -617,7 +617,7 @@
     "message": "Sohbetler"
   },
   "paletteActions": {
-    "message": "Eylemler"
+    "message": "İşlemler"
   },
   "paletteNextUnread": {
     "message": "Sonraki okunmamış sohbeti aç"
@@ -662,7 +662,7 @@
     "message": "Refined komut paleti"
   },
   "palettePlaceholder": {
-    "message": "Bir sohbete git veya komut çalıştır…"
+    "message": "Sohbete gidin veya komut çalıştırın…"
   },
   "tabTools": {
     "message": "Araçlar"
@@ -674,34 +674,34 @@
     "message": "Sınırsız sabitleme"
   },
   "pinsSettingHelp": {
-    "message": "Herhangi bir sohbeti satırından sabitle, sürükleyerek sırala"
+    "message": "İstediğiniz sohbeti listeden sabitleyin, sürükleyerek sıralayın"
   },
   "remindersSetting": {
     "message": "Sohbet hatırlatmaları"
   },
   "remindersSettingHelp": {
-    "message": "Bir sohbeti ertele, zamanı gelince geri al"
+    "message": "Bir sohbeti erteleyin, vakti gelince yeniden karşınıza çıksın"
   },
   "reminderNotificationsSetting": {
     "message": "Hatırlatma bildirimleri"
   },
   "reminderNotificationsHelp": {
-    "message": "WhatsApp kapalıyken de bildir"
+    "message": "WhatsApp kapalıyken de haber verir"
   },
   "paletteSetting": {
     "message": "Komut paleti"
   },
   "mentionsSetting": {
-    "message": "Bahsetme özeti"
+    "message": "Bahsetmeleri topla"
   },
   "mentionsSettingHelp": {
-    "message": "@ ile bahsedildiğin sohbetleri topla"
+    "message": "Sizden @ ile bahsedilen sohbetleri bir araya getirir"
   },
   "reminderNotificationTitle": {
     "message": "Hatırlatma"
   },
   "whatsNew_1_4_0": {
-    "message": "Sohbet listesinin üstüne istediğin kadar sohbet sabitle ve sürükleyerek sırala.\n“Hatırlat” bir sohbeti erteler; zamanı gelince Ertelenenler listesine döner.\nCmd/Ctrl+K Refined komut paletini açar; Shift eklersen WhatsApp'ın kendi araması açılır.\nSenden @ ile bahseden sohbetler Bahsetmeler altında toplanır.\nWhatsApp Business etiketleri klasör çubuğunda kendi renkleriyle görünür."
+    "message": "Sohbet listesinin üstüne istediğiniz kadar sohbet sabitleyin ve sürükleyerek dilediğiniz gibi sıralayın.\n“Hatırlat” bir sohbeti erteler; vakti gelince sohbet Ertelenenler listesinde yeniden belirir.\nCmd/Ctrl+K Refined komut paletini açar; Shift eklerseniz WhatsApp'ın kendi araması açılır.\nSizden @ ile bahsedilen sohbetler Bahsetmeler altında toplanır.\nWhatsApp Business etiketleri klasör çubuğunda kendi renkleriyle görünür."
   },
   "mentionsEmpty": {
     "message": "Okunmamış bahsetme yok"
@@ -715,19 +715,19 @@
     "description": "Button on a due-reminder alert that pushes the reminder back by one hour."
   },
   "testNotificationBody": {
-    "message": "Refined bildirimleri çalışıyor.",
+    "message": "Refined bildirimleri sorunsuz çalışıyor.",
     "description": "Body of the test notification sent from settings."
   },
   "testNotification": {
-    "message": "Bildirimleri test et",
+    "message": "Bildirimleri dene",
     "description": "Settings row title for sending a test notification."
   },
   "testNotificationHelp": {
-    "message": "Uyarıların ekranına ulaştığını denetlemek için şimdi bir tane gönderin",
+    "message": "Bildirimlerin ekranınıza ulaştığından emin olmak için şimdi bir tane gönderin",
     "description": "Help text under the test-notification row."
   },
   "testNotificationAction": {
-    "message": "Test gönder",
+    "message": "Deneme gönder",
     "description": "Button that sends a test notification."
   },
   "testNotificationSending": {
@@ -739,23 +739,23 @@
     "description": "Status after the test notification was sent; followed by a hint on where to allow notifications."
   },
   "testNotificationHintMac": {
-    "message": "Hiçbir şey görünmedi mi? Sistem Ayarları → Bildirimler’i açın, tarayıcınızı seçin ve Bildirimlere izin ver’i açın.",
+    "message": "Bir şey görünmedi mi? Sistem Ayarları → Bildirimler bölümünde tarayıcınızı seçip “Bildirimlere izin ver” seçeneğini açın.",
     "description": "macOS hint when a sent test notification did not appear."
   },
   "testNotificationHintWindows": {
-    "message": "Hiçbir şey görünmedi mi? Ayarlar → Sistem → Bildirimler’i açın ve tarayıcınız için bildirimleri açın.",
+    "message": "Bir şey görünmedi mi? Ayarlar → Sistem → Bildirimler bölümünde tarayıcınızın bildirimlerini açın.",
     "description": "Windows hint when a sent test notification did not appear."
   },
   "testNotificationHintOther": {
-    "message": "Hiçbir şey görünmedi mi? Sistem ayarlarından tarayıcınızın bildirimlerine izin verin.",
+    "message": "Bir şey görünmedi mi? Sistem ayarlarında tarayıcınızın bildirimlerine izin verin.",
     "description": "Hint on other systems when a sent test notification did not appear."
   },
   "testNotificationChrome": {
-    "message": "Tarayıcınız Refined bildirimlerini engelliyor. Bildirim ayarlarından izin verin.",
+    "message": "Tarayıcınız Refined bildirimlerini engelliyor. Tarayıcının bildirim ayarlarından izin verin.",
     "description": "Error when the browser itself denies notifications to the extension."
   },
   "testNotificationPermission": {
-    "message": "Önce hatırlatma bildirimlerini açın.",
+    "message": "Önce “Hatırlatma bildirimleri” ayarını açın.",
     "description": "Error when the notification permission is not granted."
   },
   "testNotificationFailed": {
@@ -767,11 +767,11 @@
     "description": "Settings block title: the times offered by the Remind me menu."
   },
   "presetsSettingHelp": {
-    "message": "En fazla 5 tanesi Hatırlat menüsünde görünür. Yer açmak için birini kaldırın.",
+    "message": "Hatırlat menüsünde en fazla 5 zaman görünür. Yenisine yer açmak için birini kaldırın.",
     "description": "Help text for the reminder-times block."
   },
   "presetAmountAria": {
-    "message": "Miktar",
+    "message": "Sayı",
     "description": "Accessible name of the number field for a new reminder time."
   },
   "presetUnitAria": {
@@ -803,15 +803,15 @@
     "description": "Button that adds a reminder time."
   },
   "presetsEmpty": {
-    "message": "Yalnızca özel tarih ve saat",
+    "message": "Yalnızca elle seçilen tarih ve saat",
     "description": "Shown when every preset was removed; the menu then offers only the date picker."
   },
   "presetsFull": {
-    "message": "5 oldu. Başka eklemek için birini kaldırın.",
+    "message": "5 zaman doldu. Yenisini eklemek için birini kaldırın.",
     "description": "Shown when five reminder times are saved."
   },
   "presetsInvalid": {
-    "message": "1 dakika ile 1 yıl arasında bir zaman seçin.",
+    "message": "1 dakika ile 1 yıl arasında bir süre seçin.",
     "description": "Shown for an out-of-range reminder time."
   },
   "presetsDuplicate": {
@@ -819,7 +819,7 @@
     "description": "Shown when adding a reminder time that exists."
   },
   "paletteShortcutHelp": {
-    "message": "Sohbetleri, klasörleri ve eylemleri bulun",
+    "message": "Sohbetleri, klasörleri ve işlemleri bulur",
     "description": "Help text for the command palette shortcut row."
   },
   "whatsappSearchShortcut": {
@@ -827,7 +827,7 @@
     "description": "Shortcut row: WhatsApp's own extended search."
   },
   "whatsappSearchShortcutHelp": {
-    "message": "WhatsApp’ın kendi Cmd/Ctrl+K’si artık Shift ile",
+    "message": "WhatsApp’ın kendi Cmd/Ctrl+K kısayolu, artık Shift ile birlikte",
     "description": "Help text: WhatsApp's search shortcut now needs Shift."
   },
   "releaseNotes": {
@@ -835,7 +835,7 @@
     "description": "Settings row and dialog title listing what changed in each version."
   },
   "releaseNotesAction": {
-    "message": "Görüntüle",
+    "message": "Göster",
     "description": "Button that opens the release notes."
   },
   "releaseNotesInstalled": {
@@ -851,11 +851,11 @@
     "description": "Button that restores the settings saved before the last reset."
   },
   "resetBackupNote": {
-    "message": "Mevcut ayarlarınız saklanır, böylece tek tıkla geri yükleyebilirsiniz.",
+    "message": "Mevcut ayarlarınız saklanır; tek tıkla geri yükleyebilirsiniz.",
     "description": "Line in the reset confirmation dialog."
   },
   "presetRemoveAria": {
-    "message": "$LABEL$ öğesini kaldır",
+    "message": "Kaldır: $LABEL$",
     "description": "Accessible name of the button removing a reminder time.",
     "placeholders": {
       "label": {
@@ -875,7 +875,7 @@
     }
   },
   "restoreHelp": {
-    "message": "$WHEN$ sıfırlamasından önce kaydedildi",
+    "message": "Sıfırlamadan önce kaydedildi: $WHEN$",
     "description": "Help text under the restore row with the date of the reset.",
     "placeholders": {
       "when": {
@@ -885,16 +885,39 @@
     }
   },
   "whatsNew_1_5_0": {
-    "message": "Hatırlat zamanlarını artık siz belirliyorsunuz: ayarlardan 3 dakika veya 3 gün gibi zamanlar ekleyin, en fazla beş.\nZamanı gelen hatırlatma artık WhatsApp’ta bir kart gösteriyor; sistem bildirimleri Sohbeti aç ve Ertele düğmeleriyle ekranda kalıyor.\nUyarıların size ulaştığını denetlemek için ayarlardan test bildirimi gönderin.\nKomut paleti artık Kısayollar’da; tuşları orada listeleniyor.\nHer sürümün notları Ayarlar’da.\nSıfırlama ayarlarınızın yedeğini tutar, böylece tek tıkla geri yükleyebilirsiniz.",
+    "message": "Hatırlat menüsündeki zamanları artık siz belirliyorsunuz: ayarlardan 3 dakika veya 3 gün gibi en fazla beş zaman ekleyin.\nVakti gelen hatırlatmalar artık WhatsApp’ta bir kart olarak beliriyor; sistem bildirimleri de Sohbeti aç ve Ertele düğmeleriyle ekranda kalıyor.\nBildirimlerin size ulaştığından emin olmak için ayarlardan bir deneme bildirimi gönderin.\nKomut paleti artık Kısayollar bölümünde; tuşlarını da orada bulabilirsiniz.\nTüm sürümlerin notları Ayarlar bölümünde.\nSıfırladığınızda ayarlarınızın yedeği saklanır; tek tıkla geri yükleyebilirsiniz.",
     "description": "Release notes for 1.5.0, one note per line."
   },
   "whatsNew_1_5_1": {
-    "message": "Mesajlarda ara açıkken Sabitlenenler, Ertelenenler ve Bahsetmeler listeleri artık titremiyor."
+    "message": "Mesajlarda ara açıkken Sabitlenenler, Ertelenenler ve Bahsetmeler listeleri artık titreşmiyor."
   },
   "whatsNew_1_5_2": {
-    "message": "Kişiyi veya grubu yeniden adlandırdığınızda sabitlenen ve ertelenen sohbetler bağlı kalır.\nSabitlenen veya ertelenen bir sohbeti açmak artık anında oluyor ve WhatsApp araması bir an görünmüyor."
+    "message": "Kişinin veya grubun adını değiştirseniz de sabitlenen ve ertelenen sohbetlerin bağlantısı kopmuyor.\nSabitlenen ve ertelenen sohbetler anında açılıyor; WhatsApp araması artık bir anlığına görünüp kaybolmuyor."
   },
   "whatsNew_1_5_3": {
-    "message": "Sabitlenen ve ertelenen sohbetler, WhatsApp yüklenirken artık bir an için telefon numarası göstermiyor."
+    "message": "WhatsApp yüklenirken sabitlenen ve ertelenen sohbetlerde artık bir anlığına telefon numarası görünmüyor."
+  },
+  "hideStatusViews": {
+    "message": "Durumları gizli görüntüle",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "Burada açtığınız durumlar, telefonunuzda açana kadar hem sahibi hem de sizin için görüntülenmemiş kalır. Yanıtlar ve beğeniler görünür",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "Durum görüntülemeleriniz gizli değil",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "WhatsApp'ta bir şey değişti ve Refined şu anda bunları gizleyemiyor. Kişiler, durumlarını görüntülediğinizi görecek.",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "Gizli görüntüleme",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "Artık durumlara, sahiplerinin haberi olmadan bakıyorsunuz. Haberleri olsun isterseniz Refined ayarlarının Gizlilik bölümünde “Durumları gizli görüntüle” seçeneğini kapatın. Yanıtlar ve beğeniler görünür.\nRefined'ın Türkçe metinleri daha doğal olacak şekilde yeniden yazıldı."
   }
 }

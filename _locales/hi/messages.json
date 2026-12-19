@@ -8,7 +8,7 @@
     "description": "Short extension name. Brand name — keep untranslated."
   },
   "appDesc": {
-    "message": "लेआउट कंट्रोल, प्राइवेसी ब्लर और कीबोर्ड शॉर्टकट के साथ WhatsApp Web को शांत और ज़्यादा निजी बनाएँ।",
+    "message": "WhatsApp Web को बनाएँ ज़्यादा सुकून भरा और प्राइवेट: मनचाहा लेआउट, प्राइवेसी ब्लर और कीबोर्ड शॉर्टकट।",
     "description": "Store/extension description. Must stay under 132 characters."
   },
   "settingsTitle": {
@@ -16,7 +16,7 @@
     "description": "Title of the settings page and drawer."
   },
   "aboutTagline": {
-    "message": "WhatsApp Web के लिए एक शांत वर्कस्पेस।",
+    "message": "WhatsApp Web पर सुकून से काम करने की जगह।",
     "description": "Tagline under the extension name in the toolbar popup."
   },
   "extensionStatus": {
@@ -28,7 +28,7 @@
     "description": "Heading when the extension is enabled. 'Refined' is the brand name."
   },
   "pausedTitle": {
-    "message": "Refined रुका हुआ है",
+    "message": "Refined अभी रुका हुआ है",
     "description": "Heading when the extension is disabled."
   },
   "activeHelp": {
@@ -36,7 +36,7 @@
     "description": "Help text when enabled."
   },
   "pausedHelp": {
-    "message": "सेव की गई सेटिंग वापस पाने के लिए इसे चालू करें।",
+    "message": "अपनी सेव की हुई सेटिंग वापस पाने के लिए इसे चालू करें।",
     "description": "Help text when disabled."
   },
   "pauseButton": {
@@ -56,7 +56,7 @@
     "description": "Tooltip on the state dot when disabled."
   },
   "privacySummaryAria": {
-    "message": "प्राइवेसी सारांश",
+    "message": "प्राइवेसी की जानकारी",
     "description": "Accessible label for the privacy details section."
   },
   "dataLabel": {
@@ -72,7 +72,7 @@
     "description": "Label in privacy summary row."
   },
   "accessValue": {
-    "message": "केवल WhatsApp Web",
+    "message": "सिर्फ़ WhatsApp Web",
     "description": "Value in privacy summary row about site access."
   },
   "versionLabel": {
@@ -80,19 +80,19 @@
     "description": "Row label next to the installed version number."
   },
   "detailsAria": {
-    "message": "एक्सटेंशन विवरण",
+    "message": "एक्सटेंशन की जानकारी",
     "description": "Accessible name for the extension-details section."
   },
   "linksAria": {
-    "message": "प्रोजेक्ट लिंक",
+    "message": "प्रोजेक्ट के लिंक",
     "description": "Accessible name for the project links row."
   },
   "reviewLink": {
-    "message": "समीक्षा लिखें",
+    "message": "रिव्यू लिखें",
     "description": "Tooltip and accessible name of the icon-only link to the extension's store reviews."
   },
   "featureRequestLink": {
-    "message": "सुविधा का सुझाव दें",
+    "message": "नया फ़ीचर सुझाएँ",
     "description": "Tooltip and accessible name of the icon-only link that opens a GitHub feature request."
   },
   "githubLink": {
@@ -112,7 +112,7 @@
     "description": "Badge shown when a newer version has been downloaded."
   },
   "updateChecking": {
-    "message": "जाँच जारी…",
+    "message": "जाँच हो रही है…",
     "description": "Badge shown while the update check is in flight."
   },
   "updateVersionReady": {
@@ -130,7 +130,7 @@
     "description": "Update card heading when the new version number is unknown."
   },
   "updateReadyHelp": {
-    "message": "Chrome ने इसे डाउनलोड कर लिया है। रीस्टार्ट करें, फिर खुले WhatsApp टैब रीफ़्रेश करें।",
+    "message": "Chrome ने इसे डाउनलोड कर लिया है। रीस्टार्ट करें, फिर खुले हुए WhatsApp टैब रीफ़्रेश करें।",
     "description": "Update card help text. 'Chrome' is a brand name."
   },
   "aboutFooter": {
@@ -138,7 +138,7 @@
     "description": "Footer hint in the toolbar popup."
   },
   "headerTagline": {
-    "message": "वर्कस्पेस को अपने मुताबिक बनाएँ।",
+    "message": "वर्कस्पेस को अपने हिसाब से ढालें।",
     "description": "Tagline in the settings drawer header."
   },
   "masterToggleTitle": {
@@ -146,7 +146,7 @@
     "description": "Tooltip on the master on/off toggle."
   },
   "tabsAria": {
-    "message": "सेटिंग सेक्शन",
+    "message": "सेटिंग के सेक्शन",
     "description": "Accessible label for the settings tab bar."
   },
   "tabLayout": {
@@ -178,11 +178,11 @@
     "description": "Help text for the chat folders setting."
   },
   "folderLayoutAria": {
-    "message": "चैट फ़ोल्डर लेआउट",
+    "message": "चैट फ़ोल्डर का लेआउट",
     "description": "Accessible label for the folder layout choice."
   },
   "nativeTabs": {
-    "message": "नेटिव टैब",
+    "message": "WhatsApp के टैब",
     "description": "Folder layout option: WhatsApp's own tabs."
   },
   "whatsappSidebar": {
@@ -190,11 +190,11 @@
     "description": "Folder layout option: vertical sidebar."
   },
   "resizablePanel": {
-    "message": "चैट पैनल का साइज़ बदलें",
+    "message": "चैट पैनल का साइज़ बदलना",
     "description": "Setting title."
   },
   "resizablePanelHelp": {
-    "message": "दायाँ किनारा कभी भी ड्रैग करें; हैंडल पर ऐरो की भी चलती हैं",
+    "message": "दायाँ किनारा कभी भी खींचें; हैंडल चुनकर ऐरो की से भी बदल सकते हैं",
     "description": "Help text for the resizable panel setting."
   },
   "panelWidth": {
@@ -212,7 +212,7 @@
     }
   },
   "interfaceOptionsAria": {
-    "message": "इंटरफ़ेस विकल्प",
+    "message": "इंटरफ़ेस के विकल्प",
     "description": "Accessible label for the interface switches list."
   },
   "messagePreviews": {
@@ -224,7 +224,7 @@
     "description": "Help text."
   },
   "hideNotification": {
-    "message": "नोटिफ़िकेशन प्रॉम्प्ट छिपाएँ",
+    "message": "नोटिफ़िकेशन का अनुरोध छिपाएँ",
     "description": "Setting title."
   },
   "hideNotificationHelp": {
@@ -236,7 +236,7 @@
     "description": "Setting title. 'Meta AI' is a product name — keep untranslated."
   },
   "hideMetaAIHelp": {
-    "message": "नेविगेशन से इसका आइकॉन हटाएँ",
+    "message": "नेविगेशन से इसका बटन हटाएँ",
     "description": "Help text."
   },
   "hideChannels": {
@@ -244,7 +244,7 @@
     "description": "Setting title. 'Channels' is WhatsApp's feature — use WhatsApp's official localized term."
   },
   "hideChannelsHelp": {
-    "message": "नेविगेशन से इसका आइकॉन हटाएँ",
+    "message": "नेविगेशन से इसका बटन हटाएँ",
     "description": "Help text."
   },
   "privacyPanelAria": {
@@ -256,11 +256,11 @@
     "description": "Master privacy toggle title; also used as a shortcut row label."
   },
   "privacyModeHelp": {
-    "message": "“शॉर्टकट” टैब में दिखाए गए शॉर्टकट से चालू/बंद करें",
+    "message": "“शॉर्टकट” टैब में दिया आपके सिस्टम का शॉर्टकट इस्तेमाल करें",
     "description": "Help text for the privacy mode toggle."
   },
   "privacyBlurAria": {
-    "message": "ब्लर विकल्प",
+    "message": "ब्लर के विकल्प",
     "description": "Accessible label for the blur switches list."
   },
   "blurPreviews": {
@@ -268,23 +268,23 @@
     "description": "Setting title."
   },
   "blurPreviewsHelp": {
-    "message": "हाल के मैसेज का टेक्स्ट छिपाएँ",
+    "message": "हाल के मैसेज का टेक्स्ट छिपा रहता है",
     "description": "Help text."
   },
   "blurMessages": {
-    "message": "खुले मैसेज ब्लर करें",
+    "message": "खुली चैट के मैसेज ब्लर करें",
     "description": "Setting title."
   },
   "blurMessagesHelp": {
-    "message": "चैट के मैसेज बबल छिपाएँ",
+    "message": "मैसेज बबल छिपे रहते हैं",
     "description": "Help text."
   },
   "blurImages": {
-    "message": "इमेज ब्लर करें",
+    "message": "फ़ोटो और इमेज ब्लर करें",
     "description": "Setting title."
   },
   "blurImagesHelp": {
-    "message": "फ़ोटो, स्टिकर और लिंक थंबनेल; इमोजी और आइकॉन नहीं",
+    "message": "फ़ोटो, स्टिकर और लिंक के थंबनेल; इमोजी और आइकॉन नहीं",
     "description": "Help text."
   },
   "blurVideos": {
@@ -292,7 +292,7 @@
     "description": "Setting title."
   },
   "blurVideosHelp": {
-    "message": "वीडियो वाले हिस्से ढके रहते हैं",
+    "message": "वीडियो धुंधले ही रहते हैं",
     "description": "Help text."
   },
   "blurNames": {
@@ -300,7 +300,7 @@
     "description": "Setting title."
   },
   "blurNamesHelp": {
-    "message": "चैट और बातचीत के नाम",
+    "message": "चैट लिस्ट और खुली चैट में दिखने वाले नाम",
     "description": "Help text."
   },
   "blurAvatars": {
@@ -308,7 +308,7 @@
     "description": "Setting title."
   },
   "blurAvatarsHelp": {
-    "message": "सिर्फ़ प्रोफ़ाइल फ़ोटो; मैसेज में इमोजी दिखते रहते हैं",
+    "message": "सिर्फ़ प्रोफ़ाइल फ़ोटो; टेक्स्ट के बीच के इमोजी दिखते रहेंगे",
     "description": "Help text."
   },
   "revealOnHover": {
@@ -316,11 +316,11 @@
     "description": "Setting title."
   },
   "revealOnHoverHelp": {
-    "message": "सिर्फ़ कर्सर वाले हिस्से को कुछ देर दिखाएँ",
+    "message": "जिस पर कर्सर हो, सिर्फ़ वही कुछ देर के लिए दिखता है",
     "description": "Help text."
   },
   "blurStrength": {
-    "message": "ब्लर की मात्रा",
+    "message": "ब्लर कितना हो",
     "description": "Setting title for the blur slider."
   },
   "shortcutsPanelAria": {
@@ -348,19 +348,19 @@
     "description": "Platform card title on other platforms."
   },
   "platformHelpMac": {
-    "message": "Command (⌘) और Option (⌥) का इस्तेमाल करता है",
+    "message": "इनमें Command (⌘) और Option (⌥) इस्तेमाल होते हैं",
     "description": "Platform card help on macOS. Keep key symbols."
   },
   "platformHelpOther": {
-    "message": "Ctrl और Alt का इस्तेमाल करता है",
+    "message": "इनमें Ctrl और Alt इस्तेमाल होते हैं",
     "description": "Platform card help on non-macOS. Keep key names Ctrl/Alt."
   },
   "refinedShortcuts": {
-    "message": "Refined शॉर्टकट",
+    "message": "Refined के शॉर्टकट",
     "description": "Toggle title for the extension's shortcuts. 'Refined' is the brand name."
   },
   "refinedShortcutsHelp": {
-    "message": "WhatsApp टैब पर फ़ोकस होने पर काम करते हैं",
+    "message": "WhatsApp टैब खुला और ऐक्टिव हो, तभी काम करते हैं",
     "description": "Help text."
   },
   "shortcutListAria": {
@@ -372,7 +372,7 @@
     "description": "Shortcut row title."
   },
   "focusSearchHelp": {
-    "message": "WhatsApp के सर्च बॉक्स में कर्सर ले जाएँ",
+    "message": "सीधे WhatsApp के सर्च बॉक्स पर जाएँ",
     "description": "Help text."
   },
   "newChat": {
@@ -380,7 +380,7 @@
     "description": "Shortcut row title."
   },
   "newChatHelp": {
-    "message": "WhatsApp का अपना “नई चैट” पैनल खोलें",
+    "message": "WhatsApp का “नई चैट” पैनल खोलें",
     "description": "Help text."
   },
   "folderCycle": {
@@ -388,11 +388,11 @@
     "description": "Shortcut row title."
   },
   "folderCycleHelp": {
-    "message": "नेटिव टैब या साइडबार फ़ोल्डर के बीच बारी-बारी से जाएँ",
+    "message": "WhatsApp के अंदर के टैब या साइडबार के फ़ोल्डर एक-एक करके बदलें",
     "description": "Help text."
   },
   "privacyShortcutHelp": {
-    "message": "सुरक्षित कॉन्टेंट को ब्लर करें या दिखाएँ",
+    "message": "छिपाया गया कॉन्टेंट ब्लर करें या दिखाएँ",
     "description": "Help text for the privacy mode shortcut row."
   },
   "refinedSettings": {
@@ -408,7 +408,7 @@
     "description": "Note under the shortcut list. Keep the key name Escape."
   },
   "footerSaved": {
-    "message": "इसी ब्राउज़र में सेव होता है",
+    "message": "सेटिंग इसी ब्राउज़र में सेव होती हैं",
     "description": "Footer note about where settings are stored."
   },
   "resetDefaults": {
@@ -416,11 +416,11 @@
     "description": "Button that restores default settings."
   },
   "resetDefaultsHelp": {
-    "message": "Refined के सभी विकल्प वापस डिफ़ॉल्ट पर ले आएँ",
+    "message": "Refined के सभी विकल्प पहले जैसे कर दें",
     "description": "Help text under the reset-defaults row."
   },
   "resetAction": {
-    "message": "रीसेट",
+    "message": "रीसेट करें",
     "description": "Short label on the button that performs the reset."
   },
   "resetConfirmTitle": {
@@ -428,7 +428,7 @@
     "description": "Heading of the confirmation dialog shown before resetting."
   },
   "resetConfirmBody": {
-    "message": "Refined के सभी विकल्प डिफ़ॉल्ट पर लौट आएँगे। आपका WhatsApp अकाउंट, चैट और मैसेज वैसे ही रहेंगे।",
+    "message": "Refined के सभी विकल्प डिफ़ॉल्ट पर लौट आएँगे। आपके WhatsApp अकाउंट, चैट और मैसेज पर कोई असर नहीं पड़ेगा।",
     "description": "Body text of the reset confirmation dialog."
   },
   "cancel": {
@@ -440,7 +440,7 @@
     "description": "Setting title for the manual language picker."
   },
   "languageHelp": {
-    "message": "जब तक आप कोई भाषा न चुनें, ब्राउज़र की भाषा लागू रहती है",
+    "message": "कोई भाषा न चुनने पर ब्राउज़र की भाषा इस्तेमाल होती है",
     "description": "Help text for the language picker."
   },
   "languageAuto": {
@@ -448,15 +448,15 @@
     "description": "First picker option: follow the browser's UI language."
   },
   "navFoldersAria": {
-    "message": "WhatsApp चैट फ़ोल्डर",
+    "message": "WhatsApp के चैट फ़ोल्डर",
     "description": "Accessible label for the injected folder sidebar."
   },
   "toolsAria": {
-    "message": "Refined WhatsApp™ Web टूल",
+    "message": "Refined WhatsApp™ Web के टूल",
     "description": "Accessible label for the injected action buttons. Brand name — keep untranslated."
   },
   "togglePrivacyAria": {
-    "message": "प्राइवेसी मोड चालू/बंद करें",
+    "message": "प्राइवेसी मोड चालू या बंद करें",
     "description": "Label/tooltip for the privacy button in WhatsApp's sidebar."
   },
   "privacyLabel": {
@@ -476,7 +476,7 @@
     "description": "Label for the drawer close button."
   },
   "resizePanelAria": {
-    "message": "चैट पैनल की चौड़ाई बदलें",
+    "message": "चैट पैनल का साइज़ बदलें",
     "description": "Accessible label for the drag handle that resizes the chat panel."
   },
   "openListsMenu": {
@@ -484,11 +484,11 @@
     "description": "Accessible label for the folder overflow/action button."
   },
   "listsLabel": {
-    "message": "सूचियाँ",
+    "message": "लिस्ट",
     "description": "Rail label for the folder overflow button that opens WhatsApp's lists."
   },
   "folderUnread": {
-    "message": "$FOLDER$, $COUNT$ बिना पढ़ी चैट",
+    "message": "$FOLDER$, बिना पढ़ी चैट: $COUNT$",
     "description": "Accessible label for a folder with unread chats. Keep both placeholders.",
     "placeholders": {
       "folder": {
@@ -511,7 +511,7 @@
     }
   },
   "reviewAsk": {
-    "message": "Refined पसंद आ रहा है? अगर आपने अभी तक नहीं किया है, तो Chrome Web Store पर एक छोटी समीक्षा दूसरों को इसे ढूँढने में मदद करती है।"
+    "message": "Refined पसंद आ रहा है? अगर आपने अब तक रिव्यू नहीं दिया है, तो Chrome Web Store पर एक छोटा-सा रिव्यू लिखें। इससे दूसरों को भी इसे ढूँढने में मदद मिलेगी।"
   },
   "reviewNotNow": {
     "message": "अभी नहीं"
@@ -520,16 +520,16 @@
     "message": "बंद करें"
   },
   "whatsNew_1_3_1": {
-    "message": "WhatsApp के नए अपडेट के बाद फ़ोल्डर साइडबार फिर से काम करता है।\nWhatsApp अपनी फ़िल्टर पट्टी का नाम बदल दे, तब भी फ़ोल्डर मिल जाते हैं।"
+    "message": "WhatsApp के ताज़ा अपडेट के बाद फ़ोल्डर वाला साइडबार फिर से काम करने लगा है।\nअब WhatsApp अपने फ़िल्टर बार का नाम बदल दे, तब भी फ़ोल्डर मिल जाते हैं।"
   },
   "whatsNew_1_3_2": {
-    "message": "Windows और Linux पर प्राइवेसी मोड अब Alt+Shift+P है और Refined सेटिंग्स Alt+Shift+Comma।\nWhatsApp के अपने Ctrl+Alt+P (प्रोफ़ाइल) और Ctrl+Alt+Comma (सेटिंग्स) फिर से काम करते हैं।"
+    "message": "Windows और Linux पर प्राइवेसी मोड का शॉर्टकट अब Alt+Shift+P है और Refined सेटिंग का Alt+Shift+Comma।\nWhatsApp के अपने शॉर्टकट Ctrl+Alt+P (प्रोफ़ाइल) और Ctrl+Alt+Comma (सेटिंग) फिर से काम कर रहे हैं।"
   },
   "unpinChat": {
     "message": "अनपिन करें"
   },
   "pinnedChatAria": {
-    "message": "$NAME$, पिन की गई",
+    "message": "$NAME$, पिन की हुई",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -541,7 +541,7 @@
     "message": "हटाएँ"
   },
   "mentionAria": {
-    "message": "$NAME$, ने आपका ज़िक्र किया",
+    "message": "$NAME$, आपको मेंशन किया गया",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -559,7 +559,7 @@
     "message": "याद दिलाएँ"
   },
   "reminderDueAria": {
-    "message": "$NAME$, रिमाइंडर का समय",
+    "message": "$NAME$, रिमाइंडर का समय हो गया",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -568,7 +568,7 @@
     }
   },
   "reminderAria": {
-    "message": "$NAME$, रिमाइंडर $TIME$ पर",
+    "message": "$NAME$, रिमाइंडर: $TIME$",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -581,28 +581,28 @@
     }
   },
   "shelfPinned": {
-    "message": "पिन की गई"
+    "message": "पिन की हुई"
   },
   "shelfSnoozed": {
-    "message": "स्थगित"
+    "message": "स्नूज़ की हुई"
   },
   "shelfMentions": {
-    "message": "ज़िक्र"
+    "message": "मेंशन"
   },
   "mentionsScanning": {
-    "message": "स्कैन हो रहा है…"
+    "message": "खोजा जा रहा है…"
   },
   "mentionsScan": {
-    "message": "सभी चैट स्कैन करें"
+    "message": "सभी चैट में खोजें"
   },
   "chatNotFound": {
-    "message": "यह चैट नहीं मिली। शायद इसका नाम बदल गया है।"
+    "message": "यह चैट नहीं मिली। हो सकता है इसका नाम बदल गया हो।"
   },
   "remindTomorrow": {
     "message": "कल"
   },
   "remindCustom": {
-    "message": "कस्टम…"
+    "message": "समय चुनें…"
   },
   "reminderSet": {
     "message": "सेट करें"
@@ -617,10 +617,10 @@
     "message": "चैट"
   },
   "paletteActions": {
-    "message": "कार्रवाइयाँ"
+    "message": "ऐक्शन"
   },
   "paletteNextUnread": {
-    "message": "अगली अपठित चैट खोलें"
+    "message": "अगली बिना पढ़ी चैट खोलें"
   },
   "paletteUnpinOpen": {
     "message": "इस चैट को अनपिन करें"
@@ -638,13 +638,13 @@
     "message": "प्राइवेसी मोड चालू करें"
   },
   "paletteMentions": {
-    "message": "जिन चैट में मेरा ज़िक्र है, दिखाएँ"
+    "message": "वे चैट दिखाएँ जिनमें मुझे मेंशन किया गया"
   },
   "paletteSettings": {
-    "message": "Refined सेटिंग्स खोलें"
+    "message": "Refined सेटिंग खोलें"
   },
   "paletteWhatsAppSearch": {
-    "message": "WhatsApp खोज खोलें"
+    "message": "WhatsApp सर्च खोलें"
   },
   "paletteSearchFor": {
     "message": "WhatsApp में “$QUERY$” खोजें",
@@ -656,7 +656,7 @@
     }
   },
   "paletteEmpty": {
-    "message": "कोई मिलान नहीं"
+    "message": "कुछ नहीं मिला"
   },
   "paletteTitle": {
     "message": "Refined कमांड पैलेट"
@@ -671,59 +671,59 @@
     "message": "चैट टूल"
   },
   "pinsSetting": {
-    "message": "असीमित पिन"
+    "message": "जितनी चाहें उतनी चैट पिन करें"
   },
   "pinsSettingHelp": {
-    "message": "किसी भी चैट को उसकी पंक्ति से पिन करें और खींचकर क्रम बदलें"
+    "message": "लिस्ट में किसी भी चैट को पिन करें और खींचकर क्रम बदलें"
   },
   "remindersSetting": {
-    "message": "चैट रिमाइंडर"
+    "message": "चैट के रिमाइंडर"
   },
   "remindersSettingHelp": {
-    "message": "चैट को स्थगित करें और समय होने पर वापस पाएँ"
+    "message": "चैट को स्नूज़ करें, समय होने पर वह फिर सामने आ जाएगी"
   },
   "reminderNotificationsSetting": {
-    "message": "रिमाइंडर सूचनाएँ"
+    "message": "रिमाइंडर के नोटिफ़िकेशन"
   },
   "reminderNotificationsHelp": {
-    "message": "WhatsApp बंद होने पर भी सूचना दें"
+    "message": "WhatsApp बंद हो, तब भी सूचित करें"
   },
   "paletteSetting": {
     "message": "कमांड पैलेट"
   },
   "mentionsSetting": {
-    "message": "ज़िक्र सारांश"
+    "message": "सारे मेंशन एक जगह"
   },
   "mentionsSettingHelp": {
-    "message": "जिन चैट में आपको @ज़िक्र किया गया, उन्हें इकट्ठा करें"
+    "message": "वे चैट इकट्ठा करें जिनमें आपको @मेंशन किया गया है"
   },
   "reminderNotificationTitle": {
     "message": "रिमाइंडर"
   },
   "whatsNew_1_4_0": {
-    "message": "चैट सूची के ऊपर जितनी चाहें उतनी चैट पिन करें और खींचकर किसी भी क्रम में रखें।\n“याद दिलाएँ” चैट को स्थगित करता है; समय होने पर वह स्थगित सूची में लौट आती है।\nCmd/Ctrl+K Refined का कमांड पैलेट खोलता है; WhatsApp की अपनी खोज के लिए Shift जोड़ें।\nजिन चैट में आपका @ज़िक्र है, वे “ज़िक्र” में इकट्ठा होती हैं।\nWhatsApp Business लेबल फ़ोल्डर रेल में अपने रंगों में दिखते हैं।"
+    "message": "चैट लिस्ट के ऊपर जितनी चाहें उतनी चैट पिन करें और खींचकर अपनी पसंद के क्रम में लगाएँ।\n“याद दिलाएँ” से चैट स्नूज़ हो जाती है; समय होने पर वह “स्नूज़ की हुई” लिस्ट में लौट आती है।\nCmd/Ctrl+K से Refined का कमांड पैलेट खुलता है; साथ में Shift दबाने पर WhatsApp का अपना सर्च।\nजिन चैट में आपको @मेंशन किया गया है, वे “मेंशन” में एक साथ मिलेंगी।\nWhatsApp Business के लेबल फ़ोल्डर बार में अपने-अपने रंगों में दिखते हैं।"
   },
   "mentionsEmpty": {
-    "message": "कोई अपठित ज़िक्र नहीं"
+    "message": "कोई बिना पढ़ा मेंशन नहीं"
   },
   "reminderOpenChat": {
     "message": "चैट खोलें",
     "description": "Button on a due-reminder alert (system notification and in-page card) that opens the chat."
   },
   "reminderSnooze1h": {
-    "message": "1 घंटे के लिए स्थगित करें",
+    "message": "1 घंटा स्नूज़ करें",
     "description": "Button on a due-reminder alert that pushes the reminder back by one hour."
   },
   "testNotificationBody": {
-    "message": "Refined की सूचनाएँ काम कर रही हैं।",
+    "message": "Refined के नोटिफ़िकेशन काम कर रहे हैं।",
     "description": "Body of the test notification sent from settings."
   },
   "testNotification": {
-    "message": "सूचनाओं का परीक्षण",
+    "message": "नोटिफ़िकेशन टेस्ट करें",
     "description": "Settings row title for sending a test notification."
   },
   "testNotificationHelp": {
-    "message": "अभी एक भेजकर जाँचें कि अलर्ट आपकी स्क्रीन तक पहुँचते हैं",
+    "message": "अभी एक भेजकर देखें कि नोटिफ़िकेशन आपकी स्क्रीन पर आता है या नहीं",
     "description": "Help text under the test-notification row."
   },
   "testNotificationAction": {
@@ -735,31 +735,31 @@
     "description": "Status while the test notification is being sent."
   },
   "testNotificationSent": {
-    "message": "भेज दिया गया।",
+    "message": "भेज दिया।",
     "description": "Status after the test notification was sent; followed by a hint on where to allow notifications."
   },
   "testNotificationHintMac": {
-    "message": "कुछ नहीं दिखा? सिस्टम सेटिंग → सूचनाएँ खोलें, अपना ब्राउज़र चुनें और सूचनाओं की अनुमति चालू करें।",
+    "message": "कुछ नहीं दिखा? सिस्टम सेटिंग → नोटिफ़िकेशन खोलें, अपना ब्राउज़र चुनें और नोटिफ़िकेशन की अनुमति चालू करें।",
     "description": "macOS hint when a sent test notification did not appear."
   },
   "testNotificationHintWindows": {
-    "message": "कुछ नहीं दिखा? सेटिंग → सिस्टम → सूचनाएँ खोलें और अपने ब्राउज़र के लिए इन्हें चालू करें।",
+    "message": "कुछ नहीं दिखा? सेटिंग → सिस्टम → नोटिफ़िकेशन खोलें और अपने ब्राउज़र के लिए इन्हें चालू करें।",
     "description": "Windows hint when a sent test notification did not appear."
   },
   "testNotificationHintOther": {
-    "message": "कुछ नहीं दिखा? सिस्टम सेटिंग में अपने ब्राउज़र की सूचनाओं की अनुमति दें।",
+    "message": "कुछ नहीं दिखा? सिस्टम सेटिंग में अपने ब्राउज़र को नोटिफ़िकेशन की अनुमति दें।",
     "description": "Hint on other systems when a sent test notification did not appear."
   },
   "testNotificationChrome": {
-    "message": "आपका ब्राउज़र Refined की सूचनाएँ रोक रहा है। उसकी सूचना सेटिंग में इन्हें अनुमति दें।",
+    "message": "आपका ब्राउज़र Refined के नोटिफ़िकेशन रोक रहा है। ब्राउज़र की नोटिफ़िकेशन सेटिंग में जाकर इन्हें अनुमति दें।",
     "description": "Error when the browser itself denies notifications to the extension."
   },
   "testNotificationPermission": {
-    "message": "पहले रिमाइंडर सूचनाएँ चालू करें।",
+    "message": "पहले “रिमाइंडर के नोटिफ़िकेशन” चालू करें।",
     "description": "Error when the notification permission is not granted."
   },
   "testNotificationFailed": {
-    "message": "सूचना नहीं भेजी जा सकी। ब्राउज़र रीस्टार्ट करके दोबारा कोशिश करें।",
+    "message": "नोटिफ़िकेशन नहीं भेजा जा सका। ब्राउज़र रीस्टार्ट करके फिर कोशिश करें।",
     "description": "Generic error for the test notification."
   },
   "presetsSetting": {
@@ -767,7 +767,7 @@
     "description": "Settings block title: the times offered by the Remind me menu."
   },
   "presetsSettingHelp": {
-    "message": "‘याद दिलाएँ’ मेनू में अधिकतम 5 दिखते हैं। जगह बनाने के लिए एक हटाएँ।",
+    "message": "“याद दिलाएँ” मेन्यू में ज़्यादा से ज़्यादा 5 समय दिखते हैं। नया जोड़ने के लिए कोई एक हटाएँ।",
     "description": "Help text for the reminder-times block."
   },
   "presetAmountAria": {
@@ -775,7 +775,7 @@
     "description": "Accessible name of the number field for a new reminder time."
   },
   "presetUnitAria": {
-    "message": "इकाई",
+    "message": "यूनिट",
     "description": "Accessible name of the unit picker for a new reminder time."
   },
   "presetMinutes": {
@@ -791,11 +791,11 @@
     "description": "Unit option for a new reminder time."
   },
   "presetWeeks": {
-    "message": "सप्ताह",
+    "message": "हफ़्ते",
     "description": "Unit option for a new reminder time."
   },
   "presetTomorrow": {
-    "message": "कल 9:00",
+    "message": "कल सुबह 9:00",
     "description": "Option for a reminder time of 09:00 the next day."
   },
   "presetAdd": {
@@ -803,11 +803,11 @@
     "description": "Button that adds a reminder time."
   },
   "presetsEmpty": {
-    "message": "सिर्फ़ कस्टम तारीख़ और समय",
+    "message": "सिर्फ़ अपनी चुनी तारीख़ और समय",
     "description": "Shown when every preset was removed; the menu then offers only the date picker."
   },
   "presetsFull": {
-    "message": "5 हो गए। दूसरा जोड़ने के लिए एक हटाएँ।",
+    "message": "5 समय हो गए। नया जोड़ने के लिए कोई एक हटाएँ।",
     "description": "Shown when five reminder times are saved."
   },
   "presetsInvalid": {
@@ -815,11 +815,11 @@
     "description": "Shown for an out-of-range reminder time."
   },
   "presetsDuplicate": {
-    "message": "यह समय सूची में पहले से है।",
+    "message": "यह समय लिस्ट में पहले से है।",
     "description": "Shown when adding a reminder time that exists."
   },
   "paletteShortcutHelp": {
-    "message": "चैट, फ़ोल्डर और एक्शन खोजें",
+    "message": "चैट, फ़ोल्डर और ऐक्शन खोजें",
     "description": "Help text for the command palette shortcut row."
   },
   "whatsappSearchShortcut": {
@@ -831,7 +831,7 @@
     "description": "Help text: WhatsApp's search shortcut now needs Shift."
   },
   "releaseNotes": {
-    "message": "रिलीज़ नोट्स",
+    "message": "हर वर्शन में नया क्या है",
     "description": "Settings row and dialog title listing what changed in each version."
   },
   "releaseNotesAction": {
@@ -839,7 +839,7 @@
     "description": "Button that opens the release notes."
   },
   "releaseNotesInstalled": {
-    "message": "इंस्टॉल है",
+    "message": "इंस्टॉल किया हुआ",
     "description": "Tag next to the installed version in the release notes."
   },
   "restoreSettings": {
@@ -851,7 +851,7 @@
     "description": "Button that restores the settings saved before the last reset."
   },
   "resetBackupNote": {
-    "message": "आपकी मौजूदा सेटिंग सुरक्षित रखी जाती हैं, इसलिए एक क्लिक में उन्हें वापस ला सकते हैं।",
+    "message": "आपकी मौजूदा सेटिंग सेव रहेंगी, ताकि आप उन्हें एक क्लिक में वापस ला सकें।",
     "description": "Line in the reset confirmation dialog."
   },
   "presetRemoveAria": {
@@ -865,7 +865,7 @@
     }
   },
   "releaseNotesHelp": {
-    "message": "वर्ज़न $VERSION$ · हर अपडेट में क्या बदला",
+    "message": "वर्शन $VERSION$ · हर अपडेट में क्या बदला",
     "description": "Help text under the release notes row.",
     "placeholders": {
       "version": {
@@ -875,7 +875,7 @@
     }
   },
   "restoreHelp": {
-    "message": "$WHEN$ को रीसेट से पहले सहेजा गया",
+    "message": "$WHEN$ के रीसेट से पहले सेव की गई",
     "description": "Help text under the restore row with the date of the reset.",
     "placeholders": {
       "when": {
@@ -885,16 +885,39 @@
     }
   },
   "whatsNew_1_5_0": {
-    "message": "‘याद दिलाएँ’ के समय अब आप तय करते हैं: सेटिंग में 3 मिनट या 3 दिन जैसे समय जोड़ें, अधिकतम पाँच।\nसमय आने पर रिमाइंडर WhatsApp में कार्ड दिखाता है, और सिस्टम सूचनाएँ ‘चैट खोलें’ और ‘स्थगित करें’ बटन के साथ स्क्रीन पर बनी रहती हैं।\nसेटिंग से टेस्ट सूचना भेजकर जाँचें कि अलर्ट आप तक पहुँचते हैं।\nकमांड पैलेट अब शॉर्टकट में है; उसकी कुंजियाँ वहीं दी गई हैं।\nहर वर्ज़न के रिलीज़ नोट्स सेटिंग में मिलेंगे।\nरीसेट आपकी सेटिंग का बैकअप रखता है, ताकि आप एक क्लिक में उन्हें वापस ला सकें।",
+    "message": "“याद दिलाएँ” के समय अब आप ख़ुद तय करें: सेटिंग में 3 मिनट या 3 दिन जैसे समय जोड़ें, ज़्यादा से ज़्यादा पाँच।\nरिमाइंडर का समय होने पर अब WhatsApp में एक कार्ड दिखता है, और सिस्टम नोटिफ़िकेशन “चैट खोलें” और “स्नूज़ करें” बटन के साथ स्क्रीन पर बना रहता है।\nसेटिंग से टेस्ट नोटिफ़िकेशन भेजकर देखें कि नोटिफ़िकेशन आप तक पहुँचते हैं या नहीं।\nकमांड पैलेट अब “शॉर्टकट” में है; उसे खोलने की कीज़ भी वहीं दी गई हैं।\nहर वर्शन में हुए बदलावों की जानकारी “सेटिंग” में मिलेगी।\nरीसेट करने पर आपकी सेटिंग का बैकअप रखा जाता है, ताकि आप उन्हें एक क्लिक में वापस ला सकें।",
     "description": "Release notes for 1.5.0, one note per line."
   },
   "whatsNew_1_5_1": {
-    "message": "संदेश खोजें खुला होने पर पिन की गई, स्थगित और ज़िक्र सूचियाँ अब नहीं झिलमिलातीं।"
+    "message": "“मैसेज खोजें” खुला होने पर “पिन की हुई”, “स्नूज़ की हुई” और “मेंशन” लिस्ट अब टिमटिमाती नहीं हैं।"
   },
   "whatsNew_1_5_2": {
-    "message": "संपर्क या ग्रुप का नाम बदलने पर भी पिन की गई और स्थगित चैट जुड़ी रहती हैं।\nपिन की गई या स्थगित चैट अब तुरंत खुलती है और WhatsApp की खोज पल भर के लिए नहीं दिखती।"
+    "message": "कॉन्टैक्ट या ग्रुप का नाम बदलने पर भी पिन और स्नूज़ की हुई चैट उससे जुड़ी रहती हैं।\nपिन या स्नूज़ की हुई चैट तुरंत खुलती है और WhatsApp का सर्च अब बीच में नहीं झलकता।"
   },
   "whatsNew_1_5_3": {
-    "message": "WhatsApp लोड होते समय पिन की गई और स्थगित चैट अब पल भर के लिए फ़ोन नंबर नहीं दिखातीं।"
+    "message": "WhatsApp लोड होते समय पिन और स्नूज़ की हुई चैट की जगह अब पल भर के लिए फ़ोन नंबर नहीं दिखता।"
+  },
+  "hideStatusViews": {
+    "message": "स्टेटस प्राइवेट तरीके से देखें",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "यहाँ खोले गए स्टेटस तब तक बिना देखे हुए रहते हैं, लगाने वाले के लिए भी और आपके लिए भी, जब तक आप उन्हें फ़ोन पर न खोलें। जवाब और लाइक फिर भी दिखेंगे",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "आपका स्टेटस देखना छिपा नहीं है",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "WhatsApp में हुए बदलाव की वजह से Refined अभी इसे छिपा नहीं सकता। लोगों को पता चलेगा कि आपने उनका स्टेटस देखा है।",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "प्राइवेट तरीके से देख रहे हैं",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "अब आप किसी का स्टेटस देखेंगे, तो उन्हें पता नहीं चलेगा। अगर आप चाहते हैं कि उन्हें पता चले, तो Refined सेटिंग के “प्राइवेसी” टैब में “स्टेटस प्राइवेट तरीके से देखें” बंद करें। जवाब और लाइक फिर भी दिखेंगे।\nRefined की हिंदी को नए सिरे से लिखा गया है, ताकि वह ज़्यादा सहज लगे।"
   }
 }

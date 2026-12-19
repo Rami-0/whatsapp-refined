@@ -8,7 +8,7 @@
     "description": "Short extension name. Brand name — keep untranslated."
   },
   "appDesc": {
-    "message": "Buat WhatsApp Web lebih tenang dan privat: atur tata letak, buramkan isi layar, dan pakai pintasan keyboard.",
+    "message": "Jadikan WhatsApp Web lebih tenang dan privat dengan pengaturan tata letak, efek buram, dan pintasan keyboard.",
     "description": "Store/extension description. Must stay under 132 characters."
   },
   "settingsTitle": {
@@ -16,7 +16,7 @@
     "description": "Title of the settings page and drawer."
   },
   "aboutTagline": {
-    "message": "Ruang kerja yang lebih tenang untuk WhatsApp Web.",
+    "message": "Ruang kerja yang lebih tenang di WhatsApp Web.",
     "description": "Tagline under the extension name in the toolbar popup."
   },
   "extensionStatus": {
@@ -32,11 +32,11 @@
     "description": "Heading when the extension is disabled."
   },
   "activeHelp": {
-    "message": "Preferensi tata letak dan privasi Anda diterapkan.",
+    "message": "Preferensi tata letak dan privasi Anda sudah diterapkan.",
     "description": "Help text when enabled."
   },
   "pausedHelp": {
-    "message": "Aktifkan untuk memulihkan preferensi antarmuka yang tersimpan.",
+    "message": "Aktifkan untuk kembali memakai preferensi antarmuka yang tersimpan.",
     "description": "Help text when disabled."
   },
   "pauseButton": {
@@ -104,7 +104,7 @@
     "description": "Button that restarts the extension to apply a downloaded update."
   },
   "updateUpToDate": {
-    "message": "Terbaru",
+    "message": "Versi terbaru",
     "description": "Badge shown when the installed version is current."
   },
   "updateReady": {
@@ -126,19 +126,19 @@
     }
   },
   "updateGenericReady": {
-    "message": "Pembaruan sudah siap",
+    "message": "Ada pembaruan yang siap dipasang",
     "description": "Update card heading when the new version number is unknown."
   },
   "updateReadyHelp": {
-    "message": "Chrome sudah mengunduhnya. Mulai ulang, lalu muat ulang tab WhatsApp yang terbuka.",
+    "message": "Chrome sudah mengunduh pembaruan. Mulai ulang, lalu muat ulang tab WhatsApp yang terbuka.",
     "description": "Update card help text. 'Chrome' is a brand name."
   },
   "aboutFooter": {
-    "message": "Buka Refined dari tombol “Pengaturan” di bilah sisi WhatsApp.",
+    "message": "Buka Refined lewat tombol “Pengaturan” di bilah samping WhatsApp.",
     "description": "Footer hint in the toolbar popup."
   },
   "headerTagline": {
-    "message": "Jadikan ruang kerja terasa milik Anda.",
+    "message": "Sesuaikan ruang kerja dengan gaya Anda.",
     "description": "Tagline in the settings drawer header."
   },
   "masterToggleTitle": {
@@ -174,7 +174,7 @@
     "description": "Setting group title."
   },
   "chatFoldersHelp": {
-    "message": "Pertahankan tab WhatsApp atau pindahkan ke bilah sisi",
+    "message": "Biarkan tab WhatsApp di tempatnya atau pindahkan ke bilah samping",
     "description": "Help text for the chat folders setting."
   },
   "folderLayoutAria": {
@@ -186,15 +186,15 @@
     "description": "Folder layout option: WhatsApp's own tabs."
   },
   "whatsappSidebar": {
-    "message": "Bilah sisi WhatsApp",
+    "message": "Bilah samping WhatsApp",
     "description": "Folder layout option: vertical sidebar."
   },
   "resizablePanel": {
-    "message": "Panel chat bisa diubah ukurannya",
+    "message": "Ubah ukuran panel chat",
     "description": "Setting title."
   },
   "resizablePanelHelp": {
-    "message": "Seret tepi kanannya kapan saja; tombol panah berfungsi pada pegangannya",
+    "message": "Seret tepi kanannya kapan saja, atau pilih pegangannya lalu tekan tombol panah",
     "description": "Help text for the resizable panel setting."
   },
   "panelWidth": {
@@ -224,11 +224,11 @@
     "description": "Help text."
   },
   "hideNotification": {
-    "message": "Sembunyikan permintaan notifikasi",
+    "message": "Sembunyikan ajakan notifikasi",
     "description": "Setting title."
   },
   "hideNotificationHelp": {
-    "message": "Hapus banner “aktifkan notifikasi”",
+    "message": "Hilangkan banner “aktifkan notifikasi”",
     "description": "Help text."
   },
   "hideMetaAI": {
@@ -236,7 +236,7 @@
     "description": "Setting title. 'Meta AI' is a product name — keep untranslated."
   },
   "hideMetaAIHelp": {
-    "message": "Hapus tombolnya dari navigasi",
+    "message": "Hilangkan tombolnya dari navigasi",
     "description": "Help text."
   },
   "hideChannels": {
@@ -244,7 +244,7 @@
     "description": "Setting title. 'Channels' is WhatsApp's feature — use WhatsApp's official localized term."
   },
   "hideChannelsHelp": {
-    "message": "Hapus tombolnya dari navigasi",
+    "message": "Hilangkan tombolnya dari navigasi",
     "description": "Help text."
   },
   "privacyPanelAria": {
@@ -256,7 +256,7 @@
     "description": "Master privacy toggle title; also used as a shortcut row label."
   },
   "privacyModeHelp": {
-    "message": "Gunakan pintasan untuk sistem Anda, tercantum di tab “Pintasan”",
+    "message": "Gunakan pintasan untuk sistem Anda, lihat di tab “Pintasan”",
     "description": "Help text for the privacy mode toggle."
   },
   "privacyBlurAria": {
@@ -268,15 +268,15 @@
     "description": "Setting title."
   },
   "blurPreviewsHelp": {
-    "message": "Lindungi teks pesan terbaru",
+    "message": "Samarkan teks pesan terbaru",
     "description": "Help text."
   },
   "blurMessages": {
-    "message": "Buramkan pesan yang dibuka",
+    "message": "Buramkan chat yang terbuka",
     "description": "Setting title."
   },
   "blurMessagesHelp": {
-    "message": "Sembunyikan gelembung percakapan",
+    "message": "Samarkan gelembung pesan",
     "description": "Help text."
   },
   "blurImages": {
@@ -284,7 +284,7 @@
     "description": "Setting title."
   },
   "blurImagesHelp": {
-    "message": "Foto, stiker, dan thumbnail tautan; bukan emoji atau ikon",
+    "message": "Foto, stiker, dan gambar pratinjau tautan; emoji dan ikon tidak ikut",
     "description": "Help text."
   },
   "blurVideos": {
@@ -292,7 +292,7 @@
     "description": "Setting title."
   },
   "blurVideosHelp": {
-    "message": "Area video tetap buram",
+    "message": "Video tetap tampak buram",
     "description": "Help text."
   },
   "blurNames": {
@@ -300,7 +300,7 @@
     "description": "Setting title."
   },
   "blurNamesHelp": {
-    "message": "Nama chat dan judul percakapan",
+    "message": "Nama di daftar chat dan di bagian atas chat",
     "description": "Help text."
   },
   "blurAvatars": {
@@ -312,11 +312,11 @@
     "description": "Help text."
   },
   "revealOnHover": {
-    "message": "Tampilkan saat kursor diarahkan",
+    "message": "Tampilkan saat disorot kursor",
     "description": "Setting title."
   },
   "revealOnHoverHelp": {
-    "message": "Tampilkan sementara hanya bagian yang ditunjuk kursor",
+    "message": "Hanya bagian yang Anda tunjuk yang terlihat sementara",
     "description": "Help text."
   },
   "blurStrength": {
@@ -360,7 +360,7 @@
     "description": "Toggle title for the extension's shortcuts. 'Refined' is the brand name."
   },
   "refinedShortcutsHelp": {
-    "message": "Berlaku selama tab WhatsApp sedang aktif",
+    "message": "Berfungsi saat tab WhatsApp sedang aktif",
     "description": "Help text."
   },
   "shortcutListAria": {
@@ -368,11 +368,11 @@
     "description": "Accessible label for the shortcut list."
   },
   "focusSearch": {
-    "message": "Buka kolom pencarian",
+    "message": "Ke kolom pencarian",
     "description": "Shortcut row title."
   },
   "focusSearchHelp": {
-    "message": "Pindah ke kolom pencarian WhatsApp",
+    "message": "Langsung ke pencarian WhatsApp",
     "description": "Help text."
   },
   "newChat": {
@@ -388,11 +388,11 @@
     "description": "Shortcut row title."
   },
   "folderCycleHelp": {
-    "message": "Berpindah antar tab bawaan atau folder bilah sisi",
+    "message": "Berpindah antartab bawaan atau antarfolder di bilah samping",
     "description": "Help text."
   },
   "privacyShortcutHelp": {
-    "message": "Buramkan atau tampilkan konten yang dilindungi",
+    "message": "Buramkan atau tampilkan konten yang disamarkan",
     "description": "Help text for the privacy mode shortcut row."
   },
   "refinedSettings": {
@@ -408,15 +408,15 @@
     "description": "Note under the shortcut list. Keep the key name Escape."
   },
   "footerSaved": {
-    "message": "Disimpan secara lokal di browser ini",
+    "message": "Tersimpan hanya di browser ini",
     "description": "Footer note about where settings are stored."
   },
   "resetDefaults": {
-    "message": "Setel ulang ke bawaan",
+    "message": "Kembalikan ke setelan awal",
     "description": "Button that restores default settings."
   },
   "resetDefaultsHelp": {
-    "message": "Kembalikan semua opsi Refined ke keadaan awal",
+    "message": "Kembalikan semua opsi Refined seperti semula",
     "description": "Help text under the reset-defaults row."
   },
   "resetAction": {
@@ -428,7 +428,7 @@
     "description": "Heading of the confirmation dialog shown before resetting."
   },
   "resetConfirmBody": {
-    "message": "Semua opsi Refined kembali ke nilai bawaan. Akun WhatsApp, chat, dan pesan Anda tidak terpengaruh.",
+    "message": "Semua opsi Refined akan kembali ke setelan awal. Akun WhatsApp, chat, dan pesan Anda tidak akan berubah.",
     "description": "Body text of the reset confirmation dialog."
   },
   "cancel": {
@@ -440,7 +440,7 @@
     "description": "Setting title for the manual language picker."
   },
   "languageHelp": {
-    "message": "Mengikuti bahasa browser kecuali Anda memilih sendiri",
+    "message": "Mengikuti bahasa browser, kecuali Anda memilih bahasa lain",
     "description": "Help text for the language picker."
   },
   "languageAuto": {
@@ -456,7 +456,7 @@
     "description": "Accessible label for the injected action buttons. Brand name — keep untranslated."
   },
   "togglePrivacyAria": {
-    "message": "Alihkan mode privasi",
+    "message": "Aktifkan atau nonaktifkan mode privasi",
     "description": "Label/tooltip for the privacy button in WhatsApp's sidebar."
   },
   "privacyLabel": {
@@ -511,7 +511,7 @@
     }
   },
   "reviewAsk": {
-    "message": "Suka Refined? Jika belum, ulasan singkat di Chrome Web Store membantu orang lain menemukannya."
+    "message": "Suka dengan Refined? Kalau belum sempat memberi ulasan, ulasan singkat di Chrome Web Store akan membantu orang lain menemukannya."
   },
   "reviewNotNow": {
     "message": "Nanti saja"
@@ -520,10 +520,10 @@
     "message": "Tutup"
   },
   "whatsNew_1_3_1": {
-    "message": "Bilah samping folder kembali berfungsi setelah pembaruan WhatsApp terbaru.\nFolder kini tetap terdeteksi walau WhatsApp mengganti nama bilah filternya."
+    "message": "Bilah samping folder kembali berfungsi setelah pembaruan terbaru WhatsApp.\nFolder kini tetap ditemukan meski WhatsApp mengganti nama bilah filternya."
   },
   "whatsNew_1_3_2": {
-    "message": "Di Windows dan Linux, mode privasi kini Alt+Shift+P dan pengaturan Refined Alt+Shift+Koma.\nPintasan WhatsApp Ctrl+Alt+P (Profil) dan Ctrl+Alt+Koma (Setelan) berfungsi lagi."
+    "message": "Di Windows dan Linux, pintasan mode privasi kini Alt+Shift+P dan pintasan pengaturan Refined kini Alt+Shift+Koma.\nPintasan WhatsApp sendiri, Ctrl+Alt+P (Profil) dan Ctrl+Alt+Koma (Pengaturan), berfungsi lagi."
   },
   "unpinChat": {
     "message": "Lepas sematan"
@@ -538,7 +538,7 @@
     }
   },
   "mentionDismiss": {
-    "message": "Abaikan"
+    "message": "Tutup"
   },
   "mentionAria": {
     "message": "$NAME$, menyebut Anda",
@@ -550,7 +550,7 @@
     }
   },
   "reminderDue": {
-    "message": "Sekarang"
+    "message": "Sudah waktunya"
   },
   "reminderDone": {
     "message": "Selesai"
@@ -559,7 +559,7 @@
     "message": "Ingatkan saya"
   },
   "reminderDueAria": {
-    "message": "$NAME$, pengingat jatuh tempo",
+    "message": "$NAME$, sudah waktunya diingatkan",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -568,7 +568,7 @@
     }
   },
   "reminderAria": {
-    "message": "$NAME$, pengingat pukul $TIME$",
+    "message": "$NAME$, pengingat: $TIME$",
     "placeholders": {
       "name": {
         "content": "$1",
@@ -590,19 +590,19 @@
     "message": "Sebutan"
   },
   "mentionsScanning": {
-    "message": "Memindai…"
+    "message": "Mencari…"
   },
   "mentionsScan": {
-    "message": "Pindai semua chat"
+    "message": "Periksa semua chat"
   },
   "chatNotFound": {
-    "message": "Chat ini tidak ditemukan. Mungkin namanya sudah diubah."
+    "message": "Chat ini tidak ditemukan. Mungkin namanya sudah berubah."
   },
   "remindTomorrow": {
     "message": "Besok"
   },
   "remindCustom": {
-    "message": "Khusus…"
+    "message": "Pilih waktu…"
   },
   "reminderSet": {
     "message": "Atur"
@@ -632,10 +632,10 @@
     "message": "Folder"
   },
   "palettePrivacyOff": {
-    "message": "Matikan mode privasi"
+    "message": "Nonaktifkan mode privasi"
   },
   "palettePrivacyOn": {
-    "message": "Nyalakan mode privasi"
+    "message": "Aktifkan mode privasi"
   },
   "paletteMentions": {
     "message": "Tampilkan chat yang menyebut saya"
@@ -662,7 +662,7 @@
     "message": "Palet perintah Refined"
   },
   "palettePlaceholder": {
-    "message": "Buka chat atau jalankan perintah…"
+    "message": "Cari chat atau jalankan perintah…"
   },
   "tabTools": {
     "message": "Alat"
@@ -671,22 +671,22 @@
     "message": "Alat chat"
   },
   "pinsSetting": {
-    "message": "Sematan tanpa batas"
+    "message": "Sematkan tanpa batas"
   },
   "pinsSettingHelp": {
-    "message": "Sematkan chat mana pun dari barisnya dan seret untuk mengurutkan"
+    "message": "Sematkan chat mana pun langsung dari daftar, lalu seret untuk mengurutkan"
   },
   "remindersSetting": {
     "message": "Pengingat chat"
   },
   "remindersSettingHelp": {
-    "message": "Tunda chat dan dapatkan kembali saat waktunya tiba"
+    "message": "Tunda sebuah chat, lalu chat itu muncul lagi saat waktunya tiba"
   },
   "reminderNotificationsSetting": {
     "message": "Notifikasi pengingat"
   },
   "reminderNotificationsHelp": {
-    "message": "Beri tahu juga saat WhatsApp ditutup"
+    "message": "Tetap beri tahu saya meski WhatsApp ditutup"
   },
   "paletteSetting": {
     "message": "Palet perintah"
@@ -695,13 +695,13 @@
     "message": "Ringkasan sebutan"
   },
   "mentionsSettingHelp": {
-    "message": "Kumpulkan chat yang @menyebut Anda"
+    "message": "Kumpulkan chat yang menyebut Anda dengan @"
   },
   "reminderNotificationTitle": {
     "message": "Pengingat"
   },
   "whatsNew_1_4_0": {
-    "message": "Sematkan chat sebanyak yang Anda mau di atas daftar chat, dan seret untuk mengurutkannya.\n“Ingatkan saya” menunda chat; chat kembali di daftar Ditunda saat waktunya tiba.\nCmd/Ctrl+K membuka palet perintah Refined; tambah Shift untuk pencarian WhatsApp sendiri.\nChat yang @menyebut Anda terkumpul di Sebutan.\nLabel WhatsApp Business tampil di rel folder dengan warnanya sendiri."
+    "message": "Sematkan chat sebanyak yang Anda mau di atas daftar chat, lalu seret untuk mengatur urutannya.\n“Ingatkan saya” menunda sebuah chat; chat itu muncul lagi di daftar Ditunda saat waktunya tiba.\nCmd/Ctrl+K membuka palet perintah Refined; tambahkan Shift untuk membuka pencarian WhatsApp.\nChat yang menyebut Anda dengan @ terkumpul di Sebutan.\nLabel WhatsApp Business tampil di bilah folder dengan warnanya masing-masing."
   },
   "mentionsEmpty": {
     "message": "Tidak ada sebutan yang belum dibaca"
@@ -715,19 +715,19 @@
     "description": "Button on a due-reminder alert that pushes the reminder back by one hour."
   },
   "testNotificationBody": {
-    "message": "Notifikasi dari Refined berfungsi.",
+    "message": "Notifikasi Refined berfungsi dengan baik.",
     "description": "Body of the test notification sent from settings."
   },
   "testNotification": {
-    "message": "Uji notifikasi",
+    "message": "Tes notifikasi",
     "description": "Settings row title for sending a test notification."
   },
   "testNotificationHelp": {
-    "message": "Kirim satu sekarang untuk memastikan peringatan sampai ke layar Anda",
+    "message": "Kirim satu sekarang untuk memastikan notifikasi muncul di layar Anda",
     "description": "Help text under the test-notification row."
   },
   "testNotificationAction": {
-    "message": "Kirim uji",
+    "message": "Kirim tes",
     "description": "Button that sends a test notification."
   },
   "testNotificationSending": {
@@ -739,27 +739,27 @@
     "description": "Status after the test notification was sent; followed by a hint on where to allow notifications."
   },
   "testNotificationHintMac": {
-    "message": "Tidak muncul? Buka Pengaturan Sistem → Notifikasi, pilih browser Anda, lalu aktifkan Izinkan notifikasi.",
+    "message": "Tidak ada yang muncul? Buka Pengaturan Sistem → Notifikasi, pilih browser Anda, lalu aktifkan Izinkan notifikasi.",
     "description": "macOS hint when a sent test notification did not appear."
   },
   "testNotificationHintWindows": {
-    "message": "Tidak muncul? Buka Pengaturan → Sistem → Notifikasi dan aktifkan untuk browser Anda.",
+    "message": "Tidak ada yang muncul? Buka Pengaturan → Sistem → Notifikasi, lalu aktifkan untuk browser Anda.",
     "description": "Windows hint when a sent test notification did not appear."
   },
   "testNotificationHintOther": {
-    "message": "Tidak muncul? Izinkan notifikasi untuk browser Anda di pengaturan sistem.",
+    "message": "Tidak ada yang muncul? Izinkan notifikasi browser Anda di pengaturan sistem.",
     "description": "Hint on other systems when a sent test notification did not appear."
   },
   "testNotificationChrome": {
-    "message": "Browser Anda memblokir notifikasi Refined. Izinkan di pengaturan notifikasinya.",
+    "message": "Browser Anda memblokir notifikasi Refined. Izinkan lewat pengaturan notifikasi browser.",
     "description": "Error when the browser itself denies notifications to the extension."
   },
   "testNotificationPermission": {
-    "message": "Aktifkan notifikasi pengingat terlebih dahulu.",
+    "message": "Aktifkan dulu Notifikasi pengingat.",
     "description": "Error when the notification permission is not granted."
   },
   "testNotificationFailed": {
-    "message": "Notifikasi tidak dapat dikirim. Coba lagi setelah memulai ulang browser.",
+    "message": "Notifikasi gagal dikirim. Mulai ulang browser, lalu coba lagi.",
     "description": "Generic error for the test notification."
   },
   "presetsSetting": {
@@ -767,7 +767,7 @@
     "description": "Settings block title: the times offered by the Remind me menu."
   },
   "presetsSettingHelp": {
-    "message": "Maksimal 5 tampil di menu Ingatkan saya. Hapus satu untuk memberi ruang.",
+    "message": "Menu Ingatkan saya memuat hingga 5 waktu. Hapus salah satu untuk menambah yang baru.",
     "description": "Help text for the reminder-times block."
   },
   "presetAmountAria": {
@@ -803,11 +803,11 @@
     "description": "Button that adds a reminder time."
   },
   "presetsEmpty": {
-    "message": "Hanya tanggal dan waktu khusus",
+    "message": "Hanya tanggal dan waktu pilihan sendiri",
     "description": "Shown when every preset was removed; the menu then offers only the date picker."
   },
   "presetsFull": {
-    "message": "Sudah 5. Hapus satu untuk menambah yang lain.",
+    "message": "Sudah ada 5. Hapus salah satu untuk menambah yang baru.",
     "description": "Shown when five reminder times are saved."
   },
   "presetsInvalid": {
@@ -815,11 +815,11 @@
     "description": "Shown for an out-of-range reminder time."
   },
   "presetsDuplicate": {
-    "message": "Waktu itu sudah ada di daftar.",
+    "message": "Waktu itu sudah ada dalam daftar.",
     "description": "Shown when adding a reminder time that exists."
   },
   "paletteShortcutHelp": {
-    "message": "Cari chat, folder, dan aksi",
+    "message": "Cari chat, folder, dan tindakan",
     "description": "Help text for the command palette shortcut row."
   },
   "whatsappSearchShortcut": {
@@ -827,7 +827,7 @@
     "description": "Shortcut row: WhatsApp's own extended search."
   },
   "whatsappSearchShortcutHelp": {
-    "message": "Cmd/Ctrl+K milik WhatsApp, kini dengan Shift",
+    "message": "Cmd/Ctrl+K bawaan WhatsApp, kini ditambah Shift",
     "description": "Help text: WhatsApp's search shortcut now needs Shift."
   },
   "releaseNotes": {
@@ -851,7 +851,7 @@
     "description": "Button that restores the settings saved before the last reset."
   },
   "resetBackupNote": {
-    "message": "Pengaturan Anda saat ini disimpan, sehingga bisa dipulihkan dengan satu klik.",
+    "message": "Pengaturan Anda saat ini akan disimpan, jadi bisa dipulihkan dengan sekali klik.",
     "description": "Line in the reset confirmation dialog."
   },
   "presetRemoveAria": {
@@ -865,7 +865,7 @@
     }
   },
   "releaseNotesHelp": {
-    "message": "Versi $VERSION$ · perubahan di setiap pembaruan",
+    "message": "Versi $VERSION$ · yang berubah di setiap pembaruan",
     "description": "Help text under the release notes row.",
     "placeholders": {
       "version": {
@@ -875,7 +875,7 @@
     }
   },
   "restoreHelp": {
-    "message": "Disimpan sebelum penyetelan ulang pada $WHEN$",
+    "message": "Disimpan sebelum setel ulang pada $WHEN$",
     "description": "Help text under the restore row with the date of the reset.",
     "placeholders": {
       "when": {
@@ -885,16 +885,39 @@
     }
   },
   "whatsNew_1_5_0": {
-    "message": "Waktu Ingatkan saya kini Anda tentukan sendiri: tambahkan seperti 3 menit atau 3 hari di pengaturan, hingga lima.\nPengingat yang jatuh tempo kini menampilkan kartu di WhatsApp, dan notifikasi sistem tetap di layar dengan tombol Buka chat dan Tunda.\nKirim notifikasi uji dari pengaturan untuk memastikan peringatan sampai kepada Anda.\nPalet perintah kini ada di Pintasan; tombolnya tercantum di sana.\nCatatan rilis setiap versi ada di Pengaturan.\nSetel ulang menyimpan cadangan pengaturan Anda, sehingga bisa dipulihkan dengan satu klik.",
+    "message": "Waktu di menu Ingatkan saya kini bisa Anda atur sendiri: tambahkan misalnya 3 menit atau 3 hari di pengaturan, maksimal lima.\nSaat waktunya tiba, pengingat kini muncul sebagai kartu di WhatsApp, dan notifikasi sistem tetap di layar dengan tombol Buka chat dan Tunda.\nKirim notifikasi tes dari pengaturan untuk memastikan notifikasi sampai ke Anda.\nPalet perintah kini ada di Pintasan, lengkap dengan tombol pintasannya.\nCatatan rilis semua versi ada di Pengaturan.\nSaat disetel ulang, cadangan pengaturan Anda tetap disimpan dan bisa dipulihkan dengan sekali klik.",
     "description": "Release notes for 1.5.0, one note per line."
   },
   "whatsNew_1_5_1": {
     "message": "Daftar Disematkan, Ditunda, dan Sebutan tidak lagi berkedip saat Cari pesan terbuka."
   },
   "whatsNew_1_5_2": {
-    "message": "Chat yang disematkan dan ditunda tetap tertaut saat Anda mengganti nama kontak atau grup.\nMembuka chat yang disematkan atau ditunda kini instan dan tidak lagi memunculkan pencarian WhatsApp sekilas."
+    "message": "Chat yang disematkan atau ditunda tetap terhubung meski nama kontak atau grupnya Anda ubah.\nChat yang disematkan atau ditunda kini langsung terbuka, tanpa pencarian WhatsApp yang muncul sekilas."
   },
   "whatsNew_1_5_3": {
-    "message": "Chat yang disematkan dan ditunda tidak lagi sesaat menampilkan nomor telepon saat WhatsApp dimuat."
+    "message": "Chat yang disematkan atau ditunda tidak lagi sempat tampil sebagai nomor telepon saat WhatsApp dimuat."
+  },
+  "hideStatusViews": {
+    "message": "Lihat status secara privat",
+    "description": "Setting title. Status is WhatsApp's 24-hour story."
+  },
+  "hideStatusViewsHelp": {
+    "message": "Status yang Anda buka di sini tetap belum dilihat, bagi pemiliknya dan bagi Anda, sampai Anda membukanya di ponsel. Balasan dan suka tetap terlihat",
+    "description": "Help text."
+  },
+  "statusViewsWarningTitle": {
+    "message": "Anda masih terlihat saat melihat status",
+    "description": "Title of the card shown when the View statuses privately setting is on but cannot work."
+  },
+  "statusViewsWarning": {
+    "message": "Ada perubahan di WhatsApp, jadi Refined belum bisa menyembunyikannya saat ini. Orang lain akan tahu Anda melihat status mereka.",
+    "description": "Body of that card."
+  },
+  "statusViewsActive": {
+    "message": "Melihat secara privat",
+    "description": "Screen-reader label of the hidden-eye icon shown on statuses while the View statuses privately setting is working."
+  },
+  "whatsNew_1_6_0": {
+    "message": "Kini Anda melihat status tanpa diketahui pemiliknya. Kalau ingin mereka tahu, nonaktifkan “Lihat status secara privat” di tab Privasi pada pengaturan Refined. Balasan dan suka tetap terlihat.\nTeks bahasa Indonesia di Refined ditulis ulang agar terasa lebih alami."
   }
 }
